@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Khirki homeware</title>
+<meta name="claude:search" content="A pre-launch website for a made-up Indian homeware shop. Visitors browse eight products, filter them, open each one behind a pair of green shutters, save favourites and leave an email to hear when the shop opens. Rose pink walls, bottle green and turmeric. Also: coming soon page, waitlist, product lookbook.">
+<meta name="description" content="Brass, block print and blue pottery from India. The shop opens on 5 March. Look around and leave your email.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f0b3a8'/%3E%3Cpath d='M8 27V15a8 8 0 0 1 16 0v12z' fill='%230f3b2e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Rozha+One&family=Yeseva+One&display=swap">
+<style>
+:root{color-scheme:light;--pink:#cf8779;--green:#0f3b2e;--sun:#f0ab26;--ink:#1d1512}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--pink);color:var(--ink);font:17px/1.6 "Golos Text","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Rozha One","Yeseva One",Georgia,serif;font-weight:400;line-height:1.04;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,5.6vw,88px)}h2{font-size:clamp(36px,4.6vw,68px)}h3{font-size:24px;line-height:1.2}
+p,ul{margin:0;padding:0}li{list-style:none}a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}
+button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1360px;margin-inline:auto;padding-inline:max(20px,4vw)}.band{padding-block:clamp(64px,8vw,128px)}
+.btn{min-height:56px;padding:10px 26px;border:0;border-radius:6px;background:var(--green);color:#fff;font-weight:600}.btn:hover{background:#17553f}.btn.sun{background:var(--sun);color:var(--ink)}.btn.sun:hover{background:#ffc047}
+.hero{position:relative;isolation:isolate;min-height:min(860px,100svh,60vw);display:flex;flex-direction:column}
+.hero>img{position:absolute;left:0;top:70px;height:calc(100% - 70px);z-index:-1;object-position:100% 60%}
+.bar{background:var(--green);color:#fff;position:relative;z-index:1}header{display:flex;align-items:center;gap:26px;padding-block:14px;width:100%}.logo{font:400 30px "Rozha One",Georgia,serif;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:26px}nav a{padding:10px 0;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
+.lang{border:0;background:none;min-width:36px;min-height:44px;font-weight:500}.lang[aria-pressed=true]{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:3px}
+.say{margin-block:auto;padding-block:20px 60px;width:100%}.say>*{max-width:min(620px,48vw)}.say p{margin:22px 0 28px;font-size:19px;max-width:min(480px,44vw)}
+.join{display:flex;gap:10px;flex-wrap:wrap;max-width:min(540px,43vw)}.join input{flex:1 1 220px;min-height:56px;padding:10px 18px;border:2px solid var(--green);border-radius:6px;background:#fff}
+.join label{flex:0 0 100%;font-weight:600}.join [role=status]{flex:0 0 100%;margin:0;font-size:16px;min-height:1.6em;max-width:none}
+.goods{background:var(--green);color:#fff}.top{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:end;justify-content:space-between}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{min-height:46px;padding:6px 20px;border:2px solid #ffffff70;border-radius:99px;background:none;font-weight:500}.chips [aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:52px 28px;margin-top:52px}
+.item{position:relative}.look{display:block;width:100%;padding:0;border:0;background:none;text-align:left}
+.arch{display:block;aspect-ratio:3/4;overflow:hidden;border-radius:50vw 50vw 4px 4px;background:#0a2a21}.arch img{transition:transform .8s}.look:hover img{transform:scale(1.05)}
+.look h3{margin:18px 56px 4px 0}.look span:last-child{color:#d5e3dc;font-size:16px}
+.heart{position:absolute;right:0;bottom:0;margin-bottom:0;width:48px;height:48px;border:0;border-radius:50%;background:#ffffff1f;display:grid;place-items:center;translate:0 -14px}.heart svg,.btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}.heart[aria-pressed=true]{background:var(--sun);color:var(--ink)}.heart[aria-pressed=true] svg{fill:currentColor}
+.make{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:var(--sun)}.make img{min-height:420px}.make div{padding:clamp(36px,6vw,100px) max(20px,5vw);align-self:center}.make p{margin-top:22px;max-width:34em}
+.ask .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:start}.ask .join{max-width:none;margin-top:26px}.ask .lead{margin-top:18px;max-width:32em}
+.mine{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.mine button{width:78px;height:104px;padding:0;border:0;border-radius:40px 40px 4px 4px;overflow:hidden}
+.faq li{padding:22px 0;border-top:2px solid var(--ink)}.faq p{margin-top:8px}
+footer{background:var(--green);color:#fff;padding-block:36px;font-size:15px}footer .wrap{display:flex;flex-wrap:wrap;gap:12px 48px;align-items:center;justify-content:space-between}footer p{max-width:44em}
+dialog{width:min(1000px,100vw - 32px);max-height:calc(100dvh - 32px);border:0;border-radius:10px;padding:0;background:#fff;color:var(--ink)}dialog::backdrop{background:#07211acc}
+.one{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.one .text{padding:clamp(24px,4vw,52px);display:flex;flex-direction:column;gap:18px;align-items:start}
+.shut{position:relative;overflow:hidden;perspective:1100px;aspect-ratio:3/4;background:var(--pink)}
+.shut::before,.shut::after{content:"";position:absolute;top:0;bottom:0;width:50.2%;background:repeating-linear-gradient(#17553f 0 15px,#0a2c22 15px 18px);border:16px solid #134a38;animation:l 1.1s .25s cubic-bezier(.6,0,.2,1) both}
+.shut::before{left:0;transform-origin:0 50%}.shut::after{right:0;transform-origin:100% 50%;animation-name:r}@keyframes l{to{transform:rotateY(-100deg);visibility:hidden}}@keyframes r{to{transform:rotateY(100deg);visibility:hidden}}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 22px;margin:0}dt{font-weight:600}dd{margin:0}.close{position:absolute;right:12px;top:12px;z-index:2;width:46px;height:46px;border:0;border-radius:50%;background:#fff;font-size:24px;line-height:1}
+@media(max-width:980px){.hero{min-height:0}.hero>img{position:static;order:3;height:auto;aspect-ratio:16/10;object-position:82% 60%}.say{padding-block:36px 40px}.say>*{max-width:none}.say p,.join{max-width:600px}nav{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 18px}.make,.ask .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.hero>img{aspect-ratio:1/1}.say p,.join{max-width:none}h3{font-size:20px}.look h3{margin-right:0}.look span:last-child{display:block;margin-right:52px;min-height:3.2em;line-height:1.4}.heart{translate:0 0}.one{grid-template-columns:minmax(0,1fr)}.shut{aspect-ratio:1/1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.shut::before,.shut::after{display:none}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+{
+const LANGS = ['en', 'de', 'ru'], $ = id => document.getElementById(id);
+let lang = 'en', kind = 'all', shown = null;
+try { if (LANGS.includes(localStorage.lang)) lang = localStorage.lang; } catch {}
+const t = (...w) => w[LANGS.indexOf(lang)] ?? w[0];
+const saved = new Set();
+const KINDS = { all: ['Everything', 'Alles', 'Всё'], table: ['Kitchen and table', 'Küche und Tisch', 'Кухня и стол'], cloth: ['Textiles', 'Textilien', 'Текстиль'], room: ['Around the house', 'Fürs Zuhause', 'Для дома'] };
+// name, short line, material, size, story: each in English, German, Russian
+const GOODS = [
+  { id: 'jug', k: 'table', n: ['Brass water jug', 'Wasserkrug aus Messing', 'Латунный кувшин'], s: ['Hammered by hand', 'Von Hand gehämmert', 'Выкован вручную'], m: ['Solid brass, tin lining', 'Massives Messing, innen verzinnt', 'Латунь, внутри олово'], z: ['27 cm tall, 1.4 litres', '27 cm hoch, 1,4 Liter', 'Высота 27 см, 1,4 литра'], d: ['Look closely and you can count the hammer marks. It will darken with time. Lemon and salt bring the shine back.', 'Aus der Nähe sieht man jeden Hammerschlag. Mit der Zeit dunkelt Messing nach. Mit Zitrone und Salz glänzt es wieder.', 'Вблизи видно каждый удар молотка. Со временем латунь потемнеет, а лимон с солью вернут ей блеск.'] },
+  { id: 'quilt', k: 'cloth', n: ['Indigo quilt', 'Indigo-Quilt', 'Синее покрывало'], s: ['Stitched in long white rows', 'Mit langen weißen Nähten', 'Прошито белыми строчками'], m: ['Cotton inside and out', 'Reine Baumwolle, auch die Füllung', 'Хлопок снаружи и внутри'], z: ['220 × 260 cm', '220 × 260 cm', '220 × 260 см'], d: ['Light enough for a summer night, and warm enough on the sofa in winter. Wash it separately the first few times, because indigo runs.', 'Leicht genug für Sommernächte, warm genug fürs Sofa im Winter. Die ersten Male bitte allein waschen, Indigo färbt ab.', 'Летом под ним не жарко, зимой тепло на диване. Первые разы стирайте отдельно: индиго линяет.'] },
+  { id: 'vase', k: 'room', n: ['Blue pottery vase', 'Blau bemalte Vase', 'Ваза с синей росписью'], s: ['Painted in Jaipur', 'In Jaipur bemalt', 'Расписана в Джайпуре'], m: ['Glazed quartz pottery', 'Glasierte Quarzkeramik', 'Кварцевая керамика, глазурь'], z: ['24 cm tall', '24 cm hoch', 'Высота 24 см'], d: ['Every flower is painted with a brush, so no two vases are quite the same. One branch is all it needs.', 'Jede Blüte ist mit dem Pinsel gemalt, deshalb gleicht keine Vase der anderen. Ein einzelner Zweig reicht.', 'Цветы рисуют кистью, поэтому двух одинаковых ваз не бывает. Поставьте одну ветку, и достаточно.'] },
+  { id: 'napkins', k: 'table', n: ['Block-print napkins', 'Bedruckte Servietten', 'Салфетки с набойкой'], s: ['Set of four', 'Vier Stück', 'Четыре штуки'], m: ['Washed cotton', 'Vorgewaschene Baumwolle', 'Стираный хлопок'], z: ['45 × 45 cm', '45 × 45 cm', '45 × 45 см'], d: ['Two colours, two wooden blocks, pressed on one after the other. Machine wash at 30 degrees.', 'Zwei Farben, zwei Holzstempel, nacheinander aufgedrückt. Bei 30 Grad in die Maschine.', 'Два цвета, два деревянных штампа, один за другим. Стирать в машинке при 30 градусах.'] },
+  { id: 'lantern', k: 'room', n: ['Pierced brass lantern', 'Durchbrochene Laterne', 'Ажурный фонарь'], s: ['Covers the wall in dots of light', 'Wirft Lichtpunkte an die Wand', 'Рассыпает свет по стенам'], m: ['Brass, for a tea light or LED', 'Messing, für Teelicht oder LED', 'Латунь, под свечу или лампочку'], z: ['31 cm tall', '31 cm hoch', 'Высота 31 см'], d: ['Put it close to a wall and switch off the main light. That’s when it looks its best.', 'Nah an die Wand stellen und das große Licht ausmachen. Dann kommt sie richtig zur Geltung.', 'Поставьте поближе к стене и выключите верхний свет. Тогда и начнётся самое красивое.'] },
+  { id: 'spices', k: 'table', n: ['Masala box', 'Masala-Dose', 'Коробка для специй'], s: ['Seven spices under one lid', 'Sieben Gewürze, ein Deckel', 'Семь специй под одной крышкой'], m: ['Brass, hammered lid', 'Messing, gehämmerter Deckel', 'Латунь, кованая крышка'], z: ['20 cm across', '20 cm Durchmesser', 'Диаметр 20 см'], d: ['Lots of Indian kitchens have one next to the stove. Everything you cook with is right there when you open it.', 'In vielen indischen Küchen steht so eine Dose neben dem Herd. Deckel auf, und alles ist griffbereit.', 'Во многих индийских кухнях такая стоит у плиты. Открыл крышку, и всё под рукой.'] },
+  { id: 'cushion', k: 'cloth', n: ['Lotus cushion', 'Lotus-Kissen', 'Подушка с лотосом'], s: ['One big print on marigold', 'Ein großer Druck auf Gelb', 'Большой рисунок на жёлтом'], m: ['Cotton cover, feather filling', 'Baumwollbezug, Federfüllung', 'Чехол из хлопка, внутри перо'], z: ['50 × 50 cm', '50 × 50 cm', '50 × 50 см'], d: ['A plain sofa can take a bit of yellow. The cover comes off for washing.', 'Ein schlichtes Sofa verträgt etwas Gelb. Der Bezug lässt sich zum Waschen abnehmen.', 'Скучному дивану жёлтый только на пользу. Чехол снимается, его можно стирать.'] },
+  { id: 'rug', k: 'cloth', n: ['Striped dhurrie', 'Gestreifter Dhurrie', 'Полосатый ковёр'], s: ['Flat woven, both sides usable', 'Flach gewebt, beidseitig', 'Тканый, двусторонний'], m: ['Cotton', 'Baumwolle', 'Хлопок'], z: ['120 × 180 cm', '120 × 180 cm', '120 × 180 см'], d: ['Spilled some coffee? Turn it over. It’s thin enough for a door to open above it.', 'Kaffee verschüttet? Einfach umdrehen. Er ist so flach, dass auch die Tür noch drübergeht.', 'Пролили кофе? Переверните. Ковёр тонкий, дверь его не цепляет.'] }
+];
+const OPEN = new Date(2027, 2, 5);
+const days = () => { const n = new Date(); return Math.round((OPEN - new Date(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5); };
+const left = () => { const d = days(); if (d < 1) return t('We’re open!', 'Wir haben geöffnet!', 'Мы открылись!');
+  const r = new Intl.PluralRules('ru').select(d);
+  return t(`${d} ${d === 1 ? 'day' : 'days'} to go.`, d === 1 ? 'Noch 1 Tag.' : `Noch ${d} Tage.`, `Осталось ${d} ${r === 'one' ? 'день' : r === 'few' ? 'дня' : 'дней'}.`); };
+const heart = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S3.5 15.4 3.5 9.3A4.6 4.6 0 0 1 12 6.9a4.6 4.6 0 0 1 8.5 2.4c0 6.1-8.5 11.2-8.5 11.2z"/></svg>';
+const keep = g => saved.has(g.id) ? t('Remove from my list', 'Von der Liste nehmen', 'Убрать из списка') : t('Add to my list', 'Auf die Liste', 'Добавить в список');
+const join = (id, b) => `<form class="join"><label for="${id}">${t('Your email', 'Ihre E-Mail-Adresse', 'Ваша почта')}</label><input id="${id}" type="email" required autocomplete="email" placeholder="name@example.com"><button class="btn">${b}</button><p role="status"></p></form>`;
+const grid = () => GOODS.filter(g => kind === 'all' || g.k === kind).map(g => `<li class="item"><button class="look" type="button" data-look="${g.id}"><span class="arch"><img src="${g.id}.jpg" alt="${t(...g.n)}" loading="lazy"></span><h3>${t(...g.n)}</h3><span>${t(...g.s)}</span></button><button class="heart" type="button" data-keep="${g.id}" aria-pressed="${saved.has(g.id)}" aria-label="${keep(g)}: ${t(...g.n)}">${heart}</button></li>`).join('');
+const chips = () => Object.entries(KINDS).map(([k, n]) => `<button type="button" data-kind="${k}" aria-pressed="${k === kind}">${t(...n)}</button>`).join('');
+const mine = () => { const list = GOODS.filter(g => saved.has(g.id)); return `<h2>${list.length ? t('Your list', 'Ihre Liste', 'Ваш список') : t('Shall we write to you?', 'Sollen wir Ihnen schreiben?', 'Написать вам?')}</h2><p class="lead">${list.length
+  ? t('We’ll tell you the prices of these first, on the morning we open.', 'Die Preise dafür bekommen Sie als Erstes, gleich am Eröffnungsmorgen.', 'Утром в день открытия первым делом пришлём цены на эти вещи.')
+  : t('You’ll get one email on the morning we open. Tap the heart on anything you like, and we’ll include its price.', 'Sie bekommen eine einzige E-Mail am Eröffnungsmorgen. Tippen Sie bei Ihren Favoriten aufs Herz, dann stehen die Preise gleich mit drin.', 'Пришлём одно письмо утром в день открытия. Отметьте сердечком, что понравилось, и мы сразу напишем цены.')}</p><div class="mine">${list.map(g => `<button type="button" data-look="${g.id}" aria-label="${t(...g.n)}"><img src="${g.id}.jpg" alt=""></button>`).join('')}</div>`; };
+const one = g => `<button class="close" type="button" data-close aria-label="${t('Close', 'Schließen', 'Закрыть')}">×</button><div class="one"><div class="shut"><img src="${g.id}.jpg" alt="${t(...g.n)}"></div><div class="text"><h2 style="font-size:clamp(32px,3.6vw,46px);padding-right:40px">${t(...g.n)}</h2><p>${t(...g.d)}</p><dl><dt>${t('Material', 'Material', 'Материал')}</dt><dd>${t(...g.m)}</dd><dt>${t('Size', 'Größe', 'Размер')}</dt><dd>${t(...g.z)}</dd><dt>${t('Price', 'Preis', 'Цена')}</dt><dd>${t('On 5&nbsp;March', 'Ab 5.&nbsp;März', 'Узнаете 5&nbsp;марта')}</dd></dl><button class="btn sun" type="button" data-keep="${g.id}">${keep(g)}</button></div></div>`;
+const FAQ = [
+  [['Can I buy something now?', 'Kann ich schon etwas kaufen?', 'Можно купить уже сейчас?'], ['Not yet. Until 5&nbsp;March you can only look around and save what you like.', 'Noch nicht. Bis zum 5.&nbsp;März können Sie sich umsehen und Favoriten merken.', 'Пока нет. До 5&nbsp;марта можно посмотреть и отложить то, что понравилось.']],
+  [['Will you send me lots of emails?', 'Bekomme ich dann ständig Post?', 'Вы не завалите меня письмами?'], ['No. You get one when we open. After that, it’s up to you.', 'Nein. Es kommt eine E-Mail zur Eröffnung. Danach entscheiden Sie.', 'Нет. Придёт одно письмо, когда откроемся. Дальше решите сами.']],
+  [['Do you deliver to Australia?', 'Liefern Sie nach Deutschland?', 'А доставка будет?'], ['Yes, from day one. You’ll see the delivery cost before you pay.', 'Ja, von Anfang an. Die Versandkosten sehen Sie, bevor Sie bezahlen.', 'Да, с первого дня. Стоимость доставки увидите до оплаты.']]
+];
+const render = () => `<main id="top"><section class="hero"><div class="bar"><header class="wrap"><a class="logo" href="#top">Khirki</a><nav><a href="#goods">${t('Collection', 'Kollektion', 'Коллекция')}</a><a href="#make">${t('How it’s made', 'Handarbeit', 'Как это делают')}</a><a href="#join">${t('My list', 'Meine Liste', 'Мой список')}<span id="n"></span></a></nav><div>${LANGS.map(x => `<button type="button" class="lang" data-lang="${x}" aria-pressed="${x === lang}">${x.toUpperCase()}</button>`).join('')}</div></header></div>
+<div class="wrap say"><h1>${t('We open on 5&nbsp;March. Take a look inside.', 'Am 5.&nbsp;März geht’s los. Schauen Sie schon mal rein.', 'Открываемся 5&nbsp;марта. Загляните уже сейчас')}</h1><p>${t('Khirki is Hindi for window. Ours is full of brass, printed cotton and blue pottery from India.', 'Khirki heißt auf Hindi Fenster. In unserem stehen Messing, bedruckte Baumwolle und blaue Keramik aus Indien.', '«Кхирки» на хинди значит «окно». В нашем стоят латунь, набивной хлопок и синяя керамика из Индии.')} ${left()}</p>${join('mail1', t('Tell me when you open', 'Zur Eröffnung Bescheid geben', 'Сообщить об открытии'))}</div><img src="window.jpg" alt=""></section>
+<section class="goods band" id="goods"><div class="wrap"><div class="top"><h2>${t('What’s in the window', 'Was im Fenster steht', 'Что в окне')}</h2><div class="chips" id="chips">${chips()}</div></div><ul class="grid" id="grid">${grid()}</ul></div></section>
+<section class="make" id="make"><img src="print.jpg" alt="${t('Hands pressing a wooden block onto cotton', 'Hände drücken einen Holzstempel auf Baumwolle', 'Руки прижимают деревянный штамп к ткани')}" loading="lazy"><div><h2>${t('One block, one press, then the next', 'Stempel ansetzen, drücken, weiter', 'Приложил, прижал, и так сотни раз')}</h2><p>${t('Our cotton is printed by hand with carved wooden blocks. Every colour has its own block. If a flower sits a millimetre to the left, that’s because a person put it there.', 'Unsere Baumwolle wird mit geschnitzten Holzstempeln von Hand bedruckt. Jede Farbe hat ihren eigenen Stempel. Sitzt eine Blüte mal einen Millimeter daneben, dann war das ein Mensch und keine Maschine.', 'Рисунок на ткань наносят вручную, резными деревянными штампами. На каждый цвет свой штамп. Если цветок чуть съехал, значит, его ставил человек, а не станок.')}</p></div></section>
+<section class="ask band" id="join"><div class="wrap"><div><div id="mine">${mine()}</div>${join('mail2', t('Let me know', 'Bescheid geben', 'Сообщите мне'))}</div><ul class="faq">${FAQ.map(([a, b]) => `<li><h3>${t(...a)}</h3><p>${t(...b)}</p></li>`).join('')}</ul></div></section></main>
+<footer><div class="wrap"><a class="logo" href="#top" style="margin:0">Khirki</a><p>${t('This is a sample website. The shop and its products are made up, the photos were created with AI, and the form doesn’t send anything.', 'Das ist eine Beispiel-Website. Laden und Produkte sind erfunden, die Fotos sind mit KI erstellt, das Formular verschickt nichts.', 'Это образец сайта. Магазин и товары придуманы, фотографии сделаны с помощью ИИ, форма ничего не отправляет.')}</p></div></footer>
+<dialog id="view"></dialog>`;
+const count = () => { $('n').textContent = saved.size ? ` (${saved.size})` : ''; };
+const draw = () => { const typed = ['mail1', 'mail2'].map(i => $(i)?.value || ''); document.documentElement.lang = lang; $('app').innerHTML = render(); ['mail1', 'mail2'].forEach((i, x) => { $(i).value = typed[x]; }); count(); };
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'), v = $('view');
+  if (e.target === v || b?.dataset.close != null) { v.close(); return; }
+  if (!b) return;
+  const { lang: l, kind: k, look, keep: s } = b.dataset;
+  if (l) { lang = l; try { localStorage.lang = l; } catch {} draw(); document.querySelector(`[data-lang=${l}]`).focus({ preventScroll: true }); }
+  if (k) { kind = k; $('grid').innerHTML = grid(); document.querySelectorAll('[data-kind]').forEach(c => c.setAttribute('aria-pressed', c.dataset.kind === kind)); }
+  if (look) { shown = GOODS.find(g => g.id === look); v.innerHTML = one(shown); v.setAttribute('aria-label', t(...shown.n)); v.showModal(); }
+  if (s) { const g = GOODS.find(g => g.id === s); saved.has(s) ? saved.delete(s) : saved.add(s);
+    document.querySelectorAll(`[data-keep=${s}]`).forEach(h => { if (h.classList.contains('heart')) { h.setAttribute('aria-pressed', saved.has(s)); h.setAttribute('aria-label', keep(g) + ': ' + t(...g.n)); } else h.textContent = keep(g); });
+    $('mine').innerHTML = mine(); count(); }
+});
+document.addEventListener('submit', e => { e.preventDefault(); e.target.querySelector('[role=status]').textContent = t('Thanks! This is a sample, so nothing was sent.', 'Danke! Das ist nur ein Beispiel, es wurde nichts verschickt.', 'Спасибо! Это образец, поэтому ничего не отправлено.'); e.target.reset(); });
+draw();
+}
+</script>
+</body>
+</html>

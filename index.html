@@ -108,6 +108,8 @@ function start(render, after = () => {}) {
 {
 // f: headline style inside the picture, in the project's own typeface
 const JOBS = [
+  { id: 'shop', img: 'shop/cover.jpg', c: '#0f3b2e', f: 'display:none', h: ['', '', ''], n: ['Shop opening soon', 'Laden vor der Eröffnung', 'Магазин перед открытием'],
+    d: ['The shop isn’t selling yet, but people can already look around, save what they like and leave their email for opening day.', 'Kaufen kann man noch nichts. Aber umsehen, Favoriten merken und die E-Mail-Adresse für den Eröffnungstag dalassen geht schon.', 'Купить пока ничего нельзя, зато можно всё рассмотреть, отложить понравившееся и оставить почту, чтобы узнать об открытии.'] },
   { id: 'card', img: 'card/cover.png', c: '#c93317', f: 'display:none', h: ['', '', ''], n: ['Digital business card', 'Digitale Visitenkarte', 'Цифровая визитка'],
     d: ['A business card that opens on a phone. People tap to call or email, or scan the code to save the contact. Go on, tap the lamp.', 'Eine Visitenkarte fürs Handy. Antippen und anrufen, eine Mail schreiben oder den Kontakt per QR-Code speichern. Tippen Sie mal auf die Lampe.', 'Визитка, которая открывается на телефоне. Можно сразу позвонить, написать или сохранить контакт по QR-коду. А теперь нажмите на лампу.'] },
   { id: 'stamps', img: 'stamps/cover.png', c: '#1546b0', f: 'display:none', h: ['', '', ''], n: ['Stamp shop', 'Stempelshop', 'Магазин печатей'],
@@ -158,7 +160,7 @@ const render = () => `<main id="top"><section class="hero"><header class="wrap">
 <dialog id="view" aria-label="${t('Website preview', 'Website-Vorschau', 'Просмотр сайта')}"><div class="tools"><b id="v-name"></b><button class="size" type="button" data-size="0">${t('Desktop', 'Computer', 'Компьютер')}</button><button class="size" type="button" data-size="1">${t('Phone', 'Handy', 'Телефон')}</button><button type="button" data-close>${t('Close', 'Schließen', 'Закрыть')}</button></div><div class="stage" id="stage"></div></dialog>`;
 
 const show = j => { const f = document.createElement('iframe'); phone = false; f.src = j.id + '/index.html'; f.title = t(...j.n); $('v-name').textContent = f.title; $('stage').replaceChildren(f); size(); if (!$('view').open) $('view').showModal(); };
-// A link ending in #estate, #travel, #fitness, #massage, #swim, #tasks, #stamps or #card opens that project
+// A link ending in #estate, #travel, #fitness, #massage, #swim, #tasks, #stamps, #card or #shop opens that project
 const fromHash = () => { const j = JOBS.find(j => '#' + j.id === location.hash); if (j) show(j); else if ($("view").open) $("view").close(); };
 const size = () => { $('stage').classList.toggle('phone', phone); document.querySelectorAll('[data-size]').forEach(b => b.setAttribute('aria-pressed', !!+b.dataset.size === phone)); };
 start(render, () => {

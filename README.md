@@ -6,6 +6,7 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build.
 
 | Folder | What it is |
 | --- | --- |
+| `shop` | Homeware shop before opening day, with a collection, favourites and email sign-up |
 | `card` | Digital business card with a QR code. Tap the lamp. |
 | `stamps` | Stamp shop where customers design their own stamp |
 | `tasks` | Task list with dates and undo |
