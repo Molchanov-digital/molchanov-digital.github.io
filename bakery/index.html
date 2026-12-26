@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Elbows bakery</title>
+<meta name="claude:search" content="A brand and website for a made-up bakery called Elbows. Visitors turn boxes on a wall until the line on them closes and a cookie pops up, fill a box of six for pick-up, and see the logo, packaging, colours and type. Sky blue, butter yellow and dark cherry red. Also: bakery branding, packaging mock-up, cookie shop.">
+<meta name="description" content="Big cookies, cake without forks, sesame rings. Fill a box of six and pick it up in the morning.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f8de69'/%3E%3Cpath d='M15 4a12.500 12.500 0 1 0 13 13a4 4 0 0 1-5.500-4a4.300 4.300 0 0 1-4-5a4 4 0 0 1-3.500-4z' fill='%234a0f1b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Vollkorn:wght@900&display=swap">
+<style>
+:root{color-scheme:light;--blue:#9ed1f1;--butter:#f8de69;--red:#7f0c14;--ink:#4a0f1b}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--butter);color:var(--ink);font:17px/1.55 Onest,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Vollkorn,Georgia,serif;font-weight:900;line-height:.98;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h1{font-size:clamp(52px,7vw,116px);line-height:.9}h2{font-size:clamp(38px,5vw,76px)}h3{font-size:27px;line-height:1.1}
+:lang(de) h1,:lang(ru) h1{font-size:clamp(46px,5.6vw,92px)}
+p,ul{margin:0;padding:0}li{list-style:none}a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1400px;margin-inline:auto;padding-inline:max(20px,4vw)}.band{padding-block:clamp(64px,8vw,124px)}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:8px 26px;border:0;border-radius:99px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none}.btn:hover{background:var(--red)}
+.mark{display:block;height:auto;aspect-ratio:718/212}
+header{display:flex;width:100%;align-items:center;gap:28px;padding-block:14px}header .mark{width:132px}header>a:first-child{margin-right:auto}
+nav{display:flex;gap:26px}nav a{padding:10px 0;font-weight:500;text-decoration:none}nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.lang{border:0;background:none;min-width:38px;min-height:44px;font-weight:500}.lang[aria-pressed=true]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.hero{position:relative;isolation:isolate;background:#96bbd4;min-height:min(calc(66vw + 70px),100svh);display:flex;flex-direction:column}
+.bar{background:var(--butter)}.hero>img{position:absolute;left:0;top:70px;height:calc(100% - 70px);z-index:-1;object-position:50% 75%}
+.say{width:100%;margin-block:auto;padding-block:10px 13vw}.say>*{max-width:27vw}.say p{margin:24px 0;max-width:min(25vw,340px);font-weight:500}
+.wall{background:var(--blue)}.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 6vw;align-items:end;margin-bottom:clamp(30px,4vw,56px)}.head .row{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin-top:18px}
+.tiles{position:relative;display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr))}
+.t{aspect-ratio:1;padding:0;border:0;border-radius:0;overflow:hidden;background:var(--blue);color:var(--ink);box-shadow:inset 1px 1px #ffffff59,inset -1px -1px #4a0f1b2e}
+.t:nth-child(5n+2),.t:nth-child(7n+4){background:var(--butter)}.t:focus-visible{z-index:3;outline-offset:-4px}
+.t svg{display:block;width:100%;height:100%;transition:rotate .45s cubic-bezier(.3,1.6,.5,1)}
+.pop{position:absolute;aspect-ratio:1;translate:-50% -50%;border-radius:50%;overflow:hidden;pointer-events:none;animation:pop .5s .25s cubic-bezier(.3,1.8,.5,1) both}.pop img{position:absolute;width:161%;height:auto;left:-20.5%;top:-53%;max-width:none}
+@keyframes pop{from{scale:0;rotate:-120deg}}
+.goods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.g{position:relative;display:flex;flex-direction:column}.g figure{margin:0;aspect-ratio:4/5;overflow:hidden}.g img{transition:scale .6s}.g:hover img{scale:1.06}
+.g div{flex:1;display:flex;flex-direction:column;gap:8px;padding:24px max(18px,2vw) 30px}.g .buy{flex:none;flex-direction:row;padding:10px 0 0;margin-top:auto;align-items:center;justify-content:space-between}.g b{font-size:20px}.g .btn{min-height:48px;padding:6px 20px}
+.order{background:var(--red);color:#fff}.order .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px 7vw;align-items:center}.order p{margin:18px 0 26px;max-width:32em}.order .btn{background:var(--butter);color:var(--ink)}.order .btn:hover{background:#fff}.order .btn:disabled{opacity:.5;cursor:default}.order :focus-visible{outline-color:#fff}
+.six{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:12px;background:var(--blue);border-radius:6px;box-shadow:0 22px 0 -8px #4f060c}
+.six button,.six i{aspect-ratio:1;border:0;padding:0;border-radius:3px;overflow:hidden;background:#fff}.six i{background:#7fb9de;display:grid;place-items:center;font:900 34px Vollkorn,serif;color:#4a0f1b66}.six button{animation:pop .4s cubic-bezier(.3,1.6,.5,1) both}.six button img{object-position:50% 58%}
+[role=status]{min-height:1.6em}
+.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.p{position:relative;aspect-ratio:4/5;overflow:hidden;container-type:inline-size}.p>svg{position:absolute}
+.p .in{position:absolute;inset:0;aspect-ratio:auto}.p .art{position:absolute;mix-blend-mode:multiply}
+.brand{background:#fff}.sheet{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);margin-top:clamp(30px,4vw,60px);align-items:center}.sheet p{max-width:36em;margin-top:14px}
+.cols{display:grid;grid-template-columns:3fr 3fr 2fr 1fr;margin-top:clamp(36px,5vw,72px)}.cols span{min-height:170px;padding:18px;display:flex;align-items:end;font-weight:500;line-height:1.35}
+footer{background:var(--ink);color:#fff;padding-block:40px;font-size:15px}footer .wrap{display:flex;flex-wrap:wrap;gap:18px 60px;align-items:center;justify-content:space-between}footer .mark{width:150px}footer p{max-width:46em}
+@media(max-width:1000px){nav{display:none}.goods{grid-template-columns:repeat(2,minmax(0,1fr))}.head,.order .wrap,.sheet{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){h1{line-height:1}.hero{min-height:0;background:#96bbd4}.hero>img{position:static;order:3;height:auto;aspect-ratio:1/1;object-position:72% 50%}.say{padding-block:14px 26px}.say>*,.say p{max-width:none}.packs{grid-template-columns:minmax(0,1fr)}.p{aspect-ratio:1/1}.cols{grid-template-columns:1fr 1fr}.cols span{min-height:120px}}
+@media(max-width:520px){h3{font-size:21px}.g div{padding:16px 14px 22px}.g p{font-size:15px;line-height:1.4}.g .buy{flex-direction:column;align-items:stretch;gap:8px}.g .btn{justify-content:center;padding-inline:8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="w" viewBox="-60 -150 718 212"><g fill="none" stroke="currentColor" stroke-width="28"><path d="M-42 0H42A42 42 0 1 0 29 30"/><path d="M88-148V14a28 28 0 0 0 28 28h12"/><path d="M164-148V0a42 42 0 1 0 84 0a42 42 0 1 0-84 0"/><path d="M424-56V8a34 34 0 0 0 68 0V-56M492 8a34 34 0 0 0 68 0V-56"/><path d="M646-42H620a21 21 0 0 0 0 42h10a21 21 0 0 1 0 42H596"/></g><path fill="currentColor" d="M334-56a56 56 0 1 0 56 56a17 17 0 0 1-25-19a19 19 0 0 1-17-22a17 17 0 0 1-14-15z"/></symbol>
+<symbol id="e" viewBox="0 0 100 100" overflow="visible"><path d="M50-1V0A50 50 0 0 1 0 50H-1M101 50H100A50 50 0 0 0 50 100V101" fill="none" stroke="currentColor" stroke-width="28"/></symbol>
+</defs></svg>
+<div id="app"></div>
+<script>
+{
+const LANGS = ['en', 'de', 'ru'], $ = id => document.getElementById(id);
+let lang = 'en';
+try { if (LANGS.includes(localStorage.lang)) lang = localStorage.lang; } catch {}
+const t = (...w) => w[LANGS.indexOf(lang)] ?? w[0];
+const logo = (s = '') => `<svg class="mark" role="img" aria-label="Elbows" style="${s}"><use href="#w"/></svg>`;
+const GOODS = [
+  { id: 'cookie', c: '#f8de69', p: 4.5, n: ['The big cookie', 'Der große Keks', 'Большое печенье'], d: ['Brown butter, dark chocolate, sea salt. You’ll want both hands.', 'Braune Butter, dunkle Schokolade, Meersalz. Am besten mit beiden Händen.', 'Топлёное масло, тёмный шоколад, морская соль. Держите двумя руками.'] },
+  { id: 'cake', c: '#87c3ee', p: 5, n: ['Blood orange cake', 'Blutorangenkuchen', 'Кекс с красным апельсином'], d: ['Made with olive oil, so it’s still soft the next day.', 'Mit Olivenöl gebacken. Auch am nächsten Tag noch saftig.', 'На оливковом масле, поэтому мягкий и на следующий день.'] },
+  { id: 'ring', c: '#9b1019', w: 1, p: 3, n: ['Sesame ring', 'Sesamring', 'Кольцо с кунжутом'], d: ['Crisp outside, chewy inside. Good with butter, or with nothing at all.', 'Außen knusprig, innen weich. Mit Butter gut, ohne auch.', 'Снаружи хрустит, внутри мягкое. Можно с маслом, можно просто так.'] },
+  { id: 'jam', c: '#9ed5f5', p: 3.5, n: ['Cherry window', 'Kirschfenster', 'Печенье с вишней'], d: ['Two shortbreads with sour cherry jam. Somebody already had a bite.', 'Zwei Mürbekekse mit Sauerkirsche. Einer wurde schon probiert.', 'Два песочных печенья и кислая вишня. Одно уже кто-то надкусил.'] }
+];
+const money = v => t('$' + v.toFixed(2), v.toFixed(2).replace('.', ',') + ' €', v.toFixed(2).replace('.', ',') + ' €');
+let box = [], note = '';
+// the wall: every tile is one bent line, turned 0 or 90 degrees; four that face each other make a ring
+let C = 0, R = 0, turns = [];
+const size = () => innerWidth < 760 ? [5, 6] : [10, 4];
+const lay = () => { [C, R] = size(); let s = 11; const rnd = () => (s = s * 16807 % 2147483647) / 2147483647; for (let i = 0; i < 9; i++) rnd();
+  turns = Array.from({ length: C * R }, () => rnd() < .5 ? 0 : 1);
+  const at = C === 10 ? [[1, 7], [2, 2]] : [[1, 1], [3, 2]]; at.forEach(([r, c]) => ring(r, c, true)); };
+const ring = (r, c, set) => { const q = [[r, c, 0], [r, c + 1, 1], [r + 1, c, 1], [r + 1, c + 1, 0]]; if (set) q.forEach(([y, x, v]) => { turns[y * C + x] = v; }); return q.every(([y, x, v]) => turns[y * C + x] % 2 === v); };
+const pops = first => { const h = $('tiles'), want = new Set(); for (let r = 0; r < R - 1; r++) for (let c = 0; c < C - 1; c++) if (ring(r, c)) want.add(r + '-' + c);
+  h.querySelectorAll('.pop').forEach(p => want.has(p.dataset.at) ? want.delete(p.dataset.at) : p.remove());
+  want.forEach(k => { const [r, c] = k.split('-').map(Number), d = document.createElement('span'); d.className = 'pop'; d.dataset.at = k; d.style.cssText = `width:${68 / C}%;left:${(c + 1) / C * 100}%;top:${(r + 1) / R * 100}%`; d.innerHTML = '<img src="cookie.jpg" alt="">'; h.append(d); });
+  const n = h.querySelectorAll('.pop').length, k = new Intl.PluralRules('ru').select(n);
+  $('found').textContent = n ? t(`${n} ${n === 1 ? 'cookie' : 'cookies'} on the wall`, `${n} ${n === 1 ? 'Keks' : 'Kekse'} an der Wand`, `На стене ${n} ${k === 'one' ? 'печенье' : 'печенья'}`) : t('No cookies yet', 'Noch kein Keks', 'Печенья пока нет'); };
+const wall = () => { $('tiles').style.setProperty('--c', C); $('tiles').innerHTML = turns.map((v, i) => `<button class="t" type="button" data-t="${i}" aria-label="${t('Turn box', 'Schachtel drehen', 'Повернуть коробку')} ${i + 1}"><svg style="rotate:${v * 90}deg" aria-hidden="true"><use href="#e"/></svg></button>`).join(''); pops(); };
+const art = (n, m, list) => list.map((v, i) => `<use href="#e" width="100" height="100" transform="translate(${i % n * 100} ${Math.floor(i / n) * 100}) rotate(${v * 90} 50 50)"/>`).join('');
+const edge = Array.from({ length: 17 }, (_, i) => { const a = i * Math.PI / 8, p = (78 * Math.sin(a)).toFixed(1) + " " + (-78 * Math.cos(a)).toFixed(1); return i ? `A15.3 15.3 0 0 1 ${p}` : "M" + p; }).join("") + "z";
+const six = () => { const sum = box.reduce((a, id) => a + GOODS.find(g => g.id === id).p, 0), left = 6 - box.length;
+  $('six').innerHTML = Array.from({ length: 6 }, (_, i) => box[i] ? `<button type="button" data-out="${i}" aria-label="${t('Take out', 'Herausnehmen', 'Убрать')}: ${t(...GOODS.find(g => g.id === box[i]).n)}"><img src="${box[i]}.jpg" alt=""></button>` : `<i>${i + 1}</i>`).join('');
+  $('left').textContent = note || (left ? t(`Room for ${left} more. Tap something in the box to take it out.`, `Noch Platz für ${left}. Zum Herausnehmen einfach antippen.`, `Свободных мест: ${left}. Чтобы убрать, нажмите на выпечку в коробке.`) : t('That’s a full box. Nice choice.', 'Die Schachtel ist voll. Gute Wahl.', 'Коробка полная. Хороший выбор.'));
+  $('pay').textContent = t('Order for tomorrow', 'Für morgen bestellen', 'Заказать на завтра') + (sum ? ' · ' + money(sum) : ''); $('pay').disabled = !box.length; };
+const render = () => `<main id="top"><section class="hero"><div class="bar"><header class="wrap"><a href="#top">${logo()}</a><nav><a href="#menu">${t('What we bake', 'Aus dem Ofen', 'Что печём')}</a><a href="#order">${t('Order', 'Bestellen', 'Заказать')}</a><a href="#brand">${t('Logo and boxes', 'Logo und Schachteln', 'Логотип и коробки')}</a></nav><div>${LANGS.map(x => `<button type="button" class="lang" data-lang="${x}" aria-pressed="${x === lang}">${x.toUpperCase()}</button>`).join('')}</div></header></div>
+<div class="wrap say"><h1>${t('Elbows on the table', 'Ellbogen auf den Tisch', 'Локти на стол')}</h1><p>${t('Order by six in the evening and pick your box up the next morning.', 'Bis 18 Uhr bestellen, am nächsten Morgen abholen.', 'Закажите до шести вечера и заберите коробку утром.')}</p><a class="btn" href="#menu">${t('Fill a box', 'Schachtel füllen', 'Собрать коробку')}</a></div><img src="hero.jpg" alt="${t('Two people with their elbows on the table pull a big cookie apart', 'Zwei Leute mit den Ellbogen auf dem Tisch brechen einen großen Keks', 'Двое, поставив локти на стол, разламывают большое печенье')}"></section>
+<section class="wall"><div class="wrap band" style="padding-bottom:clamp(30px,4vw,56px)"><div class="head" style="margin:0"><h2>${t('Turn the boxes until you get a cookie', 'Schachteln drehen, bis ein Keks auftaucht', 'Крутите коробки, пока не появится печенье')}</h2><div><p>${t('There’s one bent line on every box. Close it into a ring with four of them.', 'Auf jeder Schachtel ist eine gebogene Linie. Vier zusammen ergeben einen Ring.', 'На каждой коробке нарисована изогнутая линия. Соберите из четырёх кольцо.')}</p><div class="row"><button class="btn" type="button" data-mix>${t('Mix them up', 'Mischen', 'Перемешать')}</button><b id="found" role="status"></b></div></div></div></div><div class="tiles" id="tiles"></div></section>
+<section id="menu"><div class="wrap band" style="padding-bottom:clamp(30px,4vw,56px)"><h2>${t('Out of the oven at seven', 'Um sieben aus dem Ofen', 'В семь утра достаём из печи')}</h2></div><ul class="goods">${GOODS.map(g => `<li class="g" style="background:${g.c};color:${g.w ? '#fff' : 'inherit'}"><figure><img src="${g.id}.jpg" alt="${t(...g.n)}" loading="lazy"></figure><div><h3>${t(...g.n)}</h3><p>${t(...g.d)}</p><div class="buy"><b>${money(g.p)}</b><button class="btn" type="button" data-in="${g.id}" aria-label="${t('Put in the box', 'In die Schachtel', 'Положить в коробку')}: ${t(...g.n)}">${t('Put in the box', 'In die Schachtel', 'В коробку')}</button></div></div></li>`).join('')}</ul></section>
+<section class="order band" id="order"><div class="wrap"><div><h2>${t('Your box of six', 'Ihre Sechserschachtel', 'Ваша коробка на шесть штук')}</h2><p id="left" role="status"></p><button class="btn" type="button" id="pay"></button></div><div class="six" id="six"></div></div></section>
+<section id="brand"><div class="wrap band" style="padding-bottom:clamp(30px,4vw,56px)"><h2>${t('Boxes people don’t throw away', 'Schachteln, die man behält', 'Коробки, которые жалко выбросить')}</h2></div><div class="packs">
+<div class="p"><div style="position:absolute;left:50%;top:50%;translate:-50% -50%;height:100%;aspect-ratio:1"><img src="box.jpg" alt="${t('Blue box with the bent line pattern', 'Blaue Schachtel mit Linienmuster', 'Голубая коробка с узором из изогнутых линий')}"><svg class="art" viewBox="0 0 300 300" preserveAspectRatio="none" style="left:16.6%;top:20%;width:65.700%;height:64%;color:var(--ink)">${art(3, 3, [0, 1, 0, 1, 0, 1, 1, 0, 0])}</svg><div style="position:absolute;left:16.6%;top:41.300%;width:65.700%;height:21.400%;background:#f8de69;display:grid;place-items:center">${logo('width:62%;translate:0 -8%')}</div></div></div>
+<div class="p" style="background:#84101a"><img src="bag.jpg" alt="${t('Yellow paper bag with the logo', 'Gelbe Papiertüte mit Logo', 'Жёлтый бумажный пакет с логотипом')}" class="in"><div class="art" style="left:50%;top:0;height:100%;aspect-ratio:4/5;translate:-50%;container-type:inline-size"><div style="position:absolute;left:26%;top:41%;width:48%">${logo('width:100%')}<p style="font:900 4.7cqw/1 Vollkorn,serif;margin-top:9%;white-space:nowrap;text-align:center">${t('Elbows on the table', 'Ellbogen auf den Tisch', 'Локти на стол')}</p></div></div></div>
+<div class="p" style="background:#9ed1f1"><div style="position:absolute;left:50%;top:50%;translate:-49.400% -50%;height:100%;aspect-ratio:1"><img src="tin.jpg" alt="${t('Red cookie tin with the logo', 'Rote Keksdose mit Logo', 'Красная банка для печенья с логотипом')}"><svg style="position:absolute;left:13.700%;top:7.800%;width:71.500%;height:71.500%" viewBox="-100 -100 200 200" fill="none" stroke="#9ed1f1" stroke-width="9"><path stroke-linejoin="round" d="${edge}"/></svg><div style="position:absolute;left:29.4%;top:35.6%;width:40%;color:#f8de69">${logo('width:100%')}</div></div></div></div></section>
+<section class="brand band"><div class="wrap"><h2>${t('How the look fits together', 'So passt alles zusammen', 'Как это всё придумано')}</h2><div class="sheet">${logo('width:100%')}<div><h3>${t('The letters are elbows', 'Buchstaben mit Ellbogen', 'Буквы согнуты в локтях')}</h3><p>${t('We drew the logo from one thick line that only ever bends or runs straight. The o is a cookie, and someone has started on it. The same bend goes on every box, so two boxes side by side always join up.', 'Das Logo besteht aus einer dicken Linie, die gerade läuft oder abknickt. Das o ist ein angebissener Keks. Derselbe Bogen sitzt auf jeder Schachtel, deshalb passen zwei nebeneinander immer zusammen.', 'Логотип нарисован одной толстой линией: она либо идёт прямо, либо сгибается. Буква «o» — это печенье, которое уже начали есть. Такой же изгиб есть на каждой коробке, поэтому рядом они всегда складываются в общий рисунок.')}</p></div></div>
+<div class="cols"><span style="background:#9ed1f1">${t('Sky', 'Himmel', 'Небо')}<br>#9ED1F1</span><span style="background:#f8de69">${t('Butter', 'Butter', 'Масло')}<br>#F8DE69</span><span style="background:#7f0c14;color:#fff">${t('Cherry', 'Kirsche', 'Вишня')}<br>#7F0C14</span><span style="background:#4a0f1b;color:#fff">${t('Jam', 'Marmelade', 'Варенье')}<br>#4A0F1B</span></div></div></section></main>
+<footer><div class="wrap">${logo()}<p>${t('This is a sample. The bakery is made up, the photos were created with AI, and the order button doesn’t send anything. The logo, pattern and website were made for this sample.', 'Das ist ein Beispiel. Die Bäckerei ist erfunden, die Fotos sind mit KI erstellt, und der Bestellknopf verschickt nichts. Logo, Muster und Website sind eigens dafür entstanden.', 'Это образец. Пекарня выдумана, фотографии сделаны с помощью ИИ, кнопка заказа ничего не отправляет. Логотип, узор и сайт сделаны специально для этого образца.')}</p></div></footer>`;
+const draw = () => { document.documentElement.lang = lang; $('app').innerHTML = render(); wall(); six(); };
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const d = b.dataset;
+  if (d.lang) { lang = d.lang; try { localStorage.lang = lang; } catch {} note = ''; draw(); document.querySelector(`[data-lang=${lang}]`).focus({ preventScroll: true }); }
+  if (d.t) { const i = +d.t; turns[i]++; b.firstElementChild.style.rotate = turns[i] * 90 + 'deg'; pops(); }
+  if ('mix' in d) { turns = turns.map(v => v + (Math.random() < .5 ? 1 : 2)); document.querySelectorAll('.t svg').forEach((s, i) => { s.style.rotate = turns[i] * 90 + 'deg'; }); pops(); }
+  if (d.in) { if (box.length < 6) { box.push(d.in); note = ''; } else note = t('The box is full. Take something out first.', 'Die Schachtel ist voll. Erst etwas herausnehmen.', 'Коробка уже полная. Сначала что-нибудь уберите.'); six();
+    b.textContent = box.length < 6 ? `${box.length} / 6` : t('Box is full', 'Schachtel voll', 'Коробка полная'); clearTimeout(b.z); b.z = setTimeout(() => { b.textContent = t('Put in the box', 'In die Schachtel', 'В коробку'); }, 1200); }
+  if (d.out) { box.splice(+d.out, 1); note = ''; six(); }
+  if (b.id === 'pay') { note = t('Thanks! This is a sample, so nothing was ordered.', 'Danke! Das ist nur ein Beispiel, es wurde nichts bestellt.', 'Спасибо! Это образец, поэтому заказ никуда не ушёл.'); six(); }
+});
+addEventListener('resize', () => { if (size()[0] !== C) { lay(); wall(); } });
+lay(); draw();
+}
+</script>
+</body>
+</html>
