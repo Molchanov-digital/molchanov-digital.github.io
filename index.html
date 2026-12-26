@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dmytro builds websites</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffc917'/%3E%3Cpath d='M9 7h7a9 9 0 0 1 0 18H9z' fill='%23141414'/%3E%3C/svg%3E">
+<meta name="description" content="Dmytro builds websites for small businesses. See the sample sites and send a request.">
+<meta property="og:title" content="Dmytro builds websites">
+<meta property="og:description" content="Websites for small businesses. See my work and send a request.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://molchanov-digital.github.io/">
+<meta property="og:image" content="https://molchanov-digital.github.io/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Geologica:wght@500&family=Onest:wght@400;500;700&family=Prata&family=Rubik:wght@800&family=Sofia+Sans+Extra+Condensed:wght@900&family=Unbounded:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light;--y:#ffc917;--ink:#141414}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.6 Onest,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"Arial Black",sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.035em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.5vw,84px)}h2{font-size:clamp(30px,3.9vw,56px)}h3{font-size:23px;letter-spacing:-.02em;line-height:1.25}
+p,ul,ol{margin:0;padding:0}li{list-style:none}a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid #2456ff;outline-offset:3px}
+.wrap{max-width:1360px;margin-inline:auto;padding-inline:max(20px,4vw)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:10px 30px;border:0;border-radius:99px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;transition:transform .2s}.btn:hover{transform:translateY(-3px)}.btn.w{background:#fff;color:var(--ink)}
+.hero{background:var(--y);min-height:min(900px,100svh);display:flex;flex-direction:column;overflow:hidden}
+header{display:flex;align-items:center;gap:28px;padding-block:20px;width:100%}.logo{font:700 20px Unbounded,"Arial Black",sans-serif;letter-spacing:-.03em;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:26px}nav a{text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.lang{border:0;background:none;min-width:38px;min-height:44px;font-weight:500}.lang[aria-pressed=true]{font-weight:700;box-shadow:inset 0 -3px}
+.first{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;width:100%;padding-block:24px 56px}
+.first p{max-width:31em;margin:26px 0 34px}
+.stack{position:relative;height:clamp(380px,43vw,620px)}
+.stack .win{position:absolute;width:86%;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.stack .win:nth-child(1){left:26%;top:0;transform:rotate(7deg)}.stack .win:nth-child(2){left:4%;top:20%;transform:rotate(-5deg)}.stack .win:nth-child(3){left:24%;top:44%;transform:rotate(2deg)}
+.stack:hover .win:nth-child(1){transform:rotate(9deg) translate(16px,-14px)}.stack:hover .win:nth-child(2){transform:rotate(-7deg) translate(-14px,0)}.stack:hover .win:nth-child(3){transform:rotate(1deg) translateY(12px)}
+.win{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -18px #0007,0 0 0 1px #0002}
+.win::before{content:"";display:block;height:26px;background:radial-gradient(circle at 18px 13px,#d4d4d4 4.5px,transparent 5px),radial-gradient(circle at 34px 13px,#d4d4d4 4.5px,transparent 5px),radial-gradient(circle at 50px 13px,#d4d4d4 4.5px,transparent 5px),#fff}
+.shot{position:relative;aspect-ratio:16/10;container-type:inline-size;isolation:isolate}.shot img{position:absolute;inset:0;z-index:-1}.shot b{position:absolute;color:#fff;font-weight:400;line-height:1;text-wrap:balance}
+.job{color:#fff;padding-block:clamp(56px,7vw,110px)}.job .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,6vw,90px);align-items:center}.job:nth-child(even) .win{order:2}.job:nth-child(even) .wrap{grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
+.job .win{border:0;padding:0;width:100%;display:block;text-align:left;transition:transform .4s}.job .win:hover{transform:scale(1.015)}.job p{margin:20px 0 30px}.job.lite{color:#06222d}
+.band{padding-block:clamp(64px,8vw,130px)}
+.do{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;margin-top:48px}.do li{border-top:5px solid var(--y);padding-top:22px}.do p{margin-top:12px}
+.brief{background:var(--y)}.brief .wrap,.me .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,100px);align-items:start}
+.ticks{display:grid;gap:10px;margin-top:32px}.ticks label{display:flex;align-items:center;gap:14px;background:#fff;border-radius:14px;min-height:58px;padding:10px 20px;cursor:pointer;font-weight:500}.ticks input{width:22px;height:22px;accent-color:var(--ink);flex:none}.ticks label:has(:checked){background:var(--ink);color:#fff}.ticks label:has(:checked) input{accent-color:var(--y)}
+.note{background:#fff;border-radius:18px;padding:clamp(22px,3vw,38px);display:grid;gap:18px}.note textarea{width:100%;height:330px;border:0;resize:vertical;background:none;line-height:1.6}.small{font-size:15px;line-height:1.55}
+.me ol{counter-reset:n}.me li{padding:20px 0;border-top:2px solid var(--ink)}.me li p{margin-top:6px}
+footer{background:var(--ink);color:#fff;padding-block:40px}footer .wrap{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}footer p{max-width:46em}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding:0;background:#222;color:#fff}dialog[open]{display:flex;flex-direction:column}
+.tools{display:flex;align-items:center;gap:10px;padding:10px max(14px,2vw)}.tools b{margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tools button{min-height:44px;padding:6px 18px;border:0;border-radius:99px;background:#444;color:#fff;font-weight:500}.tools [aria-pressed=true]{background:var(--y);color:var(--ink)}
+.stage{flex:1;min-height:0;display:flex;justify-content:center}.stage iframe{border:0;background:#fff;width:100%;height:100%}.stage.phone{padding:14px}.stage.phone iframe{width:390px;max-width:100%;border-radius:28px;max-height:844px}
+@media(max-width:900px){nav{display:none}.first,.job .wrap,.job:nth-child(even) .wrap,.brief .wrap,.me .wrap{grid-template-columns:minmax(0,1fr)}.job:nth-child(even) .win{order:0}.do{grid-template-columns:1fr 1fr}.stack{height:min(76vw,560px)}.stack .win{width:78%}}
+@media(max-width:600px){.do{grid-template-columns:minmax(0,1fr)}.size{display:none}.first{padding-block:14px 40px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+// Shared by every site: languages, redraw without losing typed text, demo forms.
+const LANGS = ['en', 'de', 'ru'];
+let lang = 'en';
+try { lang = LANGS.includes(localStorage.lang) ? localStorage.lang : 'en'; } catch {}
+
+const $ = id => document.getElementById(id);
+const t = (...words) => words[LANGS.indexOf(lang)] ?? words[0];
+const money = n => new Intl.NumberFormat({ en: 'en-GB', de: 'de-DE', ru: 'ru-RU' }[lang],
+  { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n);
+const langButtons = () => LANGS.map(x =>
+  `<button type="button" class="lang" data-lang="${x}" aria-pressed="${x === lang}">${x.toUpperCase()}</button>`).join('');
+
+// Draws the page and puts back whatever the visitor had typed.
+function start(render, after = () => {}) {
+  const draw = () => {
+    const typed = [...document.querySelectorAll('input[id],textarea[id],select[id]')]
+      .map(e => [e.id, e.type === 'checkbox' ? e.checked : e.value]);
+    document.documentElement.lang = lang;
+    $('app').innerHTML = render();
+    for (const [id, v] of typed) {
+      const e = $(id);
+      if (e) e.type === 'checkbox' ? e.checked = v : e.value = v;
+    }
+    after();
+  };
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-lang]');
+    if (b) {
+      lang = b.dataset.lang;
+      try { localStorage.lang = lang; } catch {}
+      draw();
+      document.querySelector(`[data-lang=${lang}]`)?.focus({ preventScroll: true });
+    }
+    if (e.target.closest('[data-close]') || e.target.tagName === 'DIALOG') e.target.closest('dialog')?.close();
+    if (e.target.closest('nav a')) document.querySelector('.menu')?.removeAttribute('open');
+  });
+  document.addEventListener('submit', e => {
+    e.preventDefault();
+    const note = e.target.querySelector('[role=status]');
+    if (note) note.textContent = t(
+      'Thanks! This is a demo site, so nothing was actually sent.',
+      'Danke! Das ist nur eine Demo, es wurde nichts verschickt.',
+      'Спасибо! Это демо-сайт, поэтому заявка никуда не ушла.');
+    e.target.reset();
+  });
+  draw();
+}
+
+{
+// f: headline style inside the picture, in the project's own typeface
+const JOBS = [
+  { id: 'card', img: 'card/cover.png', c: '#c93317', f: 'display:none', h: ['', '', ''], n: ['Digital business card', 'Digitale Visitenkarte', 'Цифровая визитка'],
+    d: ['A business card that opens on a phone. People tap to call or email, or scan the code to save the contact. Go on, tap the lamp.', 'Eine Visitenkarte fürs Handy. Antippen und anrufen, eine Mail schreiben oder den Kontakt per QR-Code speichern. Tippen Sie mal auf die Lampe.', 'Визитка, которая открывается на телефоне. Можно сразу позвонить, написать или сохранить контакт по QR-коду. А теперь нажмите на лампу.'] },
+  { id: 'stamps', img: 'stamps/cover.png', c: '#1546b0', f: 'display:none', h: ['', '', ''], n: ['Stamp shop', 'Stempelshop', 'Магазин печатей'],
+    d: ['Customers put together their own stamp: text, logo, signature, size and ink. They see the print straight away, next to a ruler, and send the finished design to ask for a price.', 'Kunden stellen ihren Stempel selbst zusammen: Text, Logo, Unterschrift, Größe und Farbe. Der Abdruck ist sofort zu sehen, mit Lineal daneben. Dann fragen sie mit dem fertigen Entwurf nach dem Preis.', 'Покупатель сам собирает печать: текст, логотип, подпись, размер, цвет чернил. Оттиск сразу виден на экране, рядом линейка. Остаётся отправить макет и узнать цену.'] },
+  { id: 'estate', img: 'estate/villa.jpg', c: '#561019', f: 'font-family:Prata,serif;font-size:7cqw;left:6%;top:12%;width:52%;line-height:1.12', h: ['Find your home in Croatia', 'Ihr Zuhause in Kroatien', 'Найдите свой дом в Хорватии'], n: ['Real estate agency', 'Immobilienbüro', 'Агентство недвижимости'],
+    d: ['Buyers can search by area and price, save the homes they like and work out the monthly payments. Sellers get a rough idea of what their place is worth.', 'Käufer filtern nach Region und Preis, merken sich Favoriten und rechnen die Monatsrate aus. Verkäufer erfahren, was ihr Haus ungefähr wert ist.', 'Покупатель подбирает дом по району и цене, откладывает понравившиеся и считает ипотеку. А продавец может узнать, сколько примерно стоит его дом.'] },
+  { id: 'travel', img: 'travel/lake.jpg', c: '#05343a', f: 'font-family:Geologica,sans-serif;font-weight:500;font-size:9.5cqw;letter-spacing:-.03em;left:8%;right:8%;top:14%;text-align:center', h: ['Get away from the crowds', 'Weit weg vom Trubel', 'Подальше от толпы'], n: ['Travel company', 'Reiseveranstalter', 'Турфирма'],
+    d: ['Five trips with a full itinerary. Choose the month and how many of you are going, and you’ll see the price straight away.', 'Fünf Reisen mit genauem Tagesprogramm. Monat und Personenzahl auswählen, und der Preis steht sofort da.', 'Пять туров с программой на каждый день. Выбираете месяц, указываете, сколько вас едет, и сразу видите цену.'] },
+  { id: 'fitness', img: 'fitness/lift.jpg', c: '#b3261a', f: 'font-family:"Sofia Sans Extra Condensed",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:17cqw;line-height:.86;left:4%;bottom:7%;width:62%', h: ['Get stronger', 'Werde stärker', 'Станьте сильнее'], n: ['Personal trainer', 'Personal Trainer', 'Фитнес-тренер'],
+    d: ['A training plan for the week, plus a calculator that tells you which plates to put on the bar.', 'Ein Trainingsplan für die Woche und ein Rechner, der zeigt, welche Scheiben auf die Stange kommen.', 'План тренировок на неделю и калькулятор, который подсказывает, какие блины вешать на штангу.'] },
+  { id: 'massage', img: 'massage/room.jpg', c: '#2f1728', f: 'font-family:Forum,serif;color:#f3e3da;font-size:10cqw;left:6%;top:30%;width:46%', h: ['Time to unwind', 'Zeit zum Abschalten', 'Время отдохнуть'], n: ['Massage studio', 'Massagepraxis', 'Массажный кабинет'],
+    d: ['Clients choose a massage, book a free slot and can order a gift voucher with the recipient’s name on it.', 'Massage aussuchen, freien Termin buchen oder einen Gutschein mit Namen verschenken.', 'Можно выбрать массаж, записаться на свободное время или заказать подарочный сертификат с именем.'] },
+  { id: 'swim', img: 'swim/cover.jpg', c: '#50d2e6', lite: 1, f: 'display:none', h: ['', '', ''], n: ['Swimming teacher', 'Schwimmlehrerin', 'Тренер по плаванию'],
+    d: ['A bright, simple one-page site with hand-drawn style pictures and a booking form. It comes in five languages.', 'Eine fröhliche Seite mit Illustrationen und Anmeldeformular, in fünf Sprachen.', 'Яркий сайт на одну страницу: рисунки, цены и запись на занятие. Работает на пяти языках.'] },
+  { id: 'tasks', img: 'tasks/cover.png', c: '#16130a', f: 'display:none', h: ['', '', ''], n: ['Task list', 'Aufgabenliste', 'Список дел'],
+    d: ['Add a task, give it a date and tick it off when it’s done. If you delete something by mistake, you can bring it back. It works on phones too.', 'Aufgabe eintragen, Datum dazu, abhaken. Aus Versehen gelöscht? Lässt sich zurückholen. Läuft auch auf dem Handy.', 'Записываете дело, ставите дату и отмечаете, когда сделали. Случайно удалили? Можно вернуть. На телефоне тоже удобно.'] }
+];
+
+const NEED = [
+  ['Build a one-page website', 'Eine neue Landingpage', 'Сделать лендинг'], ['Build a website with several pages', 'Eine Website mit mehreren Seiten', 'Сделать сайт на несколько страниц'],
+  ['Make my site look right on phones', 'Darstellung am Handy verbessern', 'Поправить сайт на телефоне'], ['Fix a contact form', 'Kontaktformular reparieren', 'Починить форму заявки'],
+  ['Put my finished site online', 'Fertige Website online stellen', 'Выложить готовый сайт в интернет'], ['Add another language', 'Weitere Sprache ergänzen', 'Добавить ещё один язык']
+];
+const ticked = new Set([0]);
+const needs = () => NEED.filter((_, i) => ticked.has(i)).map(n => '- ' + t(...n)).join('\n') || '- ';
+let open = null, phone = false;
+const win = (j, tag = 'div', extra = '') => `<${tag} class="win" ${extra}><span class="shot" style="display:block"><img src="${j.img}" alt="${t(...j.n)}"><b style="${j.f.replace(/"/g, "'")}">${t(...j.h)}</b></span></${tag}>`;
+const links = () => `<a href="#work">${t('Work', 'Arbeiten', 'Работы')}</a><a href="#do">${t('Services', 'Leistungen', 'Услуги')}</a><a href="#brief">${t('Get in touch', 'Anfrage', 'Заказать')}</a><a href="#me">${t('About', 'Über mich', 'Обо мне')}</a>`;
+const brief = () => `${t('Hi Dmytro,', 'Hallo Dmytro,', 'Дмитрий, здравствуйте!')}\n\n${t('Here’s what I need:', 'Es geht um Folgendes:', 'Что нужно сделать:')}\n${needs()}\n\n${t('Link to my current site, if there is one: ', 'Link zur jetzigen Website, falls vorhanden: ', 'Ссылка на сайт, если он уже есть: ')}\n${t('I have the text and photos: yes / no', 'Texte und Fotos vorhanden: ja / nein', 'Тексты и фото есть: да / нет')}\n${t('I need it by: ', 'Gewünschter Termin: ', 'Когда нужно: ')}\n${t('My budget: ', 'Budget: ', 'Бюджет: ')}`;
+
+const render = () => `<main id="top"><section class="hero"><header class="wrap"><a class="logo" href="#top">Dmytro</a><nav>${links()}</nav><div>${langButtons()}</div></header>
+<div class="wrap first"><div><h1>${t('I build websites for small businesses', 'Websites für kleine Unternehmen', 'Делаю сайты для малого бизнеса')}</h1><p>${t('Whether you need a new site or have one that was never finished, I can help. We agree on the price and the deadline first, and I show you how it’s going as I work.', 'Sie brauchen eine neue Website oder kommen mit der alten nicht weiter? Ich helfe Ihnen. Preis und Termin klären wir vorab, und unterwegs zeige ich Ihnen den aktuellen Stand.', 'Сделаю сайт с нуля или доведу до ума тот, что у вас уже есть. О цене и сроках договоримся сразу, а по ходу работы буду показывать, что получается.')}</p><a class="btn" href="#work">${t('See my work', 'Zu den Arbeiten', 'Посмотреть работы')}</a></div><div class="stack" aria-hidden="true">${[JOBS[2], JOBS[3], JOBS[0]].map(j => win(j)).join('')}</div></div></section>
+<div id="work">${JOBS.map((j, i) => `<section class="job ${j.lite ? 'lite' : ''}" style="background:${j.c}"><div class="wrap">${win(j, 'button', `type="button" data-open="${i}" aria-label="${t('View website', 'Website ansehen', 'Открыть сайт')}: ${t(...j.n)}"`)}<div><h2>${t(...j.n)}</h2><p>${t(...j.d)}</p><button type="button" class="btn w" data-open="${i}">${t('View website', 'Website ansehen', 'Открыть сайт')}</button></div></div></section>`).join('')}</div>
+<section class="band" id="do"><div class="wrap"><h2>${t('How I can help', 'Was ich für Sie tun kann', 'Чем могу помочь')}</h2><ul class="do">${[
+  [['A new website', 'Neue Website', 'Новый сайт'], ['One page or several, for your business, your services or an event.', 'Eine Seite oder mehrere, für Ihr Geschäft, Ihr Angebot oder eine Veranstaltung.', 'Лендинг или сайт на несколько страниц: для мастера, студии, кафе или мероприятия.']],
+  [['Fixes', 'Fehler beheben', 'Ремонт сайта'], ['Does the page fall apart on a phone? Does a button do nothing? Send me the link and I’ll take a look.', 'Am Handy ist alles verrutscht? Ein Button reagiert nicht? Schicken Sie mir den Link, ich sehe es mir an.', 'На телефоне всё съехало? Кнопка не нажимается? Заявки не приходят? Пришлите ссылку, я посмотрю.']],
+  [['Getting online', 'Online stellen', 'Запуск'], ['You made a site with AI and don’t know what to do next? I’ll connect your domain and put it online.', 'Sie haben mit KI eine Website gebaut und wissen nicht weiter? Ich verbinde Ihre Domain und stelle sie online.', 'Собрали сайт с помощью ИИ и не знаете, что с ним делать дальше? Подключу домен и выложу в интернет.']],
+  [['Another language', 'Weitere Sprachen', 'Ещё один язык'], ['I can add a second or third language to your site. Just have a native speaker look over the text before it goes live.', 'Ihre Website bekommt eine zweite oder dritte Sprache. Den Text sollte zum Schluss noch ein Muttersprachler lesen.', 'Добавлю на сайт второй или третий язык. Перед запуском текст лучше показать носителю языка.']]
+].map(([a, b]) => `<li><h3>${t(...a)}</h3><p>${t(...b)}</p></li>`).join('')}</ul></div></section>
+<section class="brief band" id="brief"><div class="wrap"><div><h2>${t('What do you need?', 'Was brauchen Sie?', 'Что нужно сделать?')}</h2><div class="ticks">${NEED.map((n, i) => `<label><input type="checkbox" id="n-${i}" data-need="${i}" ${ticked.has(i) ? 'checked' : ''}>${t(...n)}</label>`).join('')}</div></div>
+<div class="note"><label for="msg"><h3>${t('Your message to me', 'Ihre Nachricht an mich', 'Сообщение для меня')}</h3></label><textarea id="msg" spellcheck="false"></textarea><button class="btn" type="button" id="copy">${t('Copy text', 'Text kopieren', 'Скопировать текст')}</button><p class="small" role="status" id="copied">${t('Copy this and send it to me in our chat.', 'Kopieren Sie den Text und schicken Sie ihn mir im Chat.', 'Скопируйте текст и отправьте мне в чат.')}</p></div></div></section>
+<section class="me band" id="me"><div class="wrap"><div><h2>${t('About me', 'Über mich', 'Обо мне')}</h2><p style="margin-top:24px;max-width:32em">${t('I’m Dmytro. I use AI tools to build websites, then go through everything myself: the buttons, the forms, how it looks on a phone. I’ve also made my own app for Android and the web.', 'Ich heiße Dmytro. Meine Websites baue ich mit KI-Tools. Danach teste ich alles selbst: Buttons, Formulare und die Ansicht am Handy. Außerdem habe ich eine eigene App für Android und den Browser entwickelt.', 'Меня зовут Дмитрий. Сайты делаю с помощью ИИ, а потом сам всё проверяю: кнопки, формы, как смотрится на телефоне. Ещё у меня есть своё приложение для Android и браузера.')}</p></div><ol>${[
+  [['Did you make these for real clients?', 'Sind das echte Kundenprojekte?', 'Это сайты настоящих заказчиков?'], ['No. I made up the businesses to show you what I can do.', 'Nein, die Firmen habe ich mir ausgedacht. So sehen Sie, was ich kann.', 'Нет, фирмы я придумал сам, чтобы показать, что умею.']],
+  [['What if my project is too difficult?', 'Und wenn mein Projekt zu schwierig ist?', 'А если задача окажется слишком сложной?'], ['I’ll tell you before we start, not halfway through.', 'Dann sage ich Ihnen das gleich und nicht erst mittendrin.', 'Скажу об этом сразу, до начала работы.']],
+  [['How do we keep in touch?', 'Wie bleiben wir in Kontakt?', 'Как будем общаться?'], ['By chat. I use a translator, so write in whatever language suits you.', 'Per Chat. Schreiben Sie ruhig auf Deutsch, ich nutze einen Übersetzer.', 'В чате. Можно на любом языке, я пользуюсь переводчиком.']]
+].map(([a, b]) => `<li><h3>${t(...a)}</h3><p>${t(...b)}</p></li>`).join('')}</ol></div></section></main>
+<footer><div class="wrap"><a class="logo" href="#top">Dmytro</a><p class="small">${t('The businesses, people and prices on these sites are made up, and the photos were created with AI.', 'Firmen, Personen und Preise auf diesen Websites sind erfunden, die Fotos sind mit KI erstellt.', 'Фирмы, люди и цены на этих сайтах придуманы, фотографии сделаны с помощью ИИ.')}</p></div></footer>
+<dialog id="view" aria-label="${t('Website preview', 'Website-Vorschau', 'Просмотр сайта')}"><div class="tools"><b id="v-name"></b><button class="size" type="button" data-size="0">${t('Desktop', 'Computer', 'Компьютер')}</button><button class="size" type="button" data-size="1">${t('Phone', 'Handy', 'Телефон')}</button><button type="button" data-close>${t('Close', 'Schließen', 'Закрыть')}</button></div><div class="stage" id="stage"></div></dialog>`;
+
+const show = j => { const f = document.createElement('iframe'); phone = false; f.src = j.id + '/index.html'; f.title = t(...j.n); $('v-name').textContent = f.title; $('stage').replaceChildren(f); size(); if (!$('view').open) $('view').showModal(); };
+// A link ending in #estate, #travel, #fitness, #massage, #swim, #tasks, #stamps or #card opens that project
+const fromHash = () => { const j = JOBS.find(j => '#' + j.id === location.hash); if (j) show(j); else if ($("view").open) $("view").close(); };
+const size = () => { $('stage').classList.toggle('phone', phone); document.querySelectorAll('[data-size]').forEach(b => b.setAttribute('aria-pressed', !!+b.dataset.size === phone)); };
+start(render, () => {
+  $('msg').value = brief();
+  $('view').onclose = () => { $('stage').textContent = ''; if (JOBS.some(j => '#' + j.id === location.hash)) try { history.replaceState(null, '', '#work'); } catch {} };
+  $('copy').onclick = async () => {
+    try { await navigator.clipboard.writeText($('msg').value); $('copied').textContent = t('Copied! Now paste it into our chat.', 'Kopiert! Jetzt nur noch in den Chat einfügen.', 'Скопировано! Теперь вставьте в наш чат.'); }
+    catch { $('msg').select(); $('copied').textContent = t('I’ve selected the text for you. Press Ctrl+C to copy it.', 'Der Text ist markiert. Mit Strg+C können Sie ihn kopieren.', 'Текст выделен, нажмите Ctrl+C.'); }
+  };
+});
+document.addEventListener('change', e => { const n = e.target.dataset?.need; if (n == null) return; const old = needs(); e.target.checked ? ticked.add(+n) : ticked.delete(+n); $('msg').value = $('msg').value.replace(old, needs); });
+document.addEventListener('click', e => {
+  const o = e.target.closest('[data-open]'), s = e.target.closest('[data-size]');
+  // Opening adds a step to the history, so the phone's back gesture closes the project, not the site
+  if (o) { const j = JOBS[o.dataset.open]; if (location.hash === "#" + j.id) show(j); else location.hash = j.id; }
+  if (s) { phone = s.dataset.size === '1'; size(); }
+});
+addEventListener('hashchange', fromHash); fromHash();
+const hot = window.claude?.hot;
+hot?.snapshot?.(() => ({ need: [...ticked], msg: $('msg').value }));
+hot?.ready?.(d => { if (!d?.need) return; ticked.clear(); d.need.forEach(i => ticked.add(i)); NEED.forEach((_, i) => { $('n-' + i).checked = ticked.has(i); }); $('msg').value = d.msg; });
+}
+</script>
+</body>
+</html>

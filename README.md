@@ -1,0 +1,18 @@
+# Dmytro Molchanov, websites for small businesses
+
+Live site: https://molchanov-digital.github.io/
+
+Plain HTML, CSS and JavaScript. There is nothing to install or build.
+
+| Folder | What it is |
+| --- | --- |
+| `card` | Digital business card with a QR code. Tap the lamp. |
+| `stamps` | Stamp shop where customers design their own stamp |
+| `tasks` | Task list with dates and undo |
+| `estate` | Real estate agency with search and a mortgage calculator |
+| `travel` | Travel company with five trips and live prices |
+| `fitness` | Personal trainer with a weekly plan and a plate calculator |
+| `massage` | Massage studio with booking and gift vouchers |
+| `swim` | Swimming teacher, one page in five languages |
+
+These are samples, not client projects. The businesses, people and prices are invented, and the photos were made with AI. The forms are demos and send nothing. I build with AI tools and check the result myself.

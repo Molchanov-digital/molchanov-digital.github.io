@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Custom stamp designer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffc917'/%3E%3Cpath d='M9 7h7a9 9 0 0 1 0 18H9z' fill='%23141414'/%3E%3C/svg%3E">
+<meta name="description" content="A stamp shop website with a live stamp designer. Pick self-inking, pre-inked or rubber, choose a size and ink colour, type the text, add a logo and a signature, and see the print at scale beside a ruler, then ask for a price. The page takes on the chosen ink colour. Also: rubber stamp maker, seal designer, quote request form.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..110,400..800&family=Courier+Prime:wght@700&family=Kalam:wght@700&family=Libre+Caslon+Text:wght@700&family=Oswald:wght@600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#design" id="shopName"></a>
+  <nav><a href="#types">Stamps and sizes</a><a href="#quote">Get a price</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<section id="design">
+  <div class="view">
+    <h1>Design your stamp</h1>
+    <div class="paper"><svg id="preview" role="img"></svg></div>
+    <div class="under"><p id="sizeText" aria-live="polite"></p><a class="btn" href="#quote">Get a price</a></div>
+    <p id="warn" role="status" hidden></p>
+  </div>
+
+  <form class="panel" id="controls" autocomplete="off">
+    <div class="row between"><b id="exLabel">Start from an example</b><button type="button" class="link" id="reset">Clear all</button></div>
+    <div class="chips" id="examples" role="group" aria-labelledby="exLabel"></div>
+    <fieldset><legend>Type of stamp</legend><div class="chips" id="type"></div></fieldset>
+    <fieldset><legend>Size</legend><div class="chips" id="size"></div></fieldset>
+    <fieldset><legend>Text</legend><div id="lines"></div><button type="button" class="link" id="addLine">Add a line</button></fieldset>
+    <fieldset><legend>Lettering</legend><div class="chips" id="font"></div></fieldset>
+    <fieldset><legend>Border</legend><div class="chips" id="border"></div></fieldset>
+    <fieldset><legend>Ink colour</legend><div class="chips" id="ink"></div></fieldset>
+    <fieldset><legend>Logo</legend>
+      <div class="row"><label class="file">Choose a picture<input type="file" id="logoFile" accept="image/*"></label><button type="button" class="link" id="logoOff" hidden>Remove logo</button></div>
+      <p class="hint" id="logoHint">A dark logo on a white background works best.</p>
+    </fieldset>
+    <fieldset><legend>Signature</legend>
+      <canvas id="pad" width="800" height="240" aria-label="Draw your signature here"></canvas>
+      <div class="row"><label class="file">Choose a photo of it<input type="file" id="signFile" accept="image/*"></label><button type="button" class="link" id="signOff" hidden>Remove signature</button></div>
+      <p class="hint" id="signHint">Draw it with a finger or a mouse, or add a photo.</p>
+    </fieldset>
+  </form>
+</section>
+
+<section id="types" class="band"><h2>Stamps and sizes</h2><div class="types" id="typeList"></div></section>
+
+<section id="quote" class="band">
+  <div><h2>Get a price</h2><div class="mini"><svg id="mini" aria-hidden="true"></svg></div><dl id="summary"></dl></div>
+  <form id="ask" novalidate>
+    <label for="name">Your name</label><input id="name" autocomplete="name">
+    <label for="reach">Phone or email</label><input id="reach">
+    <label for="qty">How many stamps?</label><input id="qty" type="number" min="1" max="999" value="1" inputmode="numeric">
+    <label for="note">Anything else? (optional)</label><textarea id="note" rows="3"></textarea>
+    <p id="askError" role="alert"></p>
+    <div class="row"><button class="btn" value="whatsapp">Send on WhatsApp</button><button class="btn line" value="email">Send by email</button></div>
+  </form>
+</section>
+</main>
+
+<footer id="contact"><b id="fName"></b><p id="fContact"></p><p>Sample website. The shop and its contact details are made up, and nothing you enter here is sent.</p></footer>
+
+<dialog id="sent" aria-labelledby="sentTitle"><h2 id="sentTitle">Your message is ready</h2><p id="sentWhere"></p><pre id="sentText"></pre><button class="btn" type="button" id="sentClose">Close</button></dialog>
+<div id="toast" role="status" hidden><span>Everything is cleared.</span><button type="button" id="undo">Undo</button></div>
+
+<script src="shop.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

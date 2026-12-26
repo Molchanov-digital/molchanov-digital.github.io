@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Simple task list</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffc917'/%3E%3Cpath d='M9 7h7a9 9 0 0 1 0 18H9z' fill='%23141414'/%3E%3C/svg%3E">
+<meta name="description" content="A task list that runs in the browser. Add tasks with a due date, mark them important, edit, finish and delete them, undo, search and filter by open or finished. Bright sticky-note yellow with black type, works on phone, tablet and desktop. Also: to-do app, task manager, checklist.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="side">
+    <h1>Tasks</h1>
+    <p id="summary" aria-live="polite"></p>
+    <div class="bar"><i id="progress"></i></div>
+
+    <form id="add" autocomplete="off">
+      <label for="title">What needs doing?</label>
+      <input id="title" maxlength="140" placeholder="Call the plumber">
+      <label for="due">Due date (optional)</label>
+      <div id="dueField"></div>
+      <label class="check"><input id="star" type="checkbox"> Important</label>
+      <p id="error" role="alert"></p>
+      <button class="main">Add task</button>
+    </form>
+  </section>
+
+  <section class="list">
+    <div class="tools">
+      <div class="tabs" role="group" aria-label="Show">
+        <button data-show="open">To do</button>
+        <button data-show="done">Finished</button>
+        <button data-show="all">All</button>
+      </div>
+      <label class="hide" for="search">Search tasks</label>
+      <input id="search" type="search" placeholder="Search tasks">
+    </div>
+    <div id="groups"></div>
+    <button id="clear" class="plain">Delete finished tasks</button>
+    <p class="note">Sample website. Tasks are saved only in this browser, on this device.</p>
+  </section>
+</main>
+
+<div id="undo" role="status" hidden><span id="undoText"></span><button id="undoButton">Undo</button></div>
+
+<script src="app.js"></script>
+</body>
+</html>

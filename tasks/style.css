@@ -1,0 +1,106 @@
+/* Colours: change them here and the whole site follows. */
+:root {
+  color-scheme: light dark;
+  --yellow: light-dark(#ffd91f, #ffd91f);
+  --on-yellow: #16130a;
+  --bg: light-dark(#ffffff, #16140c);
+  --ink: light-dark(#16130a, #f7f1dc);
+  --soft: light-dark(#6a6450, #b5ad92);
+  --line: light-dark(#e6e1d0, #3a3524);
+  --late: light-dark(#c3221b, #ff8a7d);
+}
+:root[data-theme=light] { color-scheme: light }
+:root[data-theme=dark] { color-scheme: dark }
+
+* { box-sizing: border-box; min-width: 0 }
+[hidden] { display: none !important }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.5 "Familjen Grotesk", "Segoe UI", sans-serif }
+h1, h2, p { margin: 0 }
+button, input { font: inherit; color: inherit }
+button { cursor: pointer }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 2px }
+.hide { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+
+/* Page: yellow panel on the left, list on the right */
+main { display: grid; grid-template-columns: minmax(300px, 5fr) 8fr; min-height: 100vh }
+.side { background: var(--yellow); color: var(--on-yellow); color-scheme: light }
+.side > * { max-width: 400px; margin-left: auto }
+.side { padding: 48px clamp(20px, 4vw, 56px) }
+.list { padding: 48px clamp(20px, 4vw, 56px); width: 100%; max-width: 860px }
+
+/* Yellow panel */
+h1 { font-size: clamp(52px, 7vw, 92px); line-height: 1; letter-spacing: -.04em }
+#summary { margin-top: 14px; font-size: 19px }
+.bar { height: 12px; margin-top: 14px; border: 2px solid; border-radius: 9px; overflow: hidden }
+.bar i { display: block; height: 100%; width: 0; background: var(--on-yellow); transition: width .3s }
+form { display: grid; gap: 6px }
+#add { margin-top: 40px }
+#add label:not(:first-child) { margin-top: 10px }
+#add input:not([type=checkbox]), .edit input { width: 100%; min-height: 50px; padding: 8px 14px; border: 2px solid; border-radius: 8px; background: #fff; color: #16130a; color-scheme: light }
+/* Date field with its own calendar, so it is in English in every browser */
+.date { position: relative }
+.date > button { width: 100%; min-height: 50px; padding: 8px 14px; border: 2px solid var(--on-yellow); border-radius: 8px; background: #fff; color: #16130a; text-align: left; white-space: nowrap }
+.calendar { position: absolute; z-index: 5; top: calc(100% + 6px); left: 0; width: 308px; padding: 10px; border: 2px solid var(--on-yellow); border-radius: 10px; background: #fff; color: #16130a; box-shadow: 0 10px 30px #0004 }
+.calendar button { min-height: 40px; padding: 0; border: 0; border-radius: 6px; background: none }
+.calendar button:hover { background: #f1ecd9 }
+.month, .days, .foot { display: grid; align-items: center; text-align: center }
+.month { grid-template-columns: 44px 1fr 44px; font-weight: 700 }
+.month button { font-size: 24px; line-height: 1 }
+.days { grid-template-columns: repeat(7, 1fr) }
+.days span { padding: 6px 0; font-size: 14px; color: #6a6450 }
+.days .now { box-shadow: inset 0 0 0 2px #16130a }
+.days .picked { background: #ffd91f; font-weight: 700 }
+.foot { grid-template-columns: 1fr 1fr; margin-top: 6px; border-top: 1px solid #e6e1d0; padding-top: 6px }
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px }
+.check input { width: 22px; height: 22px; accent-color: #16130a }
+#error { font-weight: 700; color: #a11209 }
+.main { min-height: 54px; border: 0; border-radius: 8px; background: #16130a; color: #fff; font-weight: 700 }
+.main:hover { background: #38321d }
+
+/* List */
+.tools { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between }
+.tabs { display: flex; gap: 4px }
+.tabs button { min-height: 46px; padding: 4px 16px; border: 0; border-radius: 8px; background: none }
+.tabs [aria-pressed=true] { background: var(--ink); color: var(--bg) }
+#search { flex: 1 1 180px; max-width: 280px; min-height: 46px; padding: 4px 14px; border: 1px solid var(--soft); border-radius: 8px; background: none }
+h2 { margin-top: 34px; padding-bottom: 8px; font-size: 21px; border-bottom: 2px solid }
+h2.late { color: var(--late) }
+ul { margin: 0; padding: 0; list-style: none }
+li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 8px 0; border-bottom: 1px solid var(--line) }
+.tick { display: grid; place-items: center; flex: none; width: 44px; height: 44px; margin-left: -8px; border: 0; background: none }
+.tick i { display: grid; place-items: center; width: 26px; height: 26px; border: 2px solid var(--ink); border-radius: 6px }
+.tick svg { width: 18px; opacity: 0 }
+.tick[aria-checked=true] i { background: var(--yellow); border-color: var(--yellow); color: var(--on-yellow) }
+.tick[aria-checked=true] svg { opacity: 1 }
+.text { flex: 1 1 150px; overflow-wrap: anywhere }
+.text b { font-weight: 500 }
+.text small { display: block; font-size: 15px; color: var(--soft) }
+.text .late { color: var(--late) }
+.important b { padding: 1px 6px; margin-left: -6px; background: var(--yellow); color: var(--on-yellow); border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone }
+.done b { text-decoration: line-through; color: var(--soft); background: none }
+.plain { min-height: 44px; padding: 4px 10px; border: 0; border-radius: 6px; background: none; color: var(--soft); font-size: 16px }
+.plain:hover { color: var(--ink); text-decoration: underline }
+.edit { flex: 1; grid-template-columns: 1fr 1fr; gap: 10px; padding: 8px 0 }
+.edit > input { grid-column: 1 / -1 }
+.edit > div:last-child { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 10px }
+.edit .main { min-height: 46px; padding: 0 22px; background: var(--ink); color: var(--bg) }
+.empty { padding: 60px 0; font-size: 21px; color: var(--soft) }
+#clear { margin: 20px 0 0 -10px }
+.note { margin-top: 26px; font-size: 15px; color: var(--soft) }
+
+/* Undo message */
+#undo { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); display: flex; align-items: center; gap: 10px; width: max-content; max-width: calc(100% - 32px); padding: 6px 8px 6px 18px; border-radius: 10px; background: #16130a; color: #fff; box-shadow: 0 0 0 1px #57502f, 0 8px 28px #0006 }
+#undo span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+#undo button { flex: none; min-height: 44px; padding: 0 14px; border: 0; background: none; color: #ffd91f; font-weight: 700 }
+
+/* Phone and small tablet */
+@media (max-width: 760px) {
+  main { display: block }
+  .side, .list { padding: 26px 18px }
+  .side > * { max-width: none }
+  h1 { font-size: 52px }
+  #add { margin-top: 22px }
+  #search { max-width: none }
+  .list { padding-bottom: 90px }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Far Meridian Journeys</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffc917'/%3E%3Cpath d='M9 7h7a9 9 0 0 1 0 18H9z' fill='%23141414'/%3E%3C/svg%3E">
+<meta name="description" content="A travel company website for a fictional small-group tour operator. Visitors choose one of five journeys, read it day by day, see the best months and get a price for their group. Full-screen photographs, deep lake green and a red accent. Also: tour agency landing page, trip planner, itinerary site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--deep:#05343a;--mid:#0c4a51;--red:#e8432f;--pale:#dcecea}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--deep);color:#fff;font:300 17px/1.6 Geologica,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;letter-spacing:-.03em;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,8.4vw,124px)}h2{font-size:clamp(34px,5vw,68px)}h3{font-size:clamp(26px,2.6vw,36px)}
+p,ol,ul{margin:0;padding:0}li{list-style:none}a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wrap{max-width:1400px;margin-inline:auto;padding-inline:max(20px,4vw)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 30px;border:0;border-radius:99px;background:var(--red);color:#fff;font-weight:500;text-decoration:none;transition:transform .25s}.btn:hover{transform:translateY(-3px)}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;isolation:isolate}
+.hero>img{position:absolute;inset:0;z-index:-2;object-position:50% 100%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#06252a99,#06252a40 45%,transparent 62%,var(--deep))}
+header{display:flex;align-items:center;gap:30px;padding-block:20px;width:100%}
+.logo{font-weight:700;font-size:21px;letter-spacing:-.03em;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:28px}nav a{text-decoration:none;padding:10px 0;font-weight:400}nav a:hover{text-decoration:underline;text-underline-offset:8px}
+.lang{border:0;background:none;min-width:38px;min-height:44px;font-weight:400}.lang[aria-pressed=true]{font-weight:700;text-decoration:underline;text-underline-offset:7px}
+.menu{display:none}
+.say{padding-top:clamp(28px,5vh,64px);width:100%;text-align:center}.say p{max-width:34em;margin:22px auto 0;font-weight:400}
+.base{margin-top:auto;padding-bottom:44px;width:100%;display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between}.base p{max-width:30em;font-weight:400}
+.band{padding-block:clamp(64px,8vw,130px)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px}
+.arrows{display:flex;gap:10px}.arrows button{width:54px;height:54px;border-radius:50%;border:1px solid #fff8;background:none;font-size:22px}.arrows button:hover{background:#fff;color:var(--deep)}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(20px,4vw) 22px;scroll-padding-inline:max(20px,4vw);scrollbar-width:thin;scrollbar-color:#fff6 transparent}
+.trip{flex:0 0 min(400px,80vw);height:560px;position:relative;scroll-snap-align:start;border:0;border-radius:22px;overflow:hidden;padding:0;text-align:left;isolation:isolate}
+.trip img{position:absolute;inset:0;z-index:-2;transition:transform 1s}.trip:hover img{transform:scale(1.05)}
+.trip::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 42%,#031d20e6)}
+.trip[aria-pressed=true]{box-shadow:0 0 0 5px var(--red)}
+.trip span{position:absolute;inset:auto 26px 26px;display:grid;gap:8px}.trip b{font-size:31px;line-height:1.08;font-weight:500;letter-spacing:-.03em}
+.plan{background:var(--pale);color:#06282c;color-scheme:light}.plan .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,96px);align-items:start}
+.plan .lead{margin:20px 0 40px;max-width:36em;font-size:19px}
+.days li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:6px 20px;padding:22px 0;border-top:1px solid #06282c40}.days b{font-weight:500;font-size:20px;line-height:1.3}.days span{font-weight:500;color:#b52a19}.days p{grid-column:2}
+.calc{background:#fff;border-radius:22px;padding:clamp(22px,3vw,38px);display:grid;gap:24px;position:sticky;top:20px}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;align-items:end;height:120px;margin-top:12px}
+.months button{border:0;padding:0;height:100%;background:none;display:grid;grid-template-rows:1fr 24px;font-size:13px;color:#06282c}
+.months i{align-self:end;display:block;border-radius:5px 5px 0 0;background:#a9c9c7}.months [aria-pressed=true] i{background:var(--red)}.months [aria-pressed=true]{font-weight:700}
+.step{display:flex;align-items:center;justify-content:space-between;gap:12px}.step div{display:flex;align-items:center;gap:6px}.step button{width:46px;height:46px;border-radius:50%;border:1px solid #06282c;background:none;font-size:22px;color:#06282c}.step output{min-width:36px;text-align:center;font-weight:500;font-size:20px}
+.pick{display:grid;grid-template-columns:1fr 1fr;border-radius:14px;overflow:hidden;border:1px solid #06282c}.pick button{border:0;background:none;color:#06282c;min-height:50px;padding:6px}.pick [aria-pressed=true]{background:#06282c;color:#fff}
+.total{font-size:clamp(38px,4vw,54px);font-weight:500;letter-spacing:-.04em;line-height:1}.small{font-size:14px;line-height:1.5}
+.train{position:relative;isolation:isolate;min-height:min(860px,92svh);display:flex;align-items:end}.train>img{position:absolute;inset:0;z-index:-2}.train::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#05343a55,transparent 30%,#05343af2 88%)}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:36px}.rules b{display:block;font-size:44px;font-weight:500;line-height:1.1;letter-spacing:-.04em}
+.join .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,120px)}
+form{display:grid;gap:20px}label{font-size:14px;font-weight:400}form input,form select{width:100%;min-height:54px;border:0;border-radius:12px;background:var(--mid);padding:8px 16px;font-size:17px;margin-top:6px}form option{background:var(--mid)}[role=status]{min-height:28px;font-weight:500}
+footer{border-top:1px solid #fff3;padding-block:36px}footer .wrap{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}footer p{max-width:46em}
+@media(max-width:900px){nav{display:none}header{gap:12px}.menu{display:block;position:relative;z-index:3}.menu summary{list-style:none;min-height:44px;display:flex;align-items:center;font-weight:500;cursor:pointer}.menu nav{display:grid;gap:0;position:absolute;right:0;top:50px;background:var(--deep);padding:14px 24px;border-radius:14px;width:220px}
+.plan .wrap,.join .wrap{grid-template-columns:minmax(0,1fr)}.calc{position:static}.trip{height:480px}}
+@media(max-width:600px){.hero>img{height:80%}.hero::after{background:linear-gradient(#06252a99,#06252a33 40%,transparent 55%,var(--deep) 79%)}.lang{min-width:31px;padding:0}.logo{font-size:17px}.hero>img{object-position:52% 100%}.rules{grid-template-columns:minmax(0,1fr);gap:20px}.days li{grid-template-columns:minmax(0,1fr)}.days p{grid-column:1}.arrows{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+// Shared by every site: languages, redraw without losing typed text, demo forms.
+const LANGS = ['en', 'de', 'ru'];
+let lang = 'en';
+try { lang = LANGS.includes(localStorage.lang) ? localStorage.lang : 'en'; } catch {}
+
+const $ = id => document.getElementById(id);
+const t = (...words) => words[LANGS.indexOf(lang)] ?? words[0];
+const money = n => new Intl.NumberFormat({ en: 'en-GB', de: 'de-DE', ru: 'ru-RU' }[lang],
+  { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n);
+const langButtons = () => LANGS.map(x =>
+  `<button type="button" class="lang" data-lang="${x}" aria-pressed="${x === lang}">${x.toUpperCase()}</button>`).join('');
+
+// Draws the page and puts back whatever the visitor had typed.
+function start(render, after = () => {}) {
+  const draw = () => {
+    const typed = [...document.querySelectorAll('input[id],textarea[id],select[id]')]
+      .map(e => [e.id, e.type === 'checkbox' ? e.checked : e.value]);
+    document.documentElement.lang = lang;
+    $('app').innerHTML = render();
+    for (const [id, v] of typed) {
+      const e = $(id);
+      if (e) e.type === 'checkbox' ? e.checked = v : e.value = v;
+    }
+    after();
+  };
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-lang]');
+    if (b) {
+      lang = b.dataset.lang;
+      try { localStorage.lang = lang; } catch {}
+      draw();
+      document.querySelector(`[data-lang=${lang}]`)?.focus({ preventScroll: true });
+    }
+    if (e.target.closest('[data-close]') || e.target.tagName === 'DIALOG') e.target.closest('dialog')?.close();
+    if (e.target.closest('nav a')) document.querySelector('.menu')?.removeAttribute('open');
+  });
+  document.addEventListener('submit', e => {
+    e.preventDefault();
+    const note = e.target.querySelector('[role=status]');
+    if (note) note.textContent = t(
+      'Thanks! This is a demo site, so nothing was actually sent.',
+      'Danke! Das ist nur eine Demo, es wurde nichts verschickt.',
+      'Спасибо! Это демо-сайт, поэтому заявка никуда не ушла.');
+    e.target.reset();
+  });
+  draw();
+}
+</script>
+<script>
+{
+// m: how good each month is, 0-100. p: sample price per person.
+const TRIPS = [
+  { id: 'lake', p: 2150, d: 7, m: [15, 15, 20, 30, 60, 90, 100, 95, 85, 45, 20, 15], n: ['Lakes of the Dolomites', 'Seen in den Dolomiten', 'Озёра Доломитов'], w: ['Italy', 'Italien', 'Италия'],
+    l: ['Mountain lakes, easy hikes and nights in mountain huts.', 'Bergseen, leichte Wanderungen und Übernachtungen auf der Hütte.', 'Горные озёра, несложные походы и ночёвки в горных домиках.'],
+    s: [['1', ['Arrival in Bolzano', 'Ankunft in Bozen', 'Прилёт и дорога в Больцано'], ['We meet, have dinner and talk through the route.', 'Kennenlernen beim Abendessen, danach besprechen wir die Route.', 'Знакомимся за ужином и обсуждаем маршрут.']], ['2–3', ['Boats on the lake', 'Bootsfahrt auf dem See', 'Катаемся на лодках'], ['We get to the lake early, before the crowds, then walk around it.', 'Morgens sind wir vor allen anderen am See, danach gehen wir einmal rundherum.', 'Приезжаем на озеро рано утром, пока нет людей, потом обходим его пешком.']], ['4–6', ['Hiking in the mountains', 'Wandern von Hütte zu Hütte', 'Поход по горам'], ['We walk four or five hours a day. Your bags go by car wherever there’s a road.', 'Vier bis fünf Stunden Gehzeit am Tag. Das Gepäck fährt mit dem Auto, soweit es eine Straße gibt.', 'Идём по четыре-пять часов в день. Вещи везёт машина, если туда есть дорога.']], ['7', ['Going home', 'Heimreise', 'Едем домой'], ['Coffee in the old town, then your train.', 'Noch ein Kaffee in der Altstadt, dann geht der Zug.', 'Пьём кофе в старом городе и едем на поезд.']]] },
+  { id: 'desert', p: 2480, d: 8, m: [55, 70, 95, 100, 75, 35, 20, 20, 50, 95, 90, 60], n: ['Petra and the desert', 'Petra und die Wüste', 'Петра и пустыня'], w: ['Jordan', 'Jordanien', 'Иордания'],
+    l: ['Ancient Petra, three nights in a desert camp and dinner with a Bedouin family.', 'Die Felsenstadt Petra, drei Nächte im Wüstencamp und Abendessen bei einer Beduinenfamilie.', 'Древняя Петра, три ночи в лагере посреди пустыни и ужин в гостях у бедуинов.'],
+    s: [['1–2', ['Amman', 'Amman', 'Амман'], ['We explore the markets and learn to cook local dishes.', 'Wir bummeln über die Märkte und lernen, einheimische Gerichte zu kochen.', 'Гуляем по рынкам и учимся готовить местные блюда.']], ['3–4', ['Petra', 'Petra', 'Петра'], ['On the first day we go early with a guide. The second day is yours to explore.', 'Am ersten Tag gehen wir früh mit Guide hinein, am zweiten schauen Sie sich allein um.', 'В первый день идём с гидом к самому открытию, во второй гуляете сами.']], ['5–7', ['Wadi Rum desert', 'Wüste Wadi Rum', 'Пустыня Вади-Рам'], ['We go out in the morning and evening, and rest in the shade when it’s hot. At night you can see the Milky Way.', 'Morgens und abends sind wir unterwegs, mittags ruhen wir im Schatten. Nachts sieht man die Milchstraße.', 'Гуляем утром и вечером, в жару отдыхаем в тени. Ночью видно Млечный Путь.']], ['8', ['Flight from Aqaba', 'Rückflug ab Akaba', 'Вылет из Акабы'], ['You’ll have time for a swim in the Red Sea first.', 'Vorher bleibt noch Zeit zum Baden im Roten Meer.', 'Перед вылетом успеете искупаться в Красном море.']]] },
+  { id: 'japan', p: 3900, d: 10, m: [100, 100, 70, 60, 65, 40, 35, 35, 45, 80, 85, 80], n: ['Winter in Japan', 'Winter in Japan', 'Зимняя Япония'], w: ['Tōhoku region', 'Region Tōhoku', 'Регион Тохоку'],
+    l: ['Traditional inns, hot springs in the snow and small mountain villages.', 'Traditionelle Gasthäuser, heiße Quellen im Schnee und kleine Bergdörfer.', 'Традиционные гостиницы, горячие источники среди снега и маленькие горные деревни.'],
+    s: [['1–2', ['Tokyo', 'Tokio', 'Токио'], ['We get over the flight, stroll through an old part of the city and eat ramen.', 'Erst einmal ankommen, durch ein altes Viertel spazieren und Ramen essen.', 'Отдыхаем после перелёта, гуляем по старому району и едим рамен.']], ['3–6', ['Hot springs', 'Heiße Quellen', 'Горячие источники'], ['We stay in an inn with tatami rooms and outdoor hot baths.', 'Wir wohnen in einem Gasthaus mit Tatami-Zimmern und heißem Bad im Freien.', 'Живём в гостинице с татами, купаемся в горячих источниках под открытым небом.']], ['7–9', ['Snowy villages', 'Verschneite Dörfer', 'Снежные деревни'], ['We travel by local train, visit a woodcarver and go snowshoeing.', 'Wir fahren mit der Regionalbahn, besuchen einen Holzschnitzer und machen eine Schneeschuhtour.', 'Ездим на местных поездах, заходим к резчику по дереву и гуляем на снегоступах.']], ['10', ['Going home', 'Heimreise', 'Едем домой'], ['We take the bullet train to the airport.', 'Mit dem Shinkansen zum Flughafen.', 'На скоростном поезде до аэропорта.']]] },
+  { id: 'iceland', p: 2990, d: 8, m: [35, 40, 55, 60, 80, 100, 100, 95, 85, 55, 35, 30], n: ['Iceland’s south coast', 'Islands Südküste', 'Юг Исландии'], w: ['Iceland', 'Island', 'Исландия'],
+    l: ['Waterfalls, black beaches and a walk on a glacier. Pack for any weather.', 'Wasserfälle, schwarze Strände und eine Gletscherwanderung. Packen Sie für jedes Wetter.', 'Водопады, чёрные пляжи и прогулка по леднику. Одежду берите на любую погоду.'],
+    s: [['1', ['Reykjavík', 'Reykjavík', 'Рейкьявик'], ['We settle in, go to a geothermal pool and have dinner together.', 'Ankommen, ins Thermalbad gehen und gemeinsam zu Abend essen.', 'Заселяемся, идём в термальный бассейн и ужинаем вместе.']], ['2–4', ['Waterfalls and beaches', 'Wasserfälle und Strände', 'Водопады и пляжи'], ['We don’t drive far in a day, so there’s plenty of time to walk and take photos.', 'Die Etappen sind kurz, so bleibt genug Zeit zum Laufen und Fotografieren.', 'Переезды короткие, так что хватит времени и погулять, и поснимать.']], ['5–7', ['The glacier', 'Gletscher', 'Ледник'], ['We walk on the ice with a guide and stay at a farm nearby.', 'Mit einem Guide geht es aufs Eis, übernachtet wird auf einem Bauernhof in der Nähe.', 'Выходим на лёд с проводником, а живём рядом на ферме.']], ['8', ['Going home', 'Heimreise', 'Едем домой'], ['A last dip in a hot spring, then the airport.', 'Noch einmal in die heiße Quelle, dann zum Flughafen.', 'Напоследок купаемся в горячем источнике и едем в аэропорт.']]] },
+  { id: 'train', p: 1890, d: 6, m: [20, 25, 45, 75, 100, 95, 80, 80, 100, 85, 35, 25], n: ['The Balkans by train', 'Mit dem Zug über den Balkan', 'По Балканам на поезде'], w: ['From Zagreb to the sea', 'Von Zagreb ans Meer', 'От Загреба до моря'],
+    l: ['Mountains, bridges and small towns through the window, with the sea at the end.', 'Berge, Brücken und kleine Städte vor dem Fenster, und am Ende wartet das Meer.', 'За окном горы, мосты и маленькие города, а в конце пути море.'],
+    s: [['1', ['We set off from Zagreb', 'Abfahrt in Zagreb', 'Выезжаем из Загреба'], ['We meet at the station and get on the evening train.', 'Treffpunkt ist der Bahnhof, abends fährt der Zug los.', 'Встречаемся на вокзале и садимся на вечерний поезд.']], ['2–3', ['Through the mountains', 'Durch die Berge', 'Едем через горы'], ['On the way we stop in small towns for a walk and lunch.', 'Unterwegs steigen wir in kleinen Städten aus, spazieren und essen zu Mittag.', 'По пути выходим в небольших городах: гуляем и обедаем.']], ['4–5', ['Down to the sea', 'Ans Meer', 'Спускаемся к морю'], ['In the morning you’re still in the mountains, and by evening you can go for a swim.', 'Morgens sind Sie noch in den Bergen, abends können Sie schon baden.', 'Утром ещё горы, а вечером уже можно купаться.']], ['6', ['Last day', 'Letzter Tag', 'Последний день'], ['Breakfast by the harbour. Then you can fly home or stay on for a few days.', 'Frühstück am Hafen. Danach fliegen Sie nach Hause oder bleiben noch ein paar Tage.', 'Завтракаем в порту. Потом можно лететь домой или остаться ещё на пару дней.']]] }
+];
+let now = 0, month = 6, people = 2, comfort = 0;
+const mon = (i, w) => new Intl.DateTimeFormat(lang, { month: w }).format(new Date(2027, i, 15));
+const links = () => `<a href="#trips">${t('Trips', 'Reisen', 'Туры')}</a><a href="#plan">${t('Itinerary', 'Programm', 'Программа')}</a><a href="#why">${t('About our trips', 'So reisen wir', 'О поездках')}</a><a href="#join">${t('Contact', 'Kontakt', 'Контакты')}</a>`;
+const days = n => n + ' ' + t('days', 'Tage', 'дней');
+
+const plan = () => { const x = TRIPS[now], best = x.m[month];
+  return `<div class="wrap"><div><h2>${t(...x.n)}</h2><p class="lead">${t(...x.l)}</p><ol class="days">${x.s.map(([d, h, p]) => `<li><span>${t('Day', 'Tag', 'День')} ${d}</span><b>${t(...h)}</b><p>${t(...p)}</p></li>`).join('')}</ol></div>
+  <div class="calc"><div><b>${t('When to go', 'Beste Reisezeit', 'Когда лучше ехать')}</b><div class="months">${x.m.map((v, i) => `<button type="button" data-month="${i}" aria-pressed="${i === month}" aria-label="${mon(i, 'long')}"><i style="height:${v}%"></i>${mon(i, 'narrow')}</button>`).join('')}</div><p class="small">${mon(month, 'long')}: ${best > 79 ? t('the best time to go', 'beste Reisezeit', 'самое лучшее время') : best > 49 ? t('a good time, with fewer tourists', 'gute Reisezeit, weniger Touristen', 'хорошее время, и туристов меньше') : t('not the best month for this trip', 'für diese Reise nicht der beste Monat', 'не лучший месяц для этой поездки')}</p></div>
+  <div class="step"><span>${t('How many people?', 'Wie viele Personen?', 'Сколько человек едет?')}</span><div><button type="button" data-people="-1" aria-label="${t('Fewer', 'Weniger', 'Меньше')}">−</button><output>${people}</output><button type="button" data-people="1" aria-label="${t('More', 'Mehr', 'Больше')}">+</button></div></div>
+  <div class="pick">${[t('Standard hotels', 'Gute Hotels', 'Обычные отели'), t('Luxury hotels', 'Luxushotels', 'Отели люкс')].map((c, i) => `<button type="button" data-comfort="${i}" aria-pressed="${i === comfort}">${c}</button>`).join('')}</div>
+  <div aria-live="polite"><p class="small">${days(x.d)}, ${t('flights not included', 'ohne Flug', 'без авиабилетов')}</p><p class="total">${money(Math.round(x.p * (comfort ? 1.45 : 1) * (best > 79 ? 1 : .9) / 10) * 10 * people)}</p></div>
+  <a class="btn" href="#join">${t('Book this trip', 'Reise anfragen', 'Оставить заявку')}</a><p class="small">${t('Prices are made up for the demo.', 'Die Preise sind für diese Demo erfunden.', 'Цены условные, только для примера.')}</p></div></div>`; };
+
+const render = () => `
+<main id="top"><section class="hero"><img src="lake.jpg" alt="${t('A small red boat on a mountain lake at dawn', 'Ein kleines rotes Boot auf einem Bergsee', 'Маленькая красная лодка на горном озере')}" fetchpriority="high">
+<header class="wrap"><a class="logo" href="#top">Far Meridian</a><nav>${links()}</nav><div>${langButtons()}</div><details class="menu"><summary>${t('Menu', 'Menü', 'Меню')}</summary><nav>${links()}</nav></details></header>
+<div class="wrap say"><h1>${t('Get away from the crowds', 'Weit weg vom Trubel', 'Подальше от толпы')}</h1></div>
+<div class="wrap base"><p>${t('Small group trips of up to eight people. Your guide is a local who knows the area well.', 'Reisen in kleinen Gruppen bis acht Personen, begleitet von Guides, die dort zu Hause sind.', 'Путешествия небольшими группами, до восьми человек. С вами едет гид, который сам живёт в этих местах.')}</p><a class="btn" href="#trips">${t('See the trips', 'Reisen ansehen', 'Выбрать тур')}</a></div></section>
+<section class="band" id="trips"><div class="wrap head"><h2>${t('Where would you like to go?', 'Wohin möchten Sie reisen?', 'Куда поедем?')}</h2><div class="arrows"><button type="button" data-go="-1" aria-label="${t('Previous', 'Zurück', 'Назад')}">←</button><button type="button" data-go="1" aria-label="${t('Next', 'Weiter', 'Вперёд')}">→</button></div></div>
+<div class="rail" id="rail">${TRIPS.map((x, i) => `<button type="button" class="trip" data-trip="${i}" aria-pressed="${i === now}"><img src="${x.id}.jpg" alt=""><span>${t(...x.w)}<b>${t(...x.n)}</b>${days(x.d)}, ${t('from', 'ab', 'от')} ${money(x.p)}</span></button>`).join('')}</div></section>
+<section class="plan band" id="plan">${plan()}</section>
+<section class="train" id="why"><img src="train.jpg" alt="${t('View from a sleeper train window', 'Blick aus dem Nachtzug', 'Вид из окна поезда')}" loading="lazy"><div class="wrap band" style="width:100%;padding-bottom:64px"><h2>${t('Small groups, no rushing', 'Kleine Gruppen, keine Hektik', 'Едем без спешки')}</h2><div class="rules">${[
+  ['8', ['people at most in a group', 'Personen höchstens pro Gruppe', 'человек в группе, не больше']],
+  ['2', ['nights or more in most places', 'Nächte und mehr an fast jedem Ort', 'ночи и больше почти в каждом месте']],
+  ['1', ['guide for the whole trip', 'Guide für die ganze Reise', 'гид на всю поездку']]].map(([a, b]) => `<p><b>${a}</b>${t(...b)}</p>`).join('')}</div></div></section>
+<section class="band join" id="join"><div class="wrap"><div><h2>${t('Interested in a trip?', 'Haben Sie Fragen?', 'Хотите поехать?')}</h2><p style="margin-top:22px;max-width:30em">${t('Leave your details and we’ll get in touch. We’ll tell you about the trip and help you choose dates.', 'Schreiben Sie uns. Wir erzählen Ihnen mehr über die Reise und helfen bei der Terminwahl.', 'Оставьте заявку, и мы свяжемся с вами. Расскажем о туре подробнее и поможем выбрать даты.')}</p></div>
+<form><label>${t('Name', 'Name', 'Имя')}<input id="j-name" autocomplete="name" required></label><label>${t('Email', 'E-Mail', 'Почта')}<input id="j-mail" type="email" autocomplete="email" required></label><label>${t('Trip', 'Reise', 'Тур')}<select id="j-trip">${TRIPS.map((x, i) => `<option value="${i}">${t(...x.n)}</option>`).join('')}</select></label><button class="btn">${t('Send', 'Anfrage senden', 'Отправить заявку')}</button><p role="status"></p></form></div></section></main>
+<footer><div class="wrap"><a class="logo" href="#top">Far Meridian</a><p class="small">${t('This is a sample site. The company, prices and itineraries are made up, and the photos were created with AI.', 'Dies ist eine Beispielwebsite. Firma, Preise und Programme sind erfunden, die Fotos sind mit KI erstellt.', 'Это пример сайта. Турфирма, цены и программы придуманы, фотографии сделаны с помощью ИИ.')}</p></div></footer>`;
+
+start(render);
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-trip],[data-month],[data-people],[data-comfort],[data-go]');
+  if (!b) return;
+  const d = b.dataset;
+  if (d.go) return $('rail').scrollBy({ left: d.go * 420, behavior: 'smooth' });
+  if (d.trip) { now = +d.trip; month = TRIPS[now].m.indexOf(100); $('j-trip').value = now; document.querySelectorAll('.trip').forEach((x, i) => x.setAttribute('aria-pressed', i === now)); }
+  if (d.month) month = +d.month;
+  if (d.people) people = Math.min(8, Math.max(1, people + +d.people));
+  if (d.comfort) comfort = +d.comfort;
+  $('plan').innerHTML = plan();
+  if (d.trip) $('plan').scrollIntoView();
+  else for (const k of ['month', 'people', 'comfort']) if (d[k]) document.querySelector(`[data-${k}="${d[k]}"]`).focus({ preventScroll: true });
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

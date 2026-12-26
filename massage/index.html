@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nora Lind Massage House</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffc917'/%3E%3Cpath d='M9 7h7a9 9 0 0 1 0 18H9z' fill='%23141414'/%3E%3C/svg%3E">
+<meta name="description" content="A massage and spa website for a fictional therapist. Visitors compose their own session by area, pressure and length, pick a day and time, and preview a gift card. Dark stone photographs, deep plum and warm bronze. Also: spa landing page, wellness studio, massage booking site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@300;400;600&family=Forum&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#150d13;--plum:#2f1728;--skin:#f3e3da;--soft:#c9b2ac;--br:#dc9f6d;--line:#f3e3da2e}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--skin);font:300 17px/1.65 Commissioner,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Forum,Georgia,serif;font-weight:400;line-height:1.04;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,7.4vw,108px)}h2{font-size:clamp(38px,4.8vw,68px)}h3{font-size:30px}
+p,ul{margin:0;padding:0}li{list-style:none}a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:2px solid var(--skin);outline-offset:4px}
+.wrap{max-width:1320px;margin-inline:auto;padding-inline:max(20px,5vw)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 34px;border:0;background:var(--br);color:#1b0f12;font-weight:600;text-decoration:none;transition:background .3s}.btn:hover{background:var(--skin)}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;isolation:isolate}
+.hero>img{position:absolute;inset:0;z-index:-2;object-position:72% 50%}.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 60%,var(--bg)),linear-gradient(90deg,#150d1399,transparent 60%)}
+header{display:flex;align-items:center;gap:32px;padding-block:22px;width:100%}.logo{font:27px Forum,serif;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav{display:flex;gap:30px}nav a{text-decoration:none;padding:10px 0}nav a:hover{color:var(--br)}
+.lang{border:0;background:none;min-width:38px;min-height:44px;color:var(--soft)}.lang[aria-pressed=true]{color:var(--br);font-weight:600}
+.menu{display:none}
+.say{margin-block:auto;width:100%;padding-block:48px}.say h1{max-width:7.5em}.say p{max-width:29em;margin:26px 0 36px;font-size:19px}
+.band{padding-block:clamp(72px,9vw,150px)}
+.care{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,100px);align-items:stretch}
+.care ul{margin-top:40px}.care button{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;text-align:left;border:0;border-top:1px solid var(--line);background:none;padding:24px 0;transition:padding .35s}
+.care button b{font:clamp(26px,2.6vw,36px)/1.15 Forum,serif;transition:color .3s}.care button em{font-style:normal;color:var(--br);font-size:19px;white-space:nowrap}.care button span{grid-column:1/-1;color:var(--soft);max-width:36em}
+.care button:hover,.care [aria-pressed=true]{padding-left:22px}.care [aria-pressed=true] b{color:var(--br)}
+.frame{min-height:560px;position:relative;overflow:hidden}.frame img{position:absolute;inset:0;opacity:0;transition:opacity .8s}.frame .on{opacity:1}
+.make{background:var(--plum)}.make .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,7vw,120px)}
+fieldset{border:0;margin:0 0 30px;padding:0}legend{padding:0;margin-bottom:12px;font-weight:400}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chips button{min-height:48px;padding:8px 20px;border:1px solid #f3e3da66;background:none;transition:.2s}.chips button:hover{border-color:var(--br)}.chips [aria-pressed=true]{background:var(--skin);color:#2f1728;border-color:var(--skin);font-weight:600}
+.card{background:var(--bg);padding:clamp(24px,3.4vw,48px)}.flow{display:flex;height:64px;margin:28px 0 14px;gap:3px}.flow i{display:block;background:var(--br);transition:flex .5s}.flow i:nth-child(2){opacity:.75}.flow i:nth-child(3){opacity:.5}.flow i:nth-child(4){opacity:.28}
+.key li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}.cost{font:54px/1 Forum,serif;color:var(--br);margin:26px 0 22px}
+.pool{position:relative;min-height:min(820px,90svh);display:flex;align-items:end;isolation:isolate}.pool>img{position:absolute;inset:0;z-index:-2}.pool::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 35%,var(--bg))}.pool p{max-width:32em;margin-top:18px}
+.nora{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,7vw,120px);align-items:center}.nora img{aspect-ratio:3/4}.nora p{margin-top:22px;max-width:34em}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:36px 0 24px}.week button{border:1px solid var(--line);background:none;padding:14px 4px;min-height:84px;line-height:1.3}.week b{display:block;font:30px Forum,serif}.week [aria-pressed=true]{background:var(--br);color:#1b0f12}.week button:disabled,.slots button:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,100px);align-items:start}
+form{display:grid;gap:20px}label{font-size:15px;color:var(--soft)}input{width:100%;min-height:50px;border:0;border-bottom:1px solid #f3e3da80;background:transparent;font-size:18px;color:var(--skin);border-radius:0}[role=status]{min-height:28px;color:var(--br)}
+.gift{background:var(--skin);color:#2f1728}.gift .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,110px);align-items:center}.gift label{color:#5c3b50}.gift input{color:#2f1728;border-color:#2f1728}.gift .chips button{border-color:#2f1728}.gift .chips [aria-pressed=true]{background:#2f1728;color:var(--skin)}.gift :focus-visible{outline-color:#2f1728}
+.voucher{position:relative;aspect-ratio:1.6;isolation:isolate;color:var(--skin);padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;box-shadow:0 34px 60px -24px #2f1728a6}.voucher img{position:absolute;inset:0;z-index:-2}.voucher::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#1b0c17e0,#1b0c1755)}.voucher b{font:400 clamp(28px,3.4vw,46px)/1.05 Forum,serif;overflow-wrap:anywhere}.voucher .v{color:var(--br)}
+.small{font-size:14px;line-height:1.55;color:var(--soft)}footer{padding-block:40px;border-top:1px solid var(--line)}footer .wrap{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}footer p{max-width:46em}
+@media(max-width:900px){nav{display:none}header{gap:12px}.menu{display:block;position:relative;z-index:3}.menu summary{list-style:none;min-height:44px;display:flex;align-items:center;cursor:pointer}.menu nav{display:grid;gap:0;position:absolute;right:0;top:52px;background:var(--plum);padding:14px 24px;width:220px}
+.care,.make .wrap,.nora,.book,.gift .wrap{grid-template-columns:minmax(0,1fr)}.frame{min-height:420px}.nora img{max-height:560px;object-position:50% 20%}}
+@media(max-width:600px){.hero::after{background:linear-gradient(transparent 25%,#150d13b3 48%,var(--bg))}.logo{font-size:21px}.lang{min-width:31px;padding:0}.week{grid-template-columns:repeat(4,minmax(0,1fr))}.say p{font-size:17px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+// Shared by every site: languages, redraw without losing typed text, demo forms.
+const LANGS = ['en', 'de', 'ru'];
+let lang = 'en';
+try { lang = LANGS.includes(localStorage.lang) ? localStorage.lang : 'en'; } catch {}
+
+const $ = id => document.getElementById(id);
+const t = (...words) => words[LANGS.indexOf(lang)] ?? words[0];
+const money = n => new Intl.NumberFormat({ en: 'en-GB', de: 'de-DE', ru: 'ru-RU' }[lang],
+  { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n);
+const langButtons = () => LANGS.map(x =>
+  `<button type="button" class="lang" data-lang="${x}" aria-pressed="${x === lang}">${x.toUpperCase()}</button>`).join('');
+
+// Draws the page and puts back whatever the visitor had typed.
+function start(render, after = () => {}) {
+  const draw = () => {
+    const typed = [...document.querySelectorAll('input[id],textarea[id],select[id]')]
+      .map(e => [e.id, e.type === 'checkbox' ? e.checked : e.value]);
+    document.documentElement.lang = lang;
+    $('app').innerHTML = render();
+    for (const [id, v] of typed) {
+      const e = $(id);
+      if (e) e.type === 'checkbox' ? e.checked = v : e.value = v;
+    }
+    after();
+  };
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-lang]');
+    if (b) {
+      lang = b.dataset.lang;
+      try { localStorage.lang = lang; } catch {}
+      draw();
+      document.querySelector(`[data-lang=${lang}]`)?.focus({ preventScroll: true });
+    }
+    if (e.target.closest('[data-close]') || e.target.tagName === 'DIALOG') e.target.closest('dialog')?.close();
+    if (e.target.closest('nav a')) document.querySelector('.menu')?.removeAttribute('open');
+  });
+  document.addEventListener('submit', e => {
+    e.preventDefault();
+    const note = e.target.querySelector('[role=status]');
+    if (note) note.textContent = t(
+      'Thanks! This is a demo site, so nothing was actually sent.',
+      'Danke! Das ist nur eine Demo, es wurde nichts verschickt.',
+      'Спасибо! Это демо-сайт, поэтому заявка никуда не ушла.');
+    e.target.reset();
+  });
+  draw();
+}
+</script>
+<script>
+{
+const CARE = [
+  { img: 'hands', p: 85, n: ['Back massage', 'Rückenmassage', 'Массаж спины'], d: ['Helps when your back and shoulders ache from sitting at a computer.', 'Wenn Schultern und Rücken vom langen Sitzen schmerzen.', 'Если от сидячей работы ноют спина и плечи.'] },
+  { img: 'oil', p: 95, n: ['Warm oil massage', 'Massage mit warmem Öl', 'Массаж с тёплым маслом'], d: ['A slow, relaxing massage with lavender oil.', 'Eine ruhige Entspannungsmassage mit Lavendelöl.', 'Спокойный расслабляющий массаж с маслом лаванды.'] },
+  { img: 'pool', p: 140, n: ['Pool and full body massage', 'Thermalbad und Ganzkörpermassage', 'Бассейн и массаж всего тела'], d: ['Half an hour in the thermal pool, then a massage from head to toe.', 'Eine halbe Stunde im Thermalbecken, danach Massage von Kopf bis Fuß.', 'Полчаса в термальном бассейне, потом массаж с головы до ног.'] },
+  { img: 'room', p: 70, n: ['Head and neck massage', 'Kopf- und Nackenmassage', 'Массаж головы и шеи'], d: ['For a stiff neck, tension headaches or trouble switching off at night.', 'Bei verspanntem Nacken oder wenn Sie abends schlecht abschalten können.', 'Если затекла шея, устала голова или трудно уснуть.'] }
+];
+const AREA = [['Back and shoulders', 'Rücken und Schultern', 'Спина и плечи'], ['Neck and head', 'Nacken und Kopf', 'Шея и голова'], ['Legs and feet', 'Beine und Füße', 'Ноги и стопы'], ['Whole body', 'Ganzer Körper', 'Всё тело']];
+const PRESS = [['Light', 'Leicht', 'Лёгкий'], ['Medium', 'Mittel', 'Средний'], ['Firm', 'Kräftig', 'Сильный']];
+const MIN = { 45: 60, 60: 78, 90: 112 }, HOURS = ['09:30', '11:00', '13:30', '15:00', '17:00', '18:30'], GIFT = [80, 120, 200];
+const st = { care: 0, area: 0, press: 1, min: 60, day: null, hour: null, gift: 120 };
+const week = [...Array(7)].map((_, i) => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate() + i + 1); });
+const free = (d, i) => (d.getDate() * 3 + i * 5) % 4 !== 0;
+st.day = week.findIndex(d => d.getDay());
+const fmt = (d, o) => new Intl.DateTimeFormat(lang, o).format(d);
+const chips = (k, list) => `<div class="chips">${list.map(([v, l]) => `<button type="button" data-k="${k}" data-v="${v}" aria-pressed="${st[k] == v}">${l}</button>`).join('')}</div>`;
+const links = () => `<a href="#care">${t('Massages', 'Massagen', 'Виды массажа')}</a><a href="#make">${t('Your massage', 'Ihre Massage', 'Подобрать массаж')}</a><a href="#book">${t('Book', 'Termin', 'Запись')}</a><a href="#gift">${t('Gift card', 'Gutschein', 'Сертификат')}</a>`;
+
+const session = () => { const m = st.min, talk = 5, rest = 10, main = Math.round((m - 15) * .7 / 5) * 5, rows = [
+  [talk, t('A quick chat first', 'Kurzes Vorgespräch', 'Короткая беседа')], [main, t(...AREA[st.area])],
+  [m - 15 - main, t('Gentle finish', 'Sanfter Abschluss', 'Спокойное завершение')], [rest, t('Tea and a rest', 'Ausruhen bei einer Tasse Tee', 'Чай и отдых')]];
+  return `<h3>${m} ${t('minutes', 'Minuten', 'минут')}</h3><div class="flow" aria-hidden="true">${rows.map(([n]) => `<i style="flex:${n}"></i>`).join('')}</div><ul class="key">${rows.map(([n, l]) => `<li><span>${l}</span><span>${n} ${t('min', 'Min.', 'мин')}</span></li>`).join('')}</ul><p class="cost">${money(MIN[m] + (st.area === 3 ? 12 : 0))}</p><a class="btn" href="#book">${t('Choose a time', 'Termin wählen', 'Выбрать время')}</a>`; };
+const slots = () => `<div class="week">${week.map((d, i) => `<button type="button" data-k="day" data-v="${i}" aria-pressed="${st.day === i}" ${d.getDay() ? '' : 'disabled'}>${fmt(d, { weekday: 'short' })}<b>${d.getDate()}</b>${fmt(d, { month: 'short' })}</button>`).join('')}</div><div class="chips slots">${HOURS.map((h, i) => `<button type="button" data-k="hour" data-v="${h}" aria-pressed="${st.hour === h}" ${free(week[st.day], i) ? '' : 'disabled'}>${h}</button>`).join('')}</div>`;
+const chosen = () => st.hour ? fmt(week[st.day], { weekday: 'long', day: 'numeric', month: 'long' }) + ', ' + st.hour : t('Choose a day and time', 'Bitte Tag und Uhrzeit wählen', 'Выберите день и время');
+
+function paint() {
+  document.querySelectorAll('[data-k]').forEach(b => b.setAttribute('aria-pressed', st[b.dataset.k] == b.dataset.v));
+  document.querySelectorAll('.frame img').forEach((x, i) => x.classList.toggle('on', i === +st.care));
+  $('session').innerHTML = session(); $('slots').innerHTML = slots(); $('chosen').textContent = chosen(); $('send').disabled = !st.hour;
+  $('g-val').textContent = money(+st.gift);
+  $('g-to').textContent = $('g-name').value.trim() || t('Name', 'Name', 'Имя');
+}
+const render = () => `<main id="top">
+<section class="hero"><img src="room.jpg" alt="${t('Massage room in dark stone with one ray of daylight', 'Massageraum aus dunklem Stein mit einem Lichtstrahl', 'Кабинет из тёмного камня с одним лучом света')}" fetchpriority="high"><header class="wrap"><a class="logo" href="#top">Nora Lind</a><nav>${links()}</nav><div>${langButtons()}</div><details class="menu"><summary>${t('Menu', 'Menü', 'Меню')}</summary><nav>${links()}</nav></details></header>
+<div class="wrap say"><h1>${t('Time to unwind', 'Zeit zum Abschalten', 'Время отдохнуть')}</h1><p>${t('Massage in a quiet studio with no other clients around. Tell Nora what’s bothering you and she’ll take it from there.', 'Massage in ruhiger Umgebung, ganz ohne andere Gäste. Sagen Sie Nora, wo es zwickt, um den Rest kümmert sie sich.', 'Массаж в тихом кабинете, где кроме вас никого нет. Расскажите Норе, что беспокоит, остальное она сделает сама.')}</p><a class="btn" href="#book">${t('Book a massage', 'Termin buchen', 'Записаться')}</a></div></section>
+<section class="band wrap care" id="care"><div><h2>${t('Massages and prices', 'Massagen und Preise', 'Виды массажа и цены')}</h2><ul>${CARE.map((c, i) => `<li><button type="button" data-k="care" data-v="${i}"><b>${t(...c.n)}</b><em>${money(c.p)}</em><span>${t(...c.d)}</span></button></li>`).join('')}</ul></div><div class="frame">${CARE.map(c => `<img src="${c.img}.jpg" alt="${t(...c.n)}">`).join('')}</div></section>
+<section class="make band" id="make"><div class="wrap"><div><h2>${t('Choose your massage', 'Stellen Sie Ihre Massage zusammen', 'Подберите массаж под себя')}</h2><p style="margin:20px 0 38px;max-width:32em">${t('Choose what needs attention and how long you’d like. You’ll see the price straight away.', 'Wählen Sie Körperbereich, Druck und Dauer. Den Preis sehen Sie sofort.', 'Отметьте, что болит, какой массаж любите и сколько у вас времени. Цена посчитается сама.')}</p>
+<fieldset><legend>${t('Which area?', 'Welcher Bereich?', 'Что массируем?')}</legend>${chips('area', AREA.map((a, i) => [i, t(...a)]))}</fieldset><fieldset><legend>${t('How much pressure?', 'Wie viel Druck?', 'Какой массаж вам нравится?')}</legend>${chips('press', PRESS.map((a, i) => [i, t(...a)]))}</fieldset><fieldset><legend>${t('How long?', 'Wie lange?', 'Сколько по времени?')}</legend>${chips('min', Object.keys(MIN).map(m => [m, m + ' ' + t('min', 'Min.', 'мин')]))}</fieldset></div><div class="card" id="session" aria-live="polite"></div></div></section>
+<section class="pool"><img src="pool.jpg" alt="${t('Thermal pool in a stone vault', 'Thermalbecken im Steingewölbe', 'Термальный бассейн под каменным сводом')}" loading="lazy"><div class="wrap band" style="width:100%"><h2>${t('No queues, no strangers', 'Hier sind Sie ungestört', 'Никаких очередей и чужих людей')}</h2><p>${t('There’s a half-hour gap between appointments, so you won’t run into anyone or be rushed out of the door.', 'Zwischen zwei Terminen liegt immer eine halbe Stunde. So kommt Ihnen niemand entgegen, und Sie müssen nicht gleich aufspringen.', 'Между записями всегда есть полчаса. Вы ни с кем не столкнётесь, и после массажа можно спокойно посидеть.')}</p></div></section>
+<section class="band wrap nora"><img src="nora.jpg" alt="Nora Lind" loading="lazy"><div><h2>${t('About Nora', 'Über Nora', 'О Норе')}</h2><p>${t('Nora sees no more than four clients a day, so she never has to hurry. At your first visit she’ll ask about injuries and how much pressure you like. If something hurts, just say so.', 'Nora nimmt höchstens vier Termine am Tag an, damit sie sich Zeit lassen kann. Beim ersten Besuch fragt sie nach Verletzungen und wie kräftig die Massage sein darf. Wenn etwas wehtut, sagen Sie es einfach.', 'Нора принимает не больше четырёх человек в день, поэтому никуда не торопится. На первом сеансе она спросит о травмах и о том, какой массаж вы любите. Если будет больно, сразу скажите.')}</p><p class="small">${t('This is a relaxation massage, not medical treatment. If you’re pregnant or have a health condition, please check with your doctor first.', 'Die Massagen dienen der Entspannung und ersetzen keine ärztliche Behandlung. Bei Schwangerschaft oder Erkrankungen sprechen Sie bitte vorher mit Ihrem Arzt.', 'Это расслабляющий массаж, а не лечение. Если вы беременны или чем-то болеете, сначала посоветуйтесь с врачом.')}</p></div></section>
+<section class="band wrap" id="book" style="padding-top:0"><h2>${t('Book an appointment', 'Termin buchen', 'Запишитесь на массаж')}</h2><div class="book"><div id="slots"></div><form style="margin-top:36px"><p id="chosen" aria-live="polite" style="font:28px/1.2 Forum,serif;color:var(--br)"></p><label>${t('Name', 'Name', 'Имя')}<input id="b-name" autocomplete="name" required></label><label>${t('Phone or email', 'Telefon oder E-Mail', 'Телефон или почта')}<input id="b-con" required></label><button class="btn" id="send">${t('Book', 'Termin anfragen', 'Записаться')}</button><p role="status"></p></form></div></section>
+<section class="gift band" id="gift"><div class="wrap"><div><h2>${t('Give a massage as a gift', 'Verschenken Sie eine Massage', 'Подарите массаж')}</h2><form style="margin-top:34px"><label>${t('Who is it for?', 'Für wen ist der Gutschein?', 'Кому дарите?')}<input id="g-name" maxlength="32" autocomplete="off"></label>${chips('gift', GIFT.map(g => [g, money(g)]))}<button class="btn" style="justify-self:start">${t('Order gift card', 'Gutschein bestellen', 'Заказать сертификат')}</button><p role="status" style="color:inherit"></p></form></div><div class="voucher"><img src="oil.jpg" alt=""><span style="font:24px Forum,serif">Nora Lind</span><div><b id="g-to"></b></div><b class="v" id="g-val"></b></div></div></section></main>
+<footer><div class="wrap"><a class="logo" href="#top">Nora Lind</a><p class="small">${t('This is a sample site. The studio, Nora and the prices are made up, and the photos were created with AI.', 'Dies ist eine Beispielwebsite. Praxis, Nora und Preise sind erfunden, die Fotos sind mit KI erstellt.', 'Это пример сайта. Кабинет, Нора и цены придуманы, фотографии сделаны с помощью ИИ.')}</p></div></footer>`;
+
+start(render, () => { paint(); $('g-name').oninput = paint; });
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-k]'); if (!b) return;
+  const { k, v } = b.dataset;
+  st[k] = k === 'hour' ? v : +v;
+  if (k === 'day') st.hour = null;
+  paint();
+  document.querySelector(`[data-k=${k}][data-v="${v}"]`)?.focus({ preventScroll: true });
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

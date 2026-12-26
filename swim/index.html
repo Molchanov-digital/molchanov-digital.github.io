@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Swimming instructor demo</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffc917'/%3E%3Cpath d='M9 7h7a9 9 0 0 1 0 18H9z' fill='%23141414'/%3E%3C/svg%3E">
+<meta name="description" content="Demo one-page website for a fictional private swimming instructor, in English with German, Croatian, Russian and Ukrainian versions. Visitors read about lessons and prices, see how the first lesson goes and try a sample booking form that sends nothing. Bright pool-blue look with an illustrated swimmer between lane ropes. Also: landing page, business card site, trainer website.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#06212e);--ink:light-dark(#06283a,#e9f8fb);--water:light-dark(#4fd0e3,#0b5f78);--deep:light-dark(#0b4f6c,#04161f);--red:#d92b2b;--line:light-dark(#b9dfe7,#1c4a5c);--field:light-dark(#fff,#0a2e3e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.in{max-width:1160px;margin:auto}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(34px,5.4vw,52px);line-height:1.05;font-weight:800;max-width:15ch;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;font-weight:800;margin-bottom:28px;text-wrap:balance}
+h3{font-size:21px;line-height:1.25;font-weight:700}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.note{background:var(--deep);color:#fff;text-align:center;padding:9px 16px;font-size:14px}
+header{background:var(--water)}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding:14px max(5vw,16px)}
+nav b{font-size:19px;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;padding:10px 0}
+nav a:hover{text-decoration:underline}
+.lang{display:flex;gap:4px}
+.lang button{font:500 15px Rubik,sans-serif;width:44px;height:44px;border:0;border-radius:8px;background:none;color:inherit;cursor:pointer}
+.lang [aria-pressed=true]{background:var(--deep);color:#fff}
+.hero{padding:clamp(20px,3vw,44px) max(5vw,16px) clamp(24px,3vw,40px)}
+.hero .in{display:grid;grid-template-columns:3fr 2fr;gap:20px 48px;align-items:end}
+.hero p{font-size:18px;margin-bottom:18px;max-width:42ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;border:0;border-radius:10px;background:var(--red);color:#fff;font:700 17px Rubik,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#b81f1f}
+.pool{display:block;width:100%;height:clamp(230px,34vw,430px)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.three h3{margin-bottom:8px}
+.three svg{display:block;width:72px;height:72px;margin-bottom:14px}
+.price{background:var(--water)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;align-items:center;padding:20px 0;border-top:2px solid var(--ink)}
+.row p{grid-column:1}
+.row strong{grid-column:2;grid-row:1/3;font-size:clamp(32px,5vw,48px);font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.small{font-size:15px;margin-top:18px}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+ol li{border-top:10px solid;border-image:repeating-linear-gradient(90deg,var(--red) 0 22px,var(--line) 22px 44px) 10;padding-top:16px}
+ol h3{margin-bottom:6px}
+.faq{border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:2fr 3fr;gap:32px 56px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:18px;padding:16px 0}
+details p{padding-bottom:18px;max-width:62ch}
+.book{background:var(--deep);color:#fff}
+.book p{max-width:44ch}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+label{display:block;font-weight:500}
+.wide{grid-column:1/-1}
+input,select,textarea{display:block;width:100%;margin-top:6px;min-height:50px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--field);color:var(--ink);font:400 16px Rubik,sans-serif}
+textarea{min-height:96px;resize:vertical}
+.book :focus-visible{outline-color:#fff}
+#ok{font-weight:700;min-height:26px}
+footer{background:var(--deep);color:#fff;border-top:1px solid #ffffff40;padding:22px max(5vw,16px);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between}
+.swim{animation:s 5s ease-in-out infinite alternate}
+@keyframes s{from{transform:translateX(-14px)}to{transform:translateX(26px)}}
+@media(max-width:760px){.hero .in,.two{grid-template-columns:minmax(0,1fr)}.three,ol{grid-template-columns:minmax(0,1fr);gap:26px}nav a{display:none}}
+@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}.hero .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){.swim{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="note" data-i="note">Sample website. The teacher, prices and contact details are made up.</div>
+<header>
+<nav>
+<b data-i="name">Lena Berg</b>
+<a href="#lessons" data-i="n1">Lessons</a><a href="#prices" data-i="n2">Prices</a><a href="#questions" data-i="n3">Questions</a>
+<div class="lang"><button type="button" id="en" aria-pressed="true" aria-label="English">EN</button><button type="button" id="de" aria-pressed="false" aria-label="Deutsch">DE</button><button type="button" id="hr" aria-pressed="false" aria-label="Hrvatski">HR</button><button type="button" id="ru" aria-pressed="false" aria-label="Русский">RU</button><button type="button" id="uk" aria-pressed="false" aria-label="Українська">UA</button></div>
+</nav>
+<div class="hero"><div class="in">
+<h1 data-i="h1">Swimming lessons for adults and children</h1>
+<div><p data-i="lead">One-to-one lessons for adults and for children from age 6. We start in the shallow end, and there’s no rush.</p>
+<a class="btn" href="#book" data-i="cta">Book a lesson</a></div>
+</div></div>
+<svg class="pool" viewBox="0 0 1200 430" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A swimmer in a pool lane, seen from above" id="pic">
+<defs>
+<linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#27b4d2"/><stop offset="1" stop-color="#0b7fae"/></linearGradient>
+<pattern id="t" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/></pattern>
+<pattern id="r" width="56" height="16" patternUnits="userSpaceOnUse"><rect width="26" height="16" rx="6" fill="#e23a34"/><rect x="28" width="26" height="16" rx="6" fill="#fff"/></pattern>
+<pattern id="c" width="240" height="120" patternUnits="userSpaceOnUse"><path d="M0 30q40-24 80 0t80 0 80 0M-40 90q40-20 80 0t80 0 80 0 80 0" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="5" stroke-linecap="round"/></pattern>
+</defs>
+<rect width="1200" height="430" fill="url(#w)"/><rect width="1200" height="430" fill="url(#t)"/>
+<path d="M0 34H1200M0 215H1200M0 396H1200" stroke="#06405f" stroke-opacity=".5" stroke-width="20"/>
+<rect width="1200" height="430" fill="url(#c)"/>
+<g fill="#053a57" opacity=".35"><rect y="112" width="1200" height="14"/><rect y="332" width="1200" height="14"/></g>
+<rect y="98" width="1200" height="16" fill="url(#r)"/><rect y="318" width="1200" height="16" fill="url(#r)"/>
+<g class="swim">
+<g fill="#053a57" opacity=".35" transform="translate(16 26)"><ellipse cx="560" cy="215" rx="105" ry="33"/><circle cx="694" cy="215" r="28"/><path d="M640 195q60-52 150-34l0 16q-80-6-132 40z"/></g>
+<path d="M210 196q60-20 110 4M190 218q70 14 130 0M214 242q60 14 108-6" stroke="#fff" stroke-width="9" stroke-linecap="round" fill="none" opacity=".85"/>
+<path d="M480 202Q400 186 332 198q-14 4 0 12 70 8 148 8zM480 228Q410 232 346 246q-12 6 2 12 70 0 136-10z" fill="#d99a72"/>
+<path d="M626 194q56-52 150-42 20 2 20 11t-20 10q-84-2-124 48z" fill="#e8ad85"/>
+<path d="M618 238q-30 48-104 58-16 0-14-10 0-8 12-10 52-14 72-52z" fill="#d99a72"/>
+<path d="M462 200q90-26 176-10 26 6 26 25t-26 25q-86 16-176-10-10-15 0-30z" fill="#d92b2b"/>
+<path d="M462 230q86 26 176 10 26-6 26-25-92 26-206 2 0 8 4 13z" fill="#a51d22"/>
+<path d="M606 188q32 2 48 14 8 13 0 26-16 12-48 14 18-27 0-54z" fill="#e8ad85"/>
+<ellipse cx="690" cy="215" rx="33" ry="27" fill="#fff"/><path d="M660 226q28 14 60-2-8 18-30 18t-30-16z" fill="#c8dfe8"/>
+<path d="M790 140q26 6 34 24M806 186q14-4 20-14M732 196q16 18 4 40" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/>
+</g>
+</svg>
+</header>
+<main>
+<section class="band" id="lessons"><div class="in">
+<h2 data-i="l0">Who I teach</h2>
+<div class="three">
+<div><svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="16" fill="#4fd0e3"/><circle cx="36" cy="28" r="13" fill="#fff"/><path d="M8 48q9-9 18 0t18 0 20 0" stroke="#06283a" stroke-width="6" fill="none" stroke-linecap="round"/></svg><h3 data-i="l1">Adults who are nervous in water</h3><p data-i="l1t">We’ll start with breathing and floating. You decide when you’re ready for the deep end.</p></div>
+<div><svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="16" fill="#4fd0e3"/><circle cx="36" cy="36" r="22" fill="#fff"/><path d="M36 14a22 22 0 0 1 22 22H47a11 11 0 0 0-11-11zM36 58a22 22 0 0 1-22-22h11a11 11 0 0 0 11 11z" fill="#d92b2b"/><circle cx="36" cy="36" r="11" fill="#4fd0e3"/></svg><h3 data-i="l2">Children from age 6</h3><p data-i="l2t">Half an hour with plenty of games. Parents are welcome to watch from the poolside.</p></div>
+<div><svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="16" fill="#4fd0e3"/><circle cx="36" cy="40" r="20" fill="#fff"/><path d="M31 10h10v9H31z" fill="#06283a"/><path d="M36 40V27M36 40l8 5" stroke="#d92b2b" stroke-width="5" stroke-linecap="round"/></svg><h3 data-i="l3">People who can already swim</h3><p data-i="l3t">We’ll work on your front crawl and breaststroke so you can swim further without getting tired.</p></div>
+</div></div></section>
+<section class="band price" id="prices"><div class="in">
+<h2 data-i="p0">Prices</h2>
+<div class="row"><h3 data-i="p1">First lesson</h3><p data-i="p1t">45 minutes: we meet, get in the water and decide what to do next</p><strong>20 €</strong></div>
+<div class="row"><h3 data-i="p2">One-to-one lesson</h3><p data-i="p2t">45 minutes for adults, 30 minutes for children</p><strong>30 €</strong></div>
+<div class="row"><h3 data-i="p3">Eight lessons</h3><p data-i="p3t">Enough for two months at one lesson a week</p><strong>200 €</strong></div>
+<p class="small" data-i="p4">You pay the pool entry fee separately.</p>
+</div></section>
+<section class="band"><div class="in">
+<h2 data-i="s0">Your first lesson</h2>
+<ol>
+<li><h3 data-i="s1">We meet</h3><p data-i="s1t">You tell me what you can already do, what you’d like to learn and if you have any health issues.</p></li>
+<li><h3 data-i="s2">We get in the water</h3><p data-i="s2t">You practise breathing and floating where you can still stand.</p></li>
+<li><h3 data-i="s3">You try swimming</h3><p data-i="s3t">With a kickboard, or with me holding you.</p></li>
+<li><h3 data-i="s4">We make a plan</h3><p data-i="s4t">We decide what to work on and how often to meet.</p></li>
+</ol></div></section>
+<section class="band faq" id="questions"><div class="in two">
+<h2 data-i="q0">Common questions</h2>
+<div>
+<details open><summary data-i="q1">What should I bring?</summary><p data-i="q1t">Swimwear, a cap, goggles, a towel and flip-flops. I’ll bring a kickboard.</p></details>
+<details><summary data-i="q2">Which languages do you teach in?</summary><p data-i="q2t">English, German or Russian.</p></details>
+<details><summary data-i="q3">Can I reschedule a lesson?</summary><p data-i="q3t">Yes. Let me know a day ahead and there’s no charge.</p></details>
+<details><summary data-i="q4">I have a health condition. Can I swim?</summary><p data-i="q4t">Ask your doctor first, and tell me what they said before we start.</p></details>
+</div></div></section>
+<section class="band book" id="book"><div class="in two">
+<div><h2 data-i="b0">Book a lesson</h2><p data-i="b0t">Leave your phone number or email and we’ll find a time that works for you.</p><p class="small">lena@example.com</p></div>
+<form id="f">
+<label><span data-i="f1">Your name</span><input id="who" autocomplete="name" required></label>
+<label><span data-i="f2">Phone or email</span><input id="contact" required></label>
+<label class="wide"><span data-i="f3">Who will be swimming?</span><select id="kind"><option value="a" data-i="o1">An adult</option><option value="c" data-i="o2">A child</option><option value="t" data-i="o3">I can swim and want to improve</option></select></label>
+<label class="wide"><span data-i="f4">When are you free?</span><textarea id="when"></textarea></label>
+<div class="wide"><button class="btn" data-i="f5">Send request</button></div>
+<p class="wide" id="ok" role="status"></p>
+</form></div></section>
+</main>
+<footer><div class="in"><span data-i="name2">Lena Berg, swimming lessons</span><span data-i="note2">Sample website, no data is sent</span></div></footer>
+<script>
+{
+const T={
+hr:{note:'Demonstracijska stranica. Instruktorica, cijene i kontakti su izmišljeni.',
+name:'Lena Berg',
+n1:'Satovi',
+n2:'Cijene',
+n3:'Pitanja',
+h1:'Škola plivanja za odrasle i djecu',
+lead:'Individualni satovi za odrasle i djecu od 6 godina. Počinjemo u plitkoj vodi i napredujemo vašim tempom.',
+cta:'Prijavite se na sat',
+l0:'S kim radim',
+l1:'Odrasli koji se boje vode',
+l1t:'Prvo učimo disati i plutati. U duboko idemo kad vi to poželite.',
+l2:'Djeca od 6 godina',
+l2t:'Učimo kroz igru, po 30 minuta. Roditelj može biti uz bazen.',
+l3:'Oni koji već plivaju',
+l3t:'Popravljamo tehniku kraula i prsnog stila da plivate dulje i s manje umora.',
+p0:'Cijene',
+p1:'Prvi sat',
+p1t:'45 minuta: upoznavanje, voda i plan za dalje',
+p2:'Individualni sat',
+p2t:'45 minuta za odrasle ili 30 minuta za djecu',
+p3:'Osam satova',
+p3t:'Dva mjeseca ako vježbate jednom tjedno',
+p4:'Ulaz na bazen plaća se posebno.',
+s0:'Kako izgleda prvi sat',
+s1:'Razgovor',
+s1t:'Ispričate mi svoje iskustvo, zdravstveno stanje i cilj.',
+s2:'Plitka voda',
+s2t:'Vježbamo disanje i ravnotežu ondje gdje možete stajati.',
+s3:'Prvi pokreti',
+s3t:'Klizimo po vodi s daskom ili uz moju pomoć.',
+s4:'Plan',
+s4t:'Dogovaramo sljedeće korake i koliko ćemo se često viđati.',
+q0:'Česta pitanja',
+q1:'Što trebam ponijeti?',
+q1t:'Kupaći kostim ili kupaće gaće, kapicu, naočale, ručnik i natikače. Dasku za plivanje dajem ja.',
+q2:'Na kojem se jeziku održavaju satovi?',
+q2t:'Na engleskom, njemačkom ili ruskom.',
+q3:'Mogu li promijeniti termin?',
+q3t:'Da, besplatno, ako javite najmanje 24 sata ranije.',
+q4:'Imam zdravstvenih problema. Smijem li plivati?',
+q4t:'Najprije se posavjetujte s liječnikom. Prije prvog sata recite mi što vam je preporučio.',
+b0:'Prijava na sat',
+b0t:'Ostavite kontakt i dogovorit ćemo termin koji vam odgovara.',
+f1:'Vaše ime',
+f2:'Telefon ili e-pošta',
+f3:'Za koga je sat',
+o1:'Za odraslu osobu',
+o2:'Za dijete',
+o3:'Poboljšanje tehnike',
+f4:'Kada vam odgovara',
+f5:'Pošalji upit',
+name2:'Lena Berg, satovi plivanja',
+note2:'Demo: stranica ne prikuplja i ne šalje podatke',
+ok:'Hvala! Ovo je demo stranica, pa upit nije poslan.',
+pic:'Plivačica u bazenskoj stazi, pogled odozgo',
+title:'Demo stranice instruktorice'},
+de:{note:'Beispielwebsite. Lehrerin, Preise und Kontaktdaten sind erfunden.',
+name:'Lena Berg',
+n1:'Unterricht',
+n2:'Preise',
+n3:'Fragen',
+h1:'Schwimmen lernen für Erwachsene und Kinder',
+lead:'Einzelunterricht für Erwachsene und Kinder ab 6 Jahren. Wir fangen im Nichtschwimmerbecken an, und Sie bestimmen das Tempo.',
+cta:'Termin anfragen',
+l0:'Für wen ist der Unterricht?',
+l1:'Erwachsene mit Angst vor dem Wasser',
+l1t:'Zuerst üben wir das Atmen und wie das Wasser Sie trägt. Ins Tiefe geht es erst, wenn Sie das möchten.',
+l2:'Kinder ab 6 Jahren',
+l2t:'Eine halbe Stunde mit viel Spiel und Spaß. Eltern dürfen gern am Beckenrand zuschauen.',
+l3:'Wer schon schwimmen kann',
+l3t:'Wir arbeiten an Kraul- und Brusttechnik, damit Sie länger durchhalten.',
+p0:'Preise',
+p1:'Erste Stunde',
+p1t:'45 Minuten: kennenlernen, ins Wasser gehen und besprechen, wie es weitergeht',
+p2:'Einzelstunde',
+p2t:'45 Minuten für Erwachsene, 30 Minuten für Kinder',
+p3:'Acht Stunden',
+p3t:'Reicht bei einer Stunde pro Woche für zwei Monate',
+p4:'Der Eintritt ins Schwimmbad kommt noch dazu.',
+s0:'So läuft die erste Stunde',
+s1:'Kennenlernen',
+s1t:'Sie erzählen mir, was Sie schon können, was Sie lernen möchten und ob es gesundheitlich etwas zu beachten gibt.',
+s2:'Ab ins Wasser',
+s2t:'Wir üben Atmen und Gleiten, wo Sie noch stehen können.',
+s3:'Erste Schwimmversuche',
+s3t:'Mit Schwimmbrett oder mit meiner Hilfe.',
+s4:'Wie geht es weiter?',
+s4t:'Wir besprechen, woran wir arbeiten und wie oft wir uns treffen.',
+q0:'Häufige Fragen',
+q1:'Was soll ich mitbringen?',
+q1t:'Badesachen, Badekappe, Schwimmbrille, Handtuch und Badeschuhe. Ein Schwimmbrett bringe ich mit.',
+q2:'In welchen Sprachen unterrichten Sie?',
+q2t:'Auf Englisch, Deutsch oder Russisch.',
+q3:'Kann ich einen Termin verschieben?',
+q3t:'Ja. Wenn Sie mir einen Tag vorher Bescheid geben, kostet es nichts.',
+q4:'Ich habe gesundheitliche Probleme. Darf ich schwimmen?',
+q4t:'Fragen Sie bitte zuerst Ihren Arzt und sagen Sie mir vor der ersten Stunde, was er empfohlen hat.',
+b0:'Termin anfragen',
+b0t:'Hinterlassen Sie Telefon oder E-Mail, dann finden wir einen passenden Termin.',
+f1:'Ihr Name',
+f2:'Telefon oder E-Mail',
+f3:'Wer möchte schwimmen?',
+o1:'Ein Erwachsener',
+o2:'Ein Kind',
+o3:'Ich schwimme schon und möchte besser werden',
+f4:'Wann passt es Ihnen?',
+f5:'Anfrage senden',
+name2:'Lena Berg, Schwimmunterricht',
+note2:'Beispielwebsite, es werden keine Daten gesendet',
+ok:'Danke! Das ist nur eine Demo, es wurde nichts verschickt.',
+pic:'Eine Schwimmerin auf der Bahn, von oben gesehen',
+title:'Demo Schwimmunterricht'},
+ru:{note:'Это пример сайта. Инструктор, цены и контакты придуманы.',
+name:'Лена Берг',
+n1:'Занятия',
+n2:'Цены',
+n3:'Вопросы',
+h1:'Научу плавать взрослых и детей',
+lead:'Занимаюсь с каждым отдельно, детей беру с 6 лет. Начинаем там, где мелко, и никуда не торопимся.',
+cta:'Записаться на занятие',
+l0:'Кого я учу',
+l1:'Взрослых, которые боятся воды',
+l1t:'Сначала учимся правильно дышать и лежать на воде. На глубину пойдём, когда сами захотите.',
+l2:'Детей от 6 лет',
+l2t:'Занимаемся по полчаса и в игровой форме. Родители могут посидеть рядом.',
+l3:'Тех, кто уже плавает',
+l3t:'Поправим технику кроля и брасса, чтобы вы меньше уставали и проплывали больше.',
+p0:'Цены',
+p1:'Первое занятие',
+p1t:'45 минут: знакомимся, пробуем плавать и решаем, что делать дальше',
+p2:'Индивидуальное занятие',
+p2t:'45 минут для взрослых, 30 минут для детей',
+p3:'Восемь занятий',
+p3t:'Хватит на два месяца, если ходить раз в неделю',
+p4:'Вход в бассейн вы оплачиваете отдельно.',
+s0:'Как проходит первое занятие',
+s1:'Знакомимся',
+s1t:'Расскажете, умеете ли плавать, как со здоровьем и чему хотите научиться.',
+s2:'Заходим в воду',
+s2t:'Учимся дышать и держаться на воде там, где можно встать на ноги.',
+s3:'Пробуем плыть',
+s3t:'С доской или с моей помощью.',
+s4:'Решаем, что дальше',
+s4t:'Договоримся, над чем работать и как часто заниматься.',
+q0:'Частые вопросы',
+q1:'Что взять с собой?',
+q1t:'Купальник или плавки, шапочку, очки, полотенце и тапочки. Доску я дам.',
+q2:'На каком языке вы занимаетесь?',
+q2t:'На английском, немецком или русском.',
+q3:'Можно ли перенести занятие?',
+q3t:'Да. Предупредите за сутки, и платить ничего не придётся.',
+q4:'У меня проблемы со здоровьем. Мне можно плавать?',
+q4t:'Сначала спросите врача, а перед первым занятием расскажите мне, что он сказал.',
+b0:'Запишитесь на занятие',
+b0t:'Оставьте телефон или почту, и мы подберём удобное время.',
+f1:'Ваше имя',
+f2:'Телефон или почта',
+f3:'Кто будет заниматься?',
+o1:'Взрослый',
+o2:'Ребёнок',
+o3:'Уже плаваю, хочу улучшить технику',
+f4:'Когда вам удобно?',
+f5:'Отправить заявку',
+name2:'Лена Берг, уроки плавания',
+note2:'Пример сайта, данные никуда не отправляются',
+ok:'Спасибо! Это демо-сайт, поэтому заявка никуда не ушла.',
+pic:'Пловчиха на дорожке бассейна, вид сверху',
+title:'Демо сайта инструктора'},
+uk:{note:'Демонстраційний сайт. Інструкторка, ціни та контакти вигадані.',
+name:'Лена Берг',
+n1:'Заняття',
+n2:'Ціни',
+n3:'Питання',
+h1:'Навчу плавати дорослих і дітей',
+lead:'Займаюся з кожним окремо, дітей беру з 6 років. Починаємо там, де мілко, і нікуди не поспішаємо.',
+cta:'Записатися на заняття',
+l0:'З ким я займаюся',
+l1:'Дорослі, які бояться води',
+l1t:'Спочатку вчимося дихати й лежати на воді. На глибину підемо, коли самі захочете.',
+l2:'Діти від 6 років',
+l2t:'Заняття через гру, по 30 хвилин. Хтось із батьків може бути поруч біля басейну.',
+l3:'Ті, хто вже плаває',
+l3t:'Поліпшимо техніку кроля й брасу, щоб ви менше втомлювалися і пропливали більше.',
+p0:'Ціни',
+p1:'Перше заняття',
+p1t:'45 хвилин: знайомство, вода і план на майбутнє',
+p2:'Індивідуальне заняття',
+p2t:'45 хвилин для дорослих або 30 хвилин для дітей',
+p3:'Вісім занять',
+p3t:'Два місяці, якщо займатися раз на тиждень',
+p4:'Вхід до басейну оплачується окремо.',
+s0:'Як проходить перше заняття',
+s1:'Розмова',
+s1t:'Розкажете про свій досвід, здоров’я та мету.',
+s2:'Мілка вода',
+s2t:'Пробуємо дихання й рівновагу там, де можна стояти.',
+s3:'Перші рухи',
+s3t:'Ковзаємо по воді з дошкою або з моєю підтримкою.',
+s4:'План',
+s4t:'Домовляємося, що робити далі та як часто зустрічатися.',
+q0:'Часті питання',
+q1:'Що взяти із собою?',
+q1t:'Купальник або плавки, шапочку, окуляри, рушник і капці. Дошку для плавання дам я.',
+q2:'Якою мовою проходять заняття?',
+q2t:'Англійською, німецькою або російською.',
+q3:'Чи можна перенести заняття?',
+q3t:'Так, безкоштовно, якщо попередити щонайменше за 24 години.',
+q4:'У мене проблеми зі здоров’ям. Чи можна мені плавати?',
+q4t:'Спочатку запитайте лікаря, а перед першим заняттям розкажіть мені, що він сказав.',
+b0:'Запис на заняття',
+b0t:'Залиште контакт, і ми домовимося про зручний час.',
+f1:'Ваше ім’я',
+f2:'Телефон або пошта',
+f3:'Для кого заняття',
+o1:'Для дорослого',
+o2:'Для дитини',
+o3:'Покращити техніку',
+f4:'Коли вам зручно',
+f5:'Надіслати заявку',
+name2:'Лена Берг, уроки плавання',
+note2:'Демо: сайт не збирає і не надсилає дані',
+ok:'Дякую! Це демо-сайт, тому заявка нікуди не пішла.',
+pic:'Плавчиня на доріжці басейну, вид згори',
+title:'Демо сайту інструктора'},
+};
+const $=i=>document.getElementById(i),els=[...document.querySelectorAll('[data-i]')];
+const en=T.en={ok:'Thanks! This is a demo site, so nothing was actually sent.',pic:$('pic').getAttribute('aria-label'),title:document.title};
+els.forEach(e=>en[e.dataset.i]=e.textContent);
+let d=en;const L=['en','de','hr','ru','uk'];
+const set=l=>{d=T[l];document.documentElement.lang=l;document.title=d.title;els.forEach(e=>e.textContent=d[e.dataset.i]);$('pic').setAttribute('aria-label',d.pic);for(const x of L)$(x).setAttribute('aria-pressed',x===l);if($('ok').textContent)$('ok').textContent=d.ok;try{localStorage.setItem('demo-lang',l)}catch{}};
+L.forEach(x=>$(x).onclick=()=>set(x));
+$('f').onsubmit=e=>{e.preventDefault();e.target.reset();$('ok').textContent=d.ok};
+let l;try{l=localStorage.getItem('demo-lang')}catch{}
+if(l!=='en'&&L.includes(l))set(l);
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

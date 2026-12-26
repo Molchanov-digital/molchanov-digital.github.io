@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Digital business card sample</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffc917'/%3E%3Cpath d='M9 7h7a9 9 0 0 1 0 18H9z' fill='%23141414'/%3E%3C/svg%3E">
+<meta name="description" content="A sample digital business card for an invented lighting designer. A coral pendant lamp throws a cone of light over the name, job title and contact details; tap the lamp to switch it off. Visitors call, email, copy the details or scan a QR code to save the contact. Also: vCard, link-in-bio page, contact card.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Young+Serif&display=swap">
+<style>
+:root{color-scheme:light;--plum:#3a1230;--pale:#ffe6df;--coral:#ff5a3c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100svh;background:#5c2350;color:var(--plum);font:17px/1.45 Figtree,"Segoe UI",sans-serif;display:grid;grid-template-columns:minmax(0,1fr);align-content:center;justify-items:center;gap:20px;padding:28px 16px}
+main{display:flex;width:100%;gap:28px;align-items:stretch;justify-content:center}
+.card,.side{border-radius:28px;overflow:hidden}
+.card{position:relative;width:min(420px,100%);flex:0 1 420px;background:var(--plum);padding:0 28px 28px;isolation:isolate}
+.card::before{content:"";position:absolute;inset:119px 0 0;z-index:-1;background:var(--pale);clip-path:polygon(calc(50% - 72px) 0,calc(50% + 72px) 0,100% 150px,100% 100%,0 100%,0 150px);transition:opacity .35s}
+.off::before{opacity:0}
+.lamp{display:block;width:210px;height:170px;margin:0 auto;padding:0;border:0;background:none;cursor:pointer}
+.lamp svg{display:block;width:100%;height:100%}
+.tap{font:600 22px Figtree,"Segoe UI",sans-serif;fill:var(--plum)}.lamp:hover .tap{text-decoration:underline;text-underline-offset:4px}
+.bulb{fill:#fff6d8;transition:fill .35s}.off .bulb{fill:#7d4a6f}
+h1{font:400 clamp(42px,12.4vw,54px)/1 "Young Serif",Georgia,serif;margin:30px 0 14px;text-align:center}
+.role{margin:0 0 26px;text-align:center;font-size:18px}.role b{display:block}
+h1,.role,.rows a{transition:color .35s}
+.off h1,.off .role,.off .rows a{color:var(--pale)}
+.rows{margin:0;padding:0;list-style:none;border-top:2px solid var(--coral)}
+.rows a{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:50px;border-bottom:1px solid #b98a9c66;color:inherit;text-decoration:none}
+.rows a:hover span,.soc a:hover{text-decoration:underline;text-underline-offset:4px}
+.rows b{font-weight:600}.rows span{text-align:right}
+.btns,.soc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.soc{margin-top:10px}
+button.b,.soc a{min-height:50px;border-radius:14px;border:0;font:600 16px/1.2 Figtree,"Segoe UI",sans-serif;cursor:pointer;display:grid;place-items:center;text-decoration:none}
+button.b{background:#c93317;color:#fff}.soc a{background:#fff;color:var(--plum)}
+.side{width:300px;flex:none;background:var(--coral);padding:28px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.side h2{font:400 30px/1.1 "Young Serif",Georgia,serif;margin:0}.side p{margin:0}
+#qr{background:#fff;border-radius:16px;padding:14px}#qr svg{display:block;width:100%;height:auto}
+.foot{margin:0;color:var(--pale);font-size:15px;text-align:center;max-width:44ch}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 3px var(--plum)}
+@media(max-width:780px){main{flex-direction:column;align-items:center;width:100%}.card,.side{width:min(420px,100%);flex:none}}
+.img{padding:0;gap:0}.img .side,.img .foot,.img .btns,.img .tap{display:none}.img main,.img .card{width:100%;max-width:none}.img .card{border-radius:0;flex:1;padding:0 48px 48px}.img .soc{margin-top:24px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<article class="card" id="card">
+<button class="lamp" id="lamp" aria-pressed="true" aria-label="Tap me: lamp light">
+<svg viewBox="0 0 210 170" aria-hidden="true"><path d="M105 0V52" stroke="#ffe6df" stroke-width="3"/><circle class="bulb" cx="105" cy="122" r="21"/><path d="M95 48h20v12c36 5 62 28 66 60H29c4-32 30-55 66-60z" fill="#ff5a3c"/><path d="M52 104c6-16 19-27 36-32" fill="none" stroke="#ffb3a2" stroke-width="5" stroke-linecap="round"/><text class="tap" x="110" y="106" text-anchor="middle">Tap me</text></svg>
+</button>
+<h1>Tess<br>Vermeer</h1>
+<p class="role"><b>Lighting designer</b>Halo Studio, Amsterdam</p>
+<ul class="rows">
+<li><a href="tel:+31200000000"><b>Call</b><span>+31 20 000 00 00</span></a></li>
+<li><a href="mailto:tess@example.com"><b>Email</b><span>tess@example.com</span></a></li>
+<li><a target="_blank" rel="noopener" href="https://example.com"><b>Website</b><span>example.com</span></a></li>
+<li><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/Amsterdam"><b>Visit</b><span>Voorbeeldstraat 1, Amsterdam</span></a></li>
+</ul>
+<div class="btns"><button class="b" id="save">Show QR code</button><button class="b" id="copy">Copy details</button></div>
+<div class="soc"><a target="_blank" rel="noopener" href="https://www.linkedin.com">LinkedIn</a><a target="_blank" rel="noopener" href="https://www.instagram.com">Instagram</a></div>
+</article>
+<section class="side" id="side">
+<h2>Scan to save the contact</h2>
+<div id="qr" role="img" aria-label="QR code with Tess Vermeer's contact details"></div>
+<p>Point a phone camera at the code. It offers to add Tess to your contacts, with no app and no typing.</p>
+</section>
+</main>
+<p class="foot">Sample card by Dmytro Molchanov. The person, the studio and the contact details are invented.</p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+if (location.hash === '#image') document.body.classList.add('img');
+const vcard = ['BEGIN:VCARD', 'VERSION:3.0', 'N:Vermeer;Tess;;;', 'FN:Tess Vermeer', 'ORG:Halo Studio', 'TITLE:Lighting designer',
+  'TEL:+31200000000', 'EMAIL:tess@example.com', 'URL:https://example.com', 'END:VCARD'].join('\r\n');
+$('lamp').onclick = () => {
+  const off = $('card').classList.toggle('off');
+  $('lamp').setAttribute('aria-pressed', !off);
+};
+$('save').onclick = () => $('side').scrollIntoView({ behavior: 'smooth', block: 'center' });
+$('copy').onclick = async () => {
+  const text = 'Tess Vermeer\nLighting designer, Halo Studio\n+31 20 000 00 00\ntess@example.com\nexample.com\nVoorbeeldstraat 1, Amsterdam';
+  try { await navigator.clipboard.writeText(text); $('copy').textContent = 'Copied'; }
+  catch { $('copy').textContent = 'Could not copy'; }
+  setTimeout(() => $('copy').textContent = 'Copy details', 2000);
+};
+try {
+  const qr = qrcode(0, 'L');
+  qr.addData(vcard);
+  qr.make();
+  $('qr').innerHTML = qr.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
+} catch { $('side').hidden = true; $('side').style.display = 'none'; $('save').remove(); }
+}
+</script>
+</body>
+</html>
