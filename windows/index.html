@@ -23,7 +23,7 @@ h1,h2,p,ul{margin:0;padding:0}
 #house{position:absolute;inset:0;background:#14241f}#house canvas,#house svg{position:absolute}#house svg{overflow:visible;touch-action:none}
 .q{fill:transparent;stroke:#fff;stroke-width:1.5;stroke-dasharray:5 5;vector-effect:non-scaling-stroke;cursor:pointer;opacity:.75}.q.on{stroke-width:3;stroke-dasharray:none;opacity:1;cursor:move}
 .h{cursor:grab}.h .hit{fill:transparent}.h .dot{fill:#fff;stroke:var(--ink)}
-.logo{position:absolute;left:28px;top:22px;display:flex;gap:11px;align-items:center;font-weight:800;font-size:23px;letter-spacing:-.02em;pointer-events:none;z-index:2;color:var(--ink)}.logo svg{width:30px;height:30px}
+.logo{position:absolute;left:28px;top:22px;display:flex;gap:11px;align-items:center;font-weight:800;font-size:23px;letter-spacing:-.02em;pointer-events:none;z-index:2;color:var(--ink);background:#fff;border-radius:11px;min-height:46px;padding:0 15px 0 12px;box-shadow:0 3px 12px #14241f33}.logo svg{width:30px;height:30px}
 .tabs{position:absolute;z-index:2;left:50%;bottom:26px;transform:translateX(-50%);display:flex;background:#fff;border-radius:14px;padding:5px;box-shadow:0 8px 28px #14241f40}
 .tabs button{border:0;background:none;border-radius:10px;min-height:52px;padding:0 22px;font-weight:700;white-space:nowrap}.tabs [aria-pressed=true]{background:var(--green);color:#fff}
 .tools{position:absolute;z-index:2;right:20px;top:18px;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100% - 180px)}
@@ -194,7 +194,7 @@ function paint() {
   if (!R || !model || !SW) return;
   const c = W(), w = c.w / 100, h = c.h / 100; light2(); const asp = SW / SH, half = Math.min(PH / 2, (PX + PW) / asp) * .91, y0 = Math.min(PY + PH - half * 1.02, Math.max(PY + half * 1.02, mid - half * Math.min(.5, 105 / SH)));
   cam.position.set(Math.sin(az) * DIST, y0 + Math.sin(el) * DIST, Math.cos(az) * DIST); cam.fov = 2 * Math.atan(half / DIST) * 180 / Math.PI; cam.updateProjectionMatrix(); cam.lookAt(0, y0, 0); cam.updateMatrixWorld(); R.render(scene, cam); dirty = false;
-  const lo = mid - h / 2, hi = mid + h / 2, y = lo - .13, x = w / 2 + .13, a = prj(-w / 2, y, 0), b = prj(w / 2, y, 0), d = prj(x, lo, 0), e = prj(x, hi, 0), L = (p, q) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}"/>`, T = (p, q, s) => `<text x="${(p[0] + q[0]) / 2}" y="${(p[1] + q[1]) / 2}">${s}</text>`;
+  const lo = mid - h / 2, hi = mid + h / 2, y = lo - .13, x = w / 2 + .13, a = prj(-w / 2, y, 0), b = prj(w / 2, y, 0), d = prj(x, lo, 0), e = prj(x, hi, 0), L = (p, q) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}"/>`, T = (p, q, s) => `<text x="${Math.min(SW - 44, (p[0] + q[0]) / 2)}" y="${Math.min(($('day').offsetTop || SH) - 15, (p[1] + q[1]) / 2)}">${s}</text>`;
   $('dims').innerHTML = L(a, b) + L(d, e) + L(prj(-w / 2, y - .035, 0), prj(-w / 2, y + .035, 0)) + L(prj(w / 2, y - .035, 0), prj(w / 2, y + .035, 0)) + L(prj(x - .035, lo, 0), prj(x + .035, lo, 0)) + L(prj(x - .035, hi, 0), prj(x + .035, hi, 0)) + T(a, b, len(c.w)) + T(d, e, len(c.h));
 }
 const calm = matchMedia('(prefers-reduced-motion:reduce)');
