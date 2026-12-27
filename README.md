@@ -6,6 +6,7 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build.
 
 | Folder | What it is |
 | --- | --- |
+| `windows` | Window showroom screen: choose a window in 3D and try it on a photo of your house. Add `?kiosk=1` for a showroom display |
 | `bakery` | Made-up bakery: logo, packaging and a website with a box of six to fill |
 | `shop` | Homeware shop before opening day, with a collection, favourites and email sign-up |
 | `card` | Digital business card with a QR code. Tap the lamp. |
