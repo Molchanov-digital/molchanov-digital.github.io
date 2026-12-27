@@ -7,7 +7,7 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build.
 | Folder | What it is |
 | --- | --- |
 | `phonics` | Listening app for children aged 3 to 8: three sounds, a game, a parents page. Works offline |
-| `chicken` | Logo idea for a chicken shop: the beak points to the door. Sign, menu, packaging and SVG files |
+| `chicken` | Logo idea for a chicken shop: the beak points to the door. Sign, menu and packaging |
 | `windows` | Window showroom screen: choose a window in 3D and try it on a photo of your house. Add `?kiosk=1` for a showroom display |
 | `bakery` | Made-up bakery: logo, packaging and a website with a box of six to fill |
 | `shop` | Homeware shop before opening day, with a collection, favourites and email sign-up |
