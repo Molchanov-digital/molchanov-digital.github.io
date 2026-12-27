@@ -6,6 +6,7 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build.
 
 | Folder | What it is |
 | --- | --- |
+| `cellar` | Logo and 11-second ident idea for a film studio: a trapdoor, flying letters and a very serious creature |
 | `phonics` | Listening app for children aged 3 to 8: three sounds, a game, a parents page. Works offline |
 | `chicken` | Logo idea for a chicken shop: the beak points to the door. Sign, menu and packaging |
 | `windows` | Window showroom screen: choose a window in 3D and try it on a photo of your house. Add `?kiosk=1` for a showroom display |
