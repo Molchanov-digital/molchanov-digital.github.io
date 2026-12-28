@@ -6,6 +6,8 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build.
 
 | Folder | What it is |
 | --- | --- |
+| `builders` | Six-page site for a building firm: before and after slider, price calculator with a floor plan |
+| `hotel` | Six-page site for a small island hotel: a window that changes with the time of day, map, booking calendar |
 | `cellar` | Logo and 11-second ident idea for a film studio: a trapdoor, flying letters and a very serious creature |
 | `phonics` | Listening app for children aged 3 to 8: three sounds, a game, a parents page. Works offline |
 | `chicken` | Logo idea for a chicken shop: the beak points to the door. Sign, menu and packaging |
