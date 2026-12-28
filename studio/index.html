@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Kesar Lowe, architecture studio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Concept website for an architecture studio: houses, hotels and cultural buildings.">
+<meta property="og:title" content="Kesar Lowe, architecture studio"><meta property="og:description" content="Concept website for an architecture studio."><meta property="og:image" content="https://molchanov-digital.github.io/studio/villa.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232c2a24'/%3E%3Cpath d='M8 23V9M8 17l9-8M12 14l6 9M22 9v14h5' stroke='%23e9e5db' stroke-width='1.6' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500&family=Marcellus&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><a class="logo" href="#top">Kesar Lowe</a><nav id="nav"><a href="#projects">Projects</a><a href="#studio">Studio</a><a href="#expertise">Expertise</a><a href="#journal">Journal</a><a href="#contact">Contact</a></nav><button id="mb" aria-expanded="false" aria-controls="nav">Menu</button></header>
+<main id="top">
+<section class="hero" id="hero"><img class="ph" src="villa.jpg" alt="Hill House: a long low house of rammed earth and glass behind a still pool"><img class="dr" src="drawing.jpg" alt="The same view of the house as a pencil drawing">
+<h1 data-e="h1">We design houses, hotels and places for art.</h1>
+<div class="line" aria-hidden="true"><i></i></div><input id="rng" type="range" min="0" max="100" value="100" aria-label="Move between the drawing and the finished house">
+<p class="cap"><span>Hill House, 2025</span><span class="hint">Drag the line: drawing to the left, building to the right</span></p></section>
+
+<section class="intro wrap" id="studio"><p class="big" data-e="intro">We are a studio of nine. Two partners draw every project and stay with it until the keys are handed over, so we take on four or five buildings a year.</p>
+<div class="two"><p data-e="s1">We start with the site: where the sun comes in at breakfast, which way the rain runs, what the neighbours can see. The first drawings are always by hand. They are quick to change and easy to argue about.</p><p data-e="s2">Then we choose two or three materials that belong to the place and use them well. Earth from the plot, stone from the nearest quarry, timber that can be repaired by a local carpenter.</p></div></section>
+
+<section id="projects" class="projects"><h2 class="wrap">Projects</h2>
+<article class="pj a"><figure><img src="court.jpg" alt="Hotel courtyard at dusk with tall sandstone arches around a dark pool" loading="lazy"></figure><div><h3 data-e="p1">Vellam Court</h3><p data-e="p1t">A hotel of eighteen rooms around one pool of water. The arcade keeps the sun off the walls, so the rooms need cooling for only part of the day.</p><dl><dt>Where</dt><dd>Jaipur</dd><dt>Type</dt><dd>Hotel</dd><dt>Size</dt><dd>2,100 m²</dd><dt>Finished</dt><dd>2024</dd></dl></div></article>
+<article class="pj b"><div><h3 data-e="p2">Foundation for Works on Paper</h3><p data-e="p2t">Drawings fade in daylight, so the galleries are dark and all the light goes to the stair. People meet there between rooms.</p><dl><dt>Where</dt><dd>Lisbon</dd><dt>Type</dt><dd>Gallery</dd><dt>Size</dt><dd>1,340 m²</dd><dt>Finished</dt><dd>2023</dd></dl></div><figure><img src="stair.jpg" alt="Looking up a pale spiral stair with an oak handrail to a round skylight" loading="lazy"></figure></article>
+</section>
+
+<section class="house"><figure class="wide"><img src="room.jpg" alt="Living room with earth walls, a window seat and a blade of sun from the skylight" loading="lazy"></figure>
+<div class="wrap planw"><div class="ptext"><h3 data-e="p3">Hill House, room by room</h3><p data-e="p3t">One storey, thirty metres long and eight deep. Choose a room on the plan.</p><div id="room" aria-live="polite"></div></div>
+<svg id="plan" viewBox="-20 -30 660 500" role="group" aria-label="Floor plan of Hill House"></svg></div></section>
+
+<section id="expertise" class="wrap exp"><div><h2>Expertise</h2><ul><li>Architecture<span>from the first sketch to site supervision</span></li><li>Interiors<span>joinery, lighting, furniture made for the room</span></li><li>Landscape<span>water, shade and planting that survives summer</span></li><li>Restoration<span>old houses made comfortable again</span></li></ul></div><div><h2>Sectors</h2><ul><li>Private houses<span>from 250 m²</span></li><li>Hotels<span>up to forty rooms</span></li><li>Culture<span>galleries, archives, libraries</span></li><li>Workplaces<span>studios and small headquarters</span></li></ul></div></section>
+
+<section id="journal" class="jr"><div class="wrap"><h2>Journal</h2><div class="tabs" role="group" aria-label="Show"><button aria-pressed="true" data-k="">All</button><button aria-pressed="false" data-k="note">Design notes</button><button aria-pressed="false" data-k="news">News</button></div>
+<details data-k="note" open><summary><span>Why an earth wall is built in summer</span><small>Design note</small></summary><p>Rammed earth is packed damp and dries from the outside in. In a wet month the face stays soft and the frost gets in later. We plan the walls for the three driest months and let the roof wait for them.</p></details>
+<details data-k="note"><summary><span>A window seat needs 55 centimetres</span><small>Design note</small></summary><p>Less than that and nobody sits there with their legs up. More and it turns into a shelf. We make a cardboard one on site before the opening is cast.</p></details>
+<details data-k="news"><summary><span>Vellam Court opens its courtyard to neighbours on Sundays</span><small>News</small></summary><p>The gate on the lane side stays open from eight until noon. The café serves everyone, hotel guests or not.</p></details>
+<details data-k="note"><summary><span>What we ask before we draw</span><small>Design note</small></summary><p>Who wakes up first. Who cooks. Where the dog sleeps. What you would never part with. The answers fix more of the plan than the number of bedrooms does.</p></details></div></section>
+
+<section id="contact" class="wrap contact"><div><h2>Tell us about the site</h2><p data-e="c1">A few lines are enough. One of the partners reads every letter and answers within three working days.</p></div>
+<form id="f"><fieldset><legend>What would you like to build?</legend><div class="ch"><label><input type="radio" name="t" value="a house" checked><span>House</span></label><label><input type="radio" name="t" value="a hotel"><span>Hotel</span></label><label><input type="radio" name="t" value="a gallery or library"><span>Culture</span></label><label><input type="radio" name="t" value="a workplace"><span>Workplace</span></label></div></fieldset>
+<label>Where is it?<input name="w" autocomplete="off" placeholder="Town or area"></label><label>Your name<input name="n" autocomplete="name" required></label><label>Email or phone<input name="c" autocomplete="off" required></label><button class="go">Send the enquiry</button><p id="ok" role="status"></p></form></section>
+</main>
+<footer class="wrap"><p>Concept website. The studio and its projects are invented, the pictures are AI-made.</p><button id="ed">Try editing this page</button></footer>
+<div id="bar" hidden><p>Click any outlined text and type. Nothing else can be moved or broken.</p><button id="sv">Save</button><button id="un">Undo all</button><button id="cl">Close</button></div>
+<script src="site.js"></script></body></html>
