@@ -6,8 +6,12 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build.
 
 | Folder | What it is |
 | --- | --- |
+| `studio` | Architecture studio: a drawing that turns into the finished house, a clickable floor plan, text you can edit on the page |
+| `coffee` | Coffee shop in React and Framer Motion: a glass that fills up, prices, an order list |
 | `builders` | Six-page site for a building firm: before and after slider, price calculator with a floor plan |
 | `hotel` | Six-page site for a small island hotel: shutters open on free rooms, 3D island, day and evening mode, booking calendar |
+| `fashion` | Product photos turned into pictures with a model, with close-ups to compare |
+| `crossword` | Animal crossword for ages 7 to 9 with answers, PDFs in A4 and US Letter |
 | `cellar` | Logo and 11-second ident idea for a film studio: a trapdoor, flying letters and a very serious creature |
 | `phonics` | Listening app for children aged 3 to 8: three sounds, a game, a parents page. Works offline |
 | `chicken` | Logo idea for a chicken shop: the beak points to the door. Sign, menu and packaging |
