@@ -1,7 +1,8 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" translate="no">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Тело не врёт. Дмитрий Молчанов</title>
 <meta name="description" content="Книги, практика и личные встречи Дмитрия Молчанова.">
@@ -207,7 +208,7 @@ let last=0,q=0;addEventListener("scroll",()=>{if(!q){q=1;requestAnimationFrame((
 addEventListener("resize",()=>{fit();tick()});
 addEventListener("click",e=>{const b=e.target.closest("[data-l],[data-p]");if(!b)return;if(b.dataset.l){render(b.dataset.l);try{localStorage.teloLang=b.dataset.l}catch{}}else pick(+b.dataset.p)});
 let l0=new URLSearchParams(location.search).get("l");try{l0=l0||localStorage.teloLang}catch{}
-if(!T[l0]){const n=(navigator.language||"").slice(0,2);l0=n=="de"?"de":["ru","uk","be","kk"].includes(n)?"ru":"en"}
+if(!T[l0]){const n=(navigator.languages||[navigator.language||""]).map(x=>x.slice(0,2));l0=n.some(x=>["ru","uk","be","kk"].includes(x))?"ru":n.includes("de")&&n[0]!="en"?"de":"en"}
 render(l0);document.fonts&&document.fonts.ready.then(()=>{fit()});
 </script>
 </body>
