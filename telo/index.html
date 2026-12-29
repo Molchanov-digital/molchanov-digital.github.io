@@ -42,14 +42,15 @@ h2,.big{font:900 clamp(54px,9.4vw,168px)/.86 var(--d);text-transform:uppercase;l
 .lead p{max-width:19em;font-size:clamp(19px,1.6vw,26px);line-height:1.35}
 @media(prefers-reduced-motion:no-preference){.hero h1 span{animation:up 1.5s .15s cubic-bezier(.16,.9,.25,1) both}@keyframes up{from{transform:translateY(75%)}}.lead{animation:in 1s 1s both}@keyframes in{from{opacity:0;transform:translateY(16px)}}}
 /* sequence */
-.seq{height:225vh;position:relative;background:var(--ink)}
+.seq{height:calc(100svh + 480px);position:relative;background:var(--ink)}
 .pin{position:sticky;top:0;height:100svh;display:flex;gap:6px;padding:6px;overflow:hidden}
-.fr{position:relative;flex:1 1 0;min-width:0;overflow:hidden;border-radius:10px;transition:flex-grow .55s cubic-bezier(.2,.8,.2,1)}
-.fr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;filter:brightness(.5) saturate(.5);transition:filter .55s}
+.fr{position:relative;flex:1 1 0;min-width:0;overflow:hidden;border-radius:10px;transition:flex-grow .4s cubic-bezier(.2,.8,.2,1)}
+.fr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;filter:brightness(.5) saturate(.5);transition:filter .4s}
 .fr:nth-child(1) img{object-position:50% 73%}.fr:nth-child(2) img{object-position:50% 48%}.fr:nth-child(3) img{object-position:50% 32%}.fr:nth-child(4) img{object-position:50% 15%}
 .fr.a{flex-grow:9}.fr.a img{filter:none}
-.fr p{position:absolute;left:clamp(16px,3vw,48px);bottom:clamp(20px,4vh,48px);width:min(76vw,8.2em);color:#fff;font:900 clamp(52px,9vw,150px)/.94 var(--d);text-transform:uppercase;text-wrap:balance;opacity:0;transform:translateY(24px);transition:.25s}
-.fr.a p{opacity:1;transform:none;transition:.4s .12s}.fr:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#0b1a26d9);z-index:0}.fr p{z-index:1}
+.fr p{position:absolute;left:clamp(16px,3vw,48px);bottom:clamp(20px,4vh,48px);width:min(76vw,6.6em);color:#fff;font:900 clamp(52px,9vw,150px)/.94 var(--d);text-transform:uppercase;text-wrap:balance;opacity:0;transform:translateY(24px);transition:.25s}
+.fr.a p{opacity:1;transform:none;transition:.3s .06s}.fr:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#0b1a26d9);z-index:0}.fr p{z-index:1}
+@media(pointer:coarse){.seq{height:calc(100svh + 720px)}}
 /* check */
 .check{background:var(--paper);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:100svh}
 .check figure{position:relative;overflow:hidden;min-height:620px}.check .im{position:absolute;left:50%;top:50%;width:max(100%,68svh);transform:translate(-50%,-55%);aspect-ratio:2/3}
@@ -108,9 +109,9 @@ const WA="https://wa.me/4916098647212?text=",TG="https://t.me/vseshtonygno";
 const T={
 ru:{title:"Тело не врёт",h:["Тело","не врёт"],name:"Дмитрий Молчанов",nav:["Проверь себя","Личные встречи","С чего начать","Обо мне"],
  lead:"Меня зовут Дмитрий Молчанов.<br>Я учу слышать своё тело.",cta:"Записаться на встречу",
- seq:["Головой ты всё понимаешь.","А плечи всё равно у&nbsp;самых ушей.","Выдохни.","Вот так."],
+ seq:["Весь день на&nbsp;бегу.","И дышишь через раз.","Вдохни.","Вот так."],
  ch:["Проверь себя прямо сейчас","Ничего не меняй, просто заметь. Нажимай на точки."],
- parts:[["Лоб","Расслаблен? Или ты хмуришься, пока читаешь?"],["Челюсть","Зубы сжаты? Проверь, только честно."],["Плечи","Опущены или опять поднялись к ушам?"],["Живот","Дышит вместе с тобой или втянут?"],["Руки","Отдыхают или вцепились в телефон?"]],
+ parts:[["Лоб","Расслаблен? Или ты хмуришься, пока читаешь?"],["Челюсть","Зубы сжаты? Проверь, только честно."],["Сердце","Бьётся спокойно или куда-то торопится?"],["Живот","Дышит вместе с тобой или втянут?"],["Руки","Отдыхают или вцепились в телефон?"]],
  chEnd:"Захотелось что-то расслабить? Значит, ты уже прислушиваешься к телу.",
  say:["Что случилось?","Да всё нормально."],
  gts:"Знакомо? Говоришь «всё нормально», а в горле ком. С такого случая мы и начнём. Ты расскажешь, как было, и вместе посмотрим, что в этот момент делает тело. Первая встреча онлайн и бесплатно.",
@@ -132,9 +133,9 @@ ru:{title:"Тело не врёт",h:["Тело","не врёт"],name:"Дмит
  m0:"Дмитрий, здравствуйте! Хочу записаться на первую бесплатную встречу. Когда можно созвониться?",m1:n=>`Дмитрий, здравствуйте! Хочу узнать подробнее: ${n}.`},
 en:{title:"The Body Doesn’t Lie",h:["The body","doesn’t lie"],name:"Dmytro Molchanov",nav:["Quick check","Sessions","Ways to start","About me"],
  lead:"Books, practice and one-to-one sessions with me, Dmytro Molchanov.",cta:"Book a free first call",
- seq:["Your head figured it out ages ago.","Your shoulders are still up by your ears.","Let’s start there.","Like this."],
+ seq:["On the go all day.","And barely breathing.","Breathe in.","Like this."],
  ch:["Check yourself right now","Don’t fix anything. Just notice. Tap a dot."],
- parts:[["Forehead","Is it smooth, or are you frowning at this sentence?"],["Jaw","Is there any space at all between your teeth?"],["Shoulders","Are they down, or have they crept up again?"],["Belly","Does it move when you breathe, or are you holding it in?"],["Hands","Are they resting, or hanging on to something?"]],
+ parts:[["Forehead","Is it smooth, or are you frowning at this sentence?"],["Jaw","Is there any space at all between your teeth?"],["Heart","Is it beating calmly, or is it racing?"],["Belly","Does it move when you breathe, or are you holding it in?"],["Hands","Are they resting, or hanging on to something?"]],
  chEnd:"If you just let go of something, that’s what I’m talking about.",
  say:["What’s wrong?","Nothing. I’m fine."],
  gts:"Bring one real moment. Say you were about to speak up, someone asked what was wrong, and you said “nothing”. That’s a perfectly good place to start. The first session is online and free.",
@@ -156,9 +157,9 @@ en:{title:"The Body Doesn’t Lie",h:["The body","doesn’t lie"],name:"Dmytro M
  m0:"Hi Dmytro! I’d like to book the free first session. When could we meet online?",m1:n=>`Hi Dmytro! I’m interested in ${n}. Could you tell me more?`},
 de:{title:"Der Körper lügt nicht",h:["Der Körper","lügt nicht"],name:"Dmytro Molchanov",nav:["Kurz hinspüren","Sitzungen","Angebote","Über mich"],
  lead:"Bücher, Praxis und Einzelsitzungen mit mir, Dmytro Molchanov.",cta:"Kostenloses Erstgespräch",
- seq:["Im Kopf ist dir längst alles klar.","Nur die Schultern hängen noch an den Ohren.","Genau da fangen wir an.","So."],
+ seq:["Den ganzen Tag auf Trab.","Und kaum Luft geholt.","Atme ein.","So."],
  ch:["Spür mal kurz hin","Du musst nichts ändern, nur merken. Tipp auf einen Punkt."],
- parts:[["Stirn","Ist sie glatt, oder runzelst du sie gerade beim Lesen?"],["Kiefer","Ist zwischen deinen Zähnen noch ein bisschen Platz?"],["Schultern","Sind sie unten oder schon wieder hochgewandert?"],["Bauch","Bewegt er sich beim Atmen, oder ziehst du ihn ein?"],["Hände","Liegen sie einfach da, oder halten sie sich an etwas fest?"]],
+ parts:[["Stirn","Ist sie glatt, oder runzelst du sie gerade beim Lesen?"],["Kiefer","Ist zwischen deinen Zähnen noch ein bisschen Platz?"],["Herz","Schlägt es ruhig, oder rast es?"],["Bauch","Bewegt er sich beim Atmen, oder ziehst du ihn ein?"],["Hände","Liegen sie einfach da, oder halten sie sich an etwas fest?"]],
  chEnd:"Hast du gerade irgendwo losgelassen? Genau darum geht es.",
  say:["Was ist los?","Nichts. Alles gut."],
  gts:"Bring eine einzige Situation mit. Du wolltest zum Beispiel etwas sagen, jemand fragte, was los ist, und du hast geantwortet: „Nichts.“ Damit können wir anfangen. Das erste Gespräch ist online und kostet nichts.",
@@ -178,7 +179,7 @@ de:{title:"Der Körper lügt nicht",h:["Der Körper","lügt nicht"],name:"Dmytro
  faqh:"Gut zu wissen",faq:[["Wie läuft das Erstgespräch ab?","Du erzählst mir von einer Situation, die du besser verstehen möchtest. Wir sprechen darüber und entscheiden, ob Einzelarbeit für dich sinnvoll ist oder etwas anderes besser passt. Das Gespräch ist kostenlos."],["Was ist anders als in der Gruppe?","In der Einzelsitzung geht es nur um deine Frage. Bei RELEASE macht die ganze Gruppe dieselbe Praxis."],["Wann ist das nächste Treffen oder Retreat?","Termin und Ort gebe ich bekannt, sobald beides feststeht. Du kannst mir auch einfach schreiben."]],
  end:"Lass uns erst mal reden",endp:"Das erste Gespräch ist kostenlos. Schreib mir auf WhatsApp, dann finden wir einen Termin.",tg:"Telegram-Kanal (auf Russisch)",
  m0:"Hallo Dmytro! Ich möchte gern das kostenlose Erstgespräch vereinbaren. Wann könnten wir uns online treffen?",m1:n=>`Hallo Dmytro! Ich interessiere mich für ${n}. Kannst du mir mehr dazu sagen?`}};
-const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],P=[[.5,.413],[.5,.5],[.35,.565],[.51,.68],[.535,.757]];
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],P=[[.5,.413],[.5,.5],[.535,.59],[.51,.68],[.535,.757]];
 let L,part=0;const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
 const wa=(t,m)=>WA+encodeURIComponent(m?t.m1(m):t.m0),ext='target="_blank" rel="noopener"';
 function render(l){L=l;const t=T[l],y=scrollY;document.documentElement.lang=l;document.title=t.title+". "+t.name;$("meta[name=description]").content=t.lead.replace("<br>"," ");
