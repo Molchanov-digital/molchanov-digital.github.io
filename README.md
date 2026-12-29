@@ -27,4 +27,4 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build.
 | `massage` | Massage studio with booking and gift vouchers |
 | `swim` | Swimming teacher, one page in five languages |
 
-These are samples, not client projects. The businesses, people and prices are invented, and the photos were made with AI. The forms are demos and send nothing. I build with AI tools and check the result myself.
+These are samples, not client projects. The businesses, people and prices are invented. The forms are demos and send nothing. I check everything myself.
