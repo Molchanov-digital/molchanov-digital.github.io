@@ -190,7 +190,7 @@ export default function Marl(props) {
 
     return (
         <div className="ml" style={{ ...props.style, ...vars }}>
-            <style>{CSS}</style>
+            <style dangerouslySetInnerHTML={{ __html: CSS }} />
             {nav}
             {page === "home" && (
                 <main>
