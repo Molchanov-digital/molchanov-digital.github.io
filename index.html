@@ -95,6 +95,8 @@ const JOBS = [
     d: ['Pick a drink and the glass fills up layer by layer. The price changes with the size and the milk, and the order adds itself up. Built with React.', 'Getränk aussuchen, und das Glas füllt sich Schicht für Schicht. Größe und Milch ändern den Preis, die Bestellung rechnet sich von selbst zusammen. Gebaut mit React.', 'Выбираете напиток, и стакан наполняется слой за слоем. Цена зависит от размера и молока, а заказ сам считает сумму. Сделано на React.'] },
   { id: 'builders', c: '#16231c', n: ['Building and renovation company', 'Bau- und Renovierungsfirma', 'Строительство и ремонт'],
     d: ['Six pages for a small building firm. Drag the spirit level to see each room before and after, or work out the price of a job and watch the floor plan change.', 'Sechs Seiten für eine kleine Baufirma. Mit der Wasserwaage schieben Sie zwischen vorher und nachher. Der Rechner nennt Preis und Dauer und zeichnet den Grundriss dazu.', 'Шесть страниц для небольшой строительной фирмы. Двигаете уровень и видите комнату до и после ремонта. Калькулятор считает цену и срок и рисует план.'] },
+  { id: 'marl', c: '#2b1a11', u: 'https://marl-rooms.framer.website/', n: ['Interior design studio', 'Studio für Innenarchitektur', 'Студия интерьеров'],
+    d: ['Tap a sample and the wall changes to walnut, marble, lacquer or plaster. The colours of the whole site change with it. Three pages, made in Framer.', 'Material antippen, und die Wand wechselt: Nussbaum, Marmor, Lack oder Putz. Die Farben der ganzen Website ändern sich mit. Drei Seiten, gebaut in Framer.', 'Нажимаете на образец, и стена меняется: орех, мрамор, лак или штукатурка. Вместе с ней меняются цвета всего сайта. Три страницы, сделано во Framer.'] },
   { id: 'hotel', c: '#1f5b46', n: ['Small island hotel', 'Kleines Hotel auf einer Insel', 'Маленький отель на острове'],
     d: ['Six pages for a hotel with nine rooms. Pick a week and the shutters open on the rooms that are free. There’s a 3D island you can turn, and the whole site can switch to evening.', 'Sechs Seiten für ein Hotel mit neun Zimmern. Woche wählen, und bei freien Zimmern gehen die Fensterläden auf. Die Insel in 3D lässt sich drehen, und abends wird die ganze Seite dunkel.', 'Шесть страниц для отеля на девять номеров. Выбираете неделю, и на доме открываются ставни свободных комнат. Остров объёмный, его можно крутить, а весь сайт переключается на вечер.'] },
   { id: 'fashion', c: '#a8492b', n: ['Clothes on a model', 'Kleidung am Model', 'Одежда на модели'],
@@ -136,7 +138,7 @@ const NEED = [
   ['Put my finished site online', 'Fertige Website online stellen', 'Выложить готовый сайт в интернет'], ['Add another language', 'Weitere Sprache ergänzen', 'Добавить ещё один язык']
 ];
 const GROUPS = [
-  [['Websites', 'Websites', 'Сайты'], ['coffee', 'hotel', 'studio', 'travel', 'builders', 'bakery', 'estate', 'fitness', 'shop', 'massage', 'swim']],
+  [['Websites', 'Websites', 'Сайты'], ['coffee', 'marl', 'hotel', 'studio', 'travel', 'builders', 'bakery', 'estate', 'fitness', 'shop', 'massage', 'swim']],
   [['Apps and tools', 'Apps und Tools', 'Приложения и сервисы'], ['windows', 'stamps', 'phonics', 'card', 'tasks']],
   [['Logos, pictures and video', 'Logos, Bilder und Video', 'Логотипы, картинки и видео'], ['cellar', 'chicken', 'fashion', 'crossword']]
 ];
@@ -286,7 +288,7 @@ function paint() {
   }
 }
 const size = () => { $('stage').classList.toggle('phone', phone); document.querySelectorAll('[data-size]').forEach(b => b.setAttribute('aria-pressed', !!+b.dataset.size === phone)); };
-const show = j => { const f = document.createElement('iframe'); phone = false; f.src = BASE + j.id + '/index.html'; f.title = t(...j.n); $('v-name').textContent = f.title; $('stage').replaceChildren(f); size(); if (!$('view').open) $('view').showModal(); };
+const show = j => { const f = document.createElement('iframe'); phone = false; f.src = j.u || BASE + j.id + '/index.html'; f.title = t(...j.n); $('v-name').textContent = f.title; $('stage').replaceChildren(f); size(); if (!$('view').open) $('view').showModal(); };
 // Opening adds a step to the history, so the phone's back gesture closes the project, not the site
 const visit = i => { const j = SHOW[i]; wall.to(i); wall.zoom(() => { if (location.hash === '#' + j.id) show(j); else location.hash = j.id; }); };
 // Links ending in #studio, #coffee, #hotel and so on open that project
