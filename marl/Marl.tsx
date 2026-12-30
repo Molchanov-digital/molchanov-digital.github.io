@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react"
 import { addPropertyControls, ControlType, RenderTarget } from "framer"
 
-const BASE = "https://molchanov-digital.github.io/marl/"
+const BASE = "https://cdn.jsdelivr.net/gh/Molchanov-digital/molchanov-digital.github.io@8b696e4ea704aba2bb15506855f9470f0b653c58/marl/"
 
 const MATERIALS = [
     { id: "walnut", name: "Walnut burl", note: "Warm, busy up close, calm from the sofa.", bg: "#2b1a11", fg: "#f3e6d8", on: "#fff6ea" },
@@ -63,7 +63,7 @@ const CSS = `
 @keyframes mlwipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 .ml-ask{position:absolute;z-index:3;left:var(--gap);right:var(--gap);top:clamp(96px,15vh,170px);transition:color .9s ease}
 .ml-ask h1{font-size:clamp(46px,8.2vw,136px);max-width:11ch}
-.ml-tray{position:absolute;z-index:4;left:var(--gap);right:var(--gap);bottom:clamp(18px,3.5vh,40px);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,1vw,16px)}
+.ml-tray{position:absolute;z-index:4;left:var(--gap);right:var(--gap);bottom:clamp(76px,10vh,96px);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,1vw,16px)}
 .ml-sw{appearance:none;border:0;margin:0;padding:0;background:var(--sbg);color:var(--sfg);text-align:left;font:inherit;cursor:pointer;display:grid;grid-template-columns:clamp(64px,7vw,104px) 1fr;min-height:clamp(64px,7vw,104px);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
 .ml-sw:hover{transform:translateY(-6px)}
 .ml-sw[aria-pressed=true]{transform:translateY(-14px)}
@@ -88,7 +88,7 @@ const CSS = `
 .ml-steps ol{list-style:none}
 .ml-steps li{display:grid;grid-template-columns:minmax(110px,1fr) 3fr;gap:24px;padding:26px 0;border-top:1px solid color-mix(in srgb,currentColor 28%,transparent)}
 .ml-steps li b{font-weight:600}
-.ml-end{padding:clamp(60px,8vw,120px) var(--gap) 34px;background:var(--fg);color:var(--bg);transition:background-color .9s ease,color .9s ease}
+.ml-end{padding:clamp(60px,8vw,120px) var(--gap) 88px;background:var(--fg);color:var(--bg);transition:background-color .9s ease,color .9s ease}
 .ml-end h2{font-size:clamp(46px,9vw,150px);max-width:10ch}
 .ml-mail{display:inline-block;margin-top:clamp(28px,4vw,56px);font-size:clamp(22px,2.4vw,36px)}
 .ml-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px;margin-top:clamp(70px,10vw,150px);font-size:15px}
